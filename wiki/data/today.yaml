@@ -1,109 +1,67 @@
-generated_at: '2026-11-27T23:01:28+00:00'
-source_date: 2026-11-27T230123Z
+generated_at: '2026-11-28T23:00:59+00:00'
+source_date: 2026-11-28T230055Z
 window_hours: 72
 items:
 - rank: 1
-  title: 민주당 윤리심판원 중징계에 최민희·정청래 "납득할 수 없다" 반발
+  title: 예산안 처리 시한 D-3…조희대 탄핵·계엄에 꼬이는 여야 협상
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 11곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 19
-    public_actor: 국회, 민주당
+    outlet_count: 11
+    public_actor: 국회, 대표, 민주당
   sources:
-  - title: 확산하는 與 내부 계파 갈등…국회 앞 '김민석 사퇴' 촉구 집회도
-    url: https://www.newsis.com/view/NISX20261127_0003886911
-  - title: “최민희가 중징계면 김민석은?”…최민희 당원자격정지에 정청래의 반...
-    url: https://www.munhwa.com/article/11634730?ref=naver
-  - title: 최민희 중징계에 김민석도 징계 심사…與, 내홍 출구는
-    url: https://news.tf.co.kr/read/ptoday/2394515.htm
+  - title: 전국 법관 대표들 30일 모인다…여권 ‘조희대 탄핵 추진’, 비판 목소...
+    url: https://www.dt.co.kr/article/12097734?ref=naver
+  - title: 전국법관대표회의 내일 개최…'조희대 탄핵 추진' 입장 논의 전망
+    url: https://news.bbsi.co.kr/news/articleView.html?idxno=4121639
+  - title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
+    url: https://www.sidae.com/article/2026112615132839546
 - rank: 2
-  title: 조국혁신당 여수서 조희대 대법원장 탄핵 촉구…“30일까지 탄핵소추안 발의해야”
+  title: 국민의힘, ‘탄핵 공조’ 책임론 공방 재점화… 12·3 계엄 직후 ‘탄핵 반대 당론’ 결정 과정은 어땠나
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 12건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 12
+    outlet_count: 12
+    public_actor: 국민의힘, 대표, 민주당, 원내대표
+  sources:
+  - title: 與, 조희대 탄핵안 이번 주 발의 전망… 국내외 법조계 반발 확산
+    url: https://www.newscj.com/news/articleView.html?idxno=3452971
+  - title: 34년 전 부친 인연 이은 페루-볼리비아 정상…양국 외교 재가동
+    url: https://www.yna.co.kr/view/AKR20261129005600087?input=1195m
+  - title: 예산안 처리 시한 D-3…조희대 탄핵·계엄에 꼬이는 여야 협상
+    url: https://www.news1.kr/politics/assembly/6368609
+- rank: 3
+  title: 곽상언 국회의원 "조희대 탄핵 반대"…"노무현 따른다면서 정반대 행동...
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 19
-    public_actor: 국민의힘, 대표, 민주당, 조국혁신당
+    outlet_count: 17
+    public_actor: 국민의힘, 국회, 대표, 민주당, 의원
   sources:
-  - title: '[뉴스 즉설]호남 빼면 4대 6, 민주당 조희대 탄핵 여론전 국힘에 완패'
-    url: https://www.daejonilbo.com/news/articleView.html?idxno=2316817
-  - title: 조희대 탄핵에 법원 반발 확산…천안지원 판사 "재판독립 흔들려"
-    url: https://www.daejonilbo.com/news/articleView.html?idxno=2316801
-  - title: '"조희대 탄핵 즉시 중단"…법관대표회의 앞두고 수정안 제안'
-    url: https://news.tf.co.kr/read/life/2394509.htm
-- rank: 3
-  title: 정부, 미래대응기금 지출 30% 재량 변경 방안 고수하며 국채 상환 활용 명시
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 2건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 1
-    public_actor: 국회, 정부
-  sources:
-  - title: '[단독] 국회 동의 없이 13조 더 쓴다…162조 미래기금 강행 ‘상시 추경...'
-    url: https://www.mk.co.kr/article/12220443
-  - title: '"국회 동의없이 30% 지출 증액" 野반발속 당정 미래기금 강행'
-    url: https://www.mk.co.kr/article/12220429
+  - title: 개혁인가 권력투쟁인가…민주당이 돌아봐야 할 열린우리당의 교훈
+    url: https://weekly.chosun.com/news/articleView.html?idxno=60181
+  - title: '[12·3 계엄 2년] 초유의 대법원장 탄핵으로 번진 계엄…사법파동 오나'
+    url: https://www.news1.kr/society/court-prosecution/6368657
+  - title: '[12·3 계엄 2년] 헌정질서 정상화·내란청산 진행형…국민통합은 ''먼길...'
+    url: https://www.news1.kr/politics/president/6369000
 - rank: 4
-  title: 박완수 경남지사 선거법 의혹 불송치…관련자 12명 검찰 송치
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 6건, 매체 4곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 6
-    outlet_count: 4
-    public_actor: 확인 중
-  sources:
-  - title: 박완수 경남지사, 선거법 위반 '불송치'… "도정 성과로 보답할 것"
-    url: https://www.gukjenews.com/news/articleView.html?idxno=3765152
-  - title: 박완수 선거법 위반 의혹 불송치 “도정만 바라보겠다”(종합)
-    url: https://www.busan.com/view/busan/view.php?code=2026112710425575895
-  - title: 선거법 위반 혐의 불송치 박완수 “힘든 시간…도정에 전념하겠다”
-    url: https://www.seoul.co.kr/news/society/accident/2026/11/27/20261127500098?wlog_tag3=naver
-- rank: 5
-  title: 국회 법사위, 박홍근 답변 거부 논란에 잠시 정회
+  title: 민주당 “27일 최민희 당원권 정지 2년” 반발 ‘친정청래계 28일 국회 앞 김 대표 사퇴 요구 집회’
   status: 추가 확인
   score: 5
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 0건, 매체 0곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 국회
-  sources:
-  - title: 박홍근 "예산 답변 안 한다"-서영교 "처음 본다"
-    url: https://www.thereport.co.kr/news/articleView.html?idxno=93812
-  - title: 국회 법사위, 박홍근 답변 거부 논란에 잠시 정회
-    url: https://www.newspim.com/news/view/20261127001082
-- rank: 6
-  title: '[단독] 국회 동의 없이 13조 더 쓴다…162조 미래기금 강행 ‘상시 추경’ 논란'
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: '[단독] 국회 동의 없이 13조 더 쓴다…162조 미래기금 강행 ‘상시 추경...'
-    url: https://www.mk.co.kr/article/12220443
-- rank: 7
-  title: '[이다희의 국회 엿보기] 여야 뒤흔든 당내 징계 논란…차기 총선 앞두고 권력 투쟁 본격화'
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: '[이다희의 국회 엿보기] 여야 뒤흔든 당내 징계 논란…차기 총선 앞두고...'
-    url: https://www.ajunews.com/view/20261127150424749
-- rank: 8
-  title: 정부 "공매도 추이 특이 동향 없어…시장 대응태세 유지"
+    news_count: 0
+    outlet_count: 0
+    public_actor: 국회, 대표, 민주당
+  sources: []
+- rank: 5
+  title: 강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
@@ -112,17 +70,29 @@ items:
     outlet_count: 1
     public_actor: 정부
   sources:
-  - title: 정부 "공매도 추이 특이 동향 없어…시장 대응태세 유지"
-    url: https://news.bizwatch.co.kr/article/market/2026/11/27/0007
-- rank: 9
-  title: 정점식 "민주당은 법맹 집단…曺 탄핵소추안이나 제대로 쓰겠나"
+  - title: 강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논...
+    url: https://www.hani.co.kr/arti/politics/diplomacy/1289542.html
+- rank: 6
+  title: 인텔 지분 확보에 법정 공방…美 정부, 89억 달러 지원금 연계 논란
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 1
     outlet_count: 1
-    public_actor: 민주당
+    public_actor: 정부
   sources:
-  - title: 정점식 "민주당은 법맹 집단…曺 탄핵소추안이나 제대로 쓰겠나"
-    url: https://www.news1.kr/politics/assembly/6368012
+  - title: 인텔 지분 확보에 법정 공방…美 정부, 89억 달러 지원금 연계 논란
+    url: https://www.jemin.com/news/articleView.html?idxno=848736
+- rank: 7
+  title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 국회
+  sources:
+  - title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
+    url: https://www.sidae.com/article/2026112615132839546
