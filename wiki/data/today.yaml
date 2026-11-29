@@ -1,67 +1,129 @@
-generated_at: '2026-11-28T23:00:59+00:00'
-source_date: 2026-11-28T230055Z
+generated_at: '2026-11-29T23:01:13+00:00'
+source_date: 2026-11-29T230106Z
 window_hours: 72
 items:
 - rank: 1
-  title: 예산안 처리 시한 D-3…조희대 탄핵·계엄에 꼬이는 여야 협상
+  title: 혁신당, 민주당에 '3일 조희대 탄핵안 처리' 촉구‥"각하 우려"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 11곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 11
-    public_actor: 국회, 대표, 민주당
+    outlet_count: 15
+    public_actor: 국민의힘, 대표, 민주당
   sources:
-  - title: 전국 법관 대표들 30일 모인다…여권 ‘조희대 탄핵 추진’, 비판 목소...
-    url: https://www.dt.co.kr/article/12097734?ref=naver
-  - title: 전국법관대표회의 내일 개최…'조희대 탄핵 추진' 입장 논의 전망
-    url: https://news.bbsi.co.kr/news/articleView.html?idxno=4121639
-  - title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
-    url: https://www.sidae.com/article/2026112615132839546
+  - title: 與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]
+    url: http://www.inews24.com/view/2031610
+  - title: 오늘 법관대표회의‥'조희대 탄핵' 입장 밝힐까
+    url: https://imnews.imbc.com/replay/2026/nwtoday/article/6869543_37012.html
+  - title: 국민의힘 “조희대 다음은 여러분”…민주 “법관, 성찰해야”
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725549&ref=A
 - rank: 2
-  title: 국민의힘, ‘탄핵 공조’ 책임론 공방 재점화… 12·3 계엄 직후 ‘탄핵 반대 당론’ 결정 과정은 어땠나
+  title: 이 대통령, 내일 마약범죄 대응 범정부 전략회의 주재
   status: 정식 검토
-  score: 9
-  summary: 최근 보도 12건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  score: 7
+  summary: 최근 보도 11건, 매체 10곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 12
-    outlet_count: 12
-    public_actor: 국민의힘, 대표, 민주당, 원내대표
+    news_count: 11
+    outlet_count: 10
+    public_actor: 정부
   sources:
-  - title: 與, 조희대 탄핵안 이번 주 발의 전망… 국내외 법조계 반발 확산
-    url: https://www.newscj.com/news/articleView.html?idxno=3452971
-  - title: 34년 전 부친 인연 이은 페루-볼리비아 정상…양국 외교 재가동
-    url: https://www.yna.co.kr/view/AKR20261129005600087?input=1195m
-  - title: 예산안 처리 시한 D-3…조희대 탄핵·계엄에 꼬이는 여야 협상
-    url: https://www.news1.kr/politics/assembly/6368609
+  - title: 이 대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261129134712FOu
+  - title: 李대통령, 내일 '마약범죄 전면전' 전략회의 주재…취임 후 처음
+    url: https://www.hankyung.com/article/2026112968597
+  - title: 이 시각 주요뉴스 (26. 11. 29. 12시)
+    url: https://www.ktv.go.kr/content/view?content_id=764782
 - rank: 3
-  title: 곽상언 국회의원 "조희대 탄핵 반대"…"노무현 따른다면서 정반대 행동...
+  title: 법관회의 ‘대법원장 탄핵 반대’ 입장낼 듯
   status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  score: 7
+  summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 17
-    public_actor: 국민의힘, 국회, 대표, 민주당, 의원
+    outlet_count: 20
+    public_actor: 대표
   sources:
-  - title: 개혁인가 권력투쟁인가…민주당이 돌아봐야 할 열린우리당의 교훈
-    url: https://weekly.chosun.com/news/articleView.html?idxno=60181
-  - title: '[12·3 계엄 2년] 초유의 대법원장 탄핵으로 번진 계엄…사법파동 오나'
-    url: https://www.news1.kr/society/court-prosecution/6368657
-  - title: '[12·3 계엄 2년] 헌정질서 정상화·내란청산 진행형…국민통합은 ''먼길...'
-    url: https://www.news1.kr/politics/president/6369000
+  - title: 조작기소 특검 임명 오늘까지…이 대통령 "복합적으로 판단"
+    url: https://news.jtbc.co.kr/article/NB12330414?influxDiv=NAVER
+  - title: 전국법관대표회의 '조희대 탄핵' 입장 주목…조작기소 특검 임명 전망
+    url: https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090014.html
+  - title: 조희대 탄핵 추진에 전국 법관들 오늘 모인다
+    url: https://www.the-today.com/news/articleView.html?idxno=94271
 - rank: 4
-  title: 민주당 “27일 최민희 당원권 정지 2년” 반발 ‘친정청래계 28일 국회 앞 김 대표 사퇴 요구 집회’
+  title: 조국혁신당 "조희대 탄핵소추안 12월 2일 보고·3일 표결하자!"
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 9건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 9
+    outlet_count: 9
+    public_actor: 조국혁신당
+  sources:
+  - title: 與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]
+    url: http://www.inews24.com/view/2031610
+  - title: 조희대 탄핵에 ‘5당 연대’ 띄운 김민석…당내선 신중론, 혁신당은 속...
+    url: https://www.mk.co.kr/article/12221088
+  - title: 與, '조희대 탄핵안' 이번주 발의할 듯… '계엄 2년' 12월3일이 D데이?
+    url: http://www.metroseoul.co.kr/article/20261129500228
+- rank: 5
+  title: 정치권 시선도 법관회의로...'탄핵안 발의'는 안갯속
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 대표
+  sources:
+  - title: 與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]
+    url: http://www.inews24.com/view/2031610
+  - title: 오늘 법관대표회의…'조희대 탄핵' 입장 낼까
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008869016&plink=ORI&cooper=NAVER
+  - title: 예산 정국 여야 미래대응기금 대치…與 단독 처리 시 정국 경색 불가피
+    url: https://www.news1.kr/politics/assembly/6369673
+- rank: 6
+  title: 국힘 "與 조희대 탄핵은 사법부 전체 공격…법관들 성명 내야"
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 8
+    outlet_count: 8
+    public_actor: 대표
+  sources:
+  - title: 조희대 탄핵 정국 분수령…여야, 전국법관대표회의 결과에 촉각
+    url: https://www.news1.kr/politics/assembly/6369600
+  - title: 하루 앞둔 법관대표회의… 與 "어느 편에 설 건가" vs 野 "단호히 맞서야...
+    url: https://m.skyedaily.com/news_view.html?ID=315380
+  - title: 내일 전국법관회의 두고 野 "성명서 내야" 與 "정치 압박 멈추라" 공방
+    url: https://www.edaily.co.kr/News/Read?newsId=01702326645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- rank: 7
+  title: 민주당 “국민의힘 장외집회 도 넘은 강경 발언”…민생 외면 논란
   status: 추가 확인
   score: 5
   summary: 최근 보도 0건, 매체 0곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 0
     outlet_count: 0
-    public_actor: 국회, 대표, 민주당
+    public_actor: 국민의힘, 민주당
   sources: []
-- rank: 5
-  title: 강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박
+- rank: 8
+  title: 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안
+  status: 추가 확인
+  score: 5
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 2
+    outlet_count: 2
+    public_actor: 조국혁신당
+  sources:
+  - title: ‘조희대 탄핵’ 정면충돌… 30일 전국법관회의 중대 분수령
+    url: https://www.dt.co.kr/article/12097838?ref=naver
+  - title: 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안
+    url: https://www.mt.co.kr/politics/2026/11/29/2026112913445727462
+- rank: 9
+  title: 대마도 '마운자로 원정 처방' 논란…일본 정부 "장기 처방 부적절"
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
@@ -70,29 +132,22 @@ items:
     outlet_count: 1
     public_actor: 정부
   sources:
-  - title: 강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논...
-    url: https://www.hani.co.kr/arti/politics/diplomacy/1289542.html
-- rank: 6
-  title: 인텔 지분 확보에 법정 공방…美 정부, 89억 달러 지원금 연계 논란
-  status: 추가 확인
+  - title: 대마도 '마운자로 원정 처방' 논란…일본 정부 "장기 처방 부적절"
+    url: https://www.kpanews.co.kr/news/articleView.html?idxno=550248
+- rank: 10
+  title: 李대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중"
+  status: 기존 이슈와 함께 검토
   score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 6건, 매체 5곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 정부
+    news_count: 6
+    outlet_count: 5
+    public_actor: 확인 중
   sources:
-  - title: 인텔 지분 확보에 법정 공방…美 정부, 89억 달러 지원금 연계 논란
-    url: https://www.jemin.com/news/articleView.html?idxno=848736
-- rank: 7
-  title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: 22대 국회 탄핵안 20건…직전 대비 연평균 2.5배
-    url: https://www.sidae.com/article/2026112615132839546
+  - title: 李대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중"
+    url: https://www.m-i.kr/news/articleView.html?idxno=2024743
+  - title: 이 대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중"(종합...
+    url: https://www.newsis.com/view/NISX20261129_0003887793
+  - title: 李대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중"
+    url: https://www.goodnews1.com/news/articleView.html?idxno=466784
+  related_issue: housing-jeonse-crisis-2026
