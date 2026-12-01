@@ -1,158 +1,156 @@
-generated_at: '2026-11-30T23:01:24+00:00'
-source_date: 2026-11-30T230118Z
+generated_at: '2026-12-01T23:01:02+00:00'
+source_date: 2026-12-01T230058Z
 window_hours: 72
 items:
 - rank: 1
-  title: 與, 오늘 의총서 예산안 논의…'曺 탄핵안' 보고 가능성도
+  title: 조희대 동기 82명 성명…"탄핵, 사법부 정치권력 예속"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 18건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 18
-    outlet_count: 14
-    public_actor: 개혁신당, 국민의힘, 국회, 대표
+    news_count: 20
+    outlet_count: 19
+    public_actor: 국회, 대표, 민주당, 정부
   sources:
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261201014400011?input=1195m
-  - title: 법관 대표 83% ‘曺 탄핵 부당’…범여권은 9일 강행 처리 추진
-    url: https://www.sedaily.com/article/20120938?ref=naver
-  - title: '[사설] 전국 법관들 “曺 탄핵 반대”… 與, 초유의 무리수 멈춰야'
-    url: https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/01/20261201027004?wlog_tag3=naver
+  - title: 민변 "탄핵은 재판독립 침해...조희대 스스로 물러나야"
+    url: https://www.tjb.co.kr/news05/bodo/view/id/106800
+  - title: '[오늘의 신문] 북중 정상 전략적 밀착 재확인·내년도 예산안 처리 법정...'
+    url: http://kor.theasian.asia/archives/423933
+  - title: '제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일.'
+    url: https://slownews.kr/170538
 - rank: 2
-  title: 범여권, '조희대 탄핵소추 공동추진단' 첫 회의…"처리 시점은 원내 협의" |
+  title: 여, 법관회의 ‘조희대 탄핵 부당’ 입장에 “방탄 선언”…정면충돌
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 15
-    public_actor: 개혁신당, 국민의힘, 대표, 민주당
+    outlet_count: 18
+    public_actor: 대표, 민주당
   sources:
-  - title: 여·야, 오늘 각각 의총…'조희대 탄핵', '한동훈 징계' 도마
-    url: http://www.joseilbo.com/news/news_read.php?uid=580775&class=32&grp=
-  - title: '[이슈 직썰] 법관대표들 "재판 독립 흔드는 부당한 탄핵 반대"'
-    url: https://www.ziksir.com/news/articleView.html?idxno=155250
-  - title: 민주당, 의총서 내년도 예산안·조희대 탄핵 논의 전망
-    url: https://www.jnilbo.com/news/articleView.html?idxno=90000088345
+  - title: '[오늘의 신문] 북중 정상 전략적 밀착 재확인·내년도 예산안 처리 법정...'
+    url: http://kor.theasian.asia/archives/423933
+  - title: 조선일보 "헌재 기각 못할 탄핵안 만든다? 민주당 오만한 태도"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=338859
+  - title: 박지원 "사법부 아직도 정신 못 차려"…닥치고 조희대 탄핵"
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290062.html
 - rank: 3
-  title: 범여권, ‘조희대 탄핵소추 공동추진단’ 첫 회의…與양부남 “탄핵안...
+  title: 與추진단 “조희대 탄핵안 마무리” 연내 처리 열어둬
   status: 정식 검토
   score: 9
-  summary: 최근 보도 11건, 매체 11곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 11
-    outlet_count: 11
-    public_actor: 대표, 의원, 조국혁신당
-  sources:
-  - title: '[사설] 법관대표회의 “부당한 탄핵 반대”… 與, 이래도 강행할 텐가'
-    url: https://www.segye.com/newsView/20261130516389?OutUrl=naver
-  - title: 與·진보야당, 조희대 탄핵소추단 첫 회의
-    url: http://www.ujeil.com/news/articleView.html?idxno=396166
-  - title: 법관대표회의 '탄핵 반대'…野 "사법부 독립 의지 박수" vs 與 "조희대 방...
-    url: https://www.newspim.com/news/view/20261130001387
-- rank: 4
-  title: 여야 ‘법관대표, 조희대 탄핵 반대’에 반응 대조
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 대표, 민주당
+    outlet_count: 19
+    public_actor: 대표, 민주당
   sources:
-  - title: 여·야, 오늘 각각 의총…'조희대 탄핵', '한동훈 징계' 도마
-    url: http://www.joseilbo.com/news/news_read.php?uid=580775&class=32&grp=
-  - title: 김민석, “조희대 헌법 위반 아닌지 사법부 내 성찰해야…국회 권능으로...
-    url: https://www.khan.co.kr/article/202612010755001
-  - title: '지리멸렬한 명-청 갈등, 민주당 지지율 31.8% 충격: 슬로우레터 12월1일...'
-    url: https://slownews.kr/170483
-- rank: 5
-  title: 정부, 미국 301조 과잉생산 관세 대응 민관합동 회의
+  - title: '"선택적 사법 독립 모순"‥"탄핵 즉각 멈추라"'
+    url: https://imnews.imbc.com/replay/2026/nwtoday/article/6870226_37012.html
+  - title: 조선일보 "헌재 기각 못할 탄핵안 만든다? 민주당 오만한 태도"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=338859
+  - title: 예산도, 탄핵도 '속도전' 외쳤지만…곳곳서 제동 걸린 민주당
+    url: https://www.dailian.co.kr/news/view/1722170/?sc=Naver
+- rank: 4
+  title: ‘첫 여성 국정원장’ 후보 강금실, 11일 국회 인사청문회
   status: 정식 검토
   score: 7
-  summary: 최근 보도 6건, 매체 5곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 6
-    outlet_count: 5
+    news_count: 20
+    outlet_count: 19
+    public_actor: 국회
+  sources:
+  - title: 강금실 국정원장 후보자 11일 인사청문회…‘친중·전문성’ 쟁점
+    url: https://www.dt.co.kr/article/12098389?ref=naver
+  - title: 강금실 국정원장 후보 인사청문회 오는 11일 실시
+    url: http://www.samdailbo.com/news/articleView.html?idxno=273424
+  - title: 국회 정보위, 강금실 인사청문회 11일 실시
+    url: https://www.kwnews.co.kr/article/20261201501426
+- rank: 5
+  title: 이 대통령, '마약과의 전면전' 선언…예방·치료·재활까지 범정부 대응
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 10건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 10
+    outlet_count: 9
     public_actor: 정부
   sources:
-  - title: 정부, 미국 과잉생산 관세 대응…민관합동 회의 개최
-    url: https://www.jnilbo.com/news/articleView.html?idxno=90000088348
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261201014400011?input=1195m
-  - title: 미국 301조 과잉생산 관세 대응…산업부 민관합동 TF 가동
-    url: https://www.ajunews.com/view/20261201013339513
+  - title: 이 대통령, '마약과의 전면전' 선언…예방·치료·재활까지 범정부 대응
+    url: https://www.goodnews1.com/news/articleView.html?idxno=466837
+  - title: 李대통령 "마약 범죄 대처, 현 페이스론 안 돼"…'전면전' 강조
+    url: https://www.nocutnews.co.kr/news/6614883?utm_source=naver&utm_medium=article&utm_campaign=20261130183216
+  - title: 李대통령 '마약과 전면전' 선포…"전부처 한 몸처럼, 가시적 성과 만든...
+    url: https://www.mt.co.kr/politics/2026/12/01/2026113017425143601
 - rank: 6
-  title: ‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 7건, 매체 7곳에서 확인된 공적 쟁점입니다.
+  title: 한국환경공단, 검사·진단 사업비 해외봉사에 사용…예산 집행 논란
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 7
-    outlet_count: 7
-    public_actor: 조국혁신당
+    news_count: 4
+    outlet_count: 4
+    public_actor: 확인 중
   sources:
-  - title: 與 주도 '조희대 탄핵 5당 연대' 첫회의…조국혁신당 "12.3에 의결" 주장...
-    url: https://www.pressian.com/pages/articles/2026113016002027855?utm_source=naver&utm_medium=search
-  - title: '[TN 현장] 범여권 5당, 조희대 탄핵 추진 공조 나섰다..."탄핵은 정치권...'
-    url: https://www.ntoday.co.kr/news/articleView.html?idxno=131250
-  - title: ‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”
-    url: https://www.hani.co.kr/arti/politics/politics_general/1289794.html
+  - title: 기후부-환경공단 정면충돌…차광명號, '예산 부적정' 지적에도 베트남 ...
+    url: https://www.lawissue.co.kr/view.php?ud=202612011834402220f4ab64559d_12
+  - title: “환경공단, 검사·진단 사업비로 해외봉사”…기후부 지적에도 베트남...
+    url: https://www.ekn.kr/web/view.php?key=20261201025356723
+  - title: 안전예산으로 해외봉사 … 한국환경공단의 '도덕적 해이'
+    url: https://www.safetimes.co.kr/news/articleView.html?idxno=248097
 - rank: 7
-  title: 범여권 5당, 조희대 탄핵소추 공동추진 공식화…시기는 원내협의
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 5
-    public_actor: 확인 중
-  sources:
-  - title: 범여권 5당, '조희대 탄핵' 공동 추진 공식화… 처리 시기는 미정
-    url: https://www.newscj.com/news/articleView.html?idxno=3453432
-  - title: 범여권 5당 '조희대 탄핵' 공동추진단 첫 회동…"빠른 시일 내 긴밀하게...
-    url: https://www.newspim.com/news/view/20261130001171
-  - title: 범여권 5당, 조희대 탄핵소추 공동추진 공식화…시기는 원내협의
-    url: http://www.yonhapnewstv.co.kr/news/AKR20261130155454prr
-- rank: 8
-  title: 범여권 5당, 조희대 대법원장 탄핵 공동추진단 첫 회의… 처리 시점엔 이견
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 8건, 매체 7곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 8
-    outlet_count: 7
-    public_actor: 확인 중
-  sources:
-  - title: 범여권, 법관회의 열린 날 맞불 “사법부 과오 덮고 수장 방탄에 몰두”
-    url: https://www.donga.com/news/Politics/article/all/20261201/135118932/2
-  - title: 법관회의 열린 날…범여권 5당 “조희대 탄핵” 맞불 연대
-    url: https://www.joongang.co.kr/article/25483388
-  - title: '[포커스] 법관들 "부당한 탄핵 반대"...여야 ''징계'' 내홍 고조'
-    url: https://www.ytn.co.kr/_ln/0101_202611302312557682
-- rank: 9
-  title: 범여권 5당, 조희대 탄핵소추안 처리 시기 미정
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 3
-    outlet_count: 3
-    public_actor: 확인 중
-  sources:
-  - title: 범여권 5당, '조희대 탄핵' 공동 추진 공식화… 처리 시기는 미정
-    url: https://www.newscj.com/news/articleView.html?idxno=3453432
-  - title: 범여권 5당, 조희대 탄핵소추안 처리 시기 미정
-    url: https://www.m-i.kr/news/articleView.html?idxno=2025169
-  - title: 與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]
-    url: http://www.inews24.com/view/2031610
-- rank: 10
-  title: ‘무사증 논란’ 제주 국회의원 나선다
+  title: 경찰, ‘우원식 부부 해외 출장 논란’ 국회사무처 자료 확보
   status: 추가 확인
   score: 5
-  summary: 최근 보도 0건, 매체 0곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 0
-    outlet_count: 0
-    public_actor: 국회, 의원
-  sources: []
+    news_count: 2
+    outlet_count: 2
+    public_actor: 국회
+  sources:
+  - title: 경찰, ‘우원식 부부 해외 출장 논란’ 국회사무처 자료 확보
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727059&ref=A
+  - title: '[단독] 경찰, ''우원식 부부출장 논란'' 국회사무처 자료 확보'
+    url: https://www.nocutnews.co.kr/news/6615089?utm_source=naver&utm_medium=article&utm_campaign=20261201110425
+- rank: 8
+  title: DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서
+  status: 추가 확인
+  score: 5
+  summary: 최근 보도 4건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 4
+    outlet_count: 1
+    public_actor: 정부
+  sources:
+  - title: DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726993&ref=A
+  - title: DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726699&ref=A
+  - title: DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726626&ref=A
+- rank: 9
+  title: 국회 3일 디지털자산법 공청회…'위헌 논란' 거래소 지분 제한 도마에
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 2건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 2
+    outlet_count: 1
+    public_actor: 국회
+  sources:
+  - title: 국회 3일 디지털자산법 공청회…'위헌 논란' 거래소 지분 제한 도마에
+    url: https://www.news1.kr/politics/assembly/6372381
+  - title: 디지털자산법 공청회 추진…거래소 지분 제한에 여당서도 '반기'
+    url: https://www.news1.kr/finance/financial-policy/6370179
+- rank: 10
+  title: '[단독] 경찰, ''우원식 부부출장 논란'' 국회사무처 자료 확보'
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 국회
+  sources:
+  - title: '[단독] 경찰, ''우원식 부부출장 논란'' 국회사무처 자료 확보'
+    url: https://www.nocutnews.co.kr/news/6615089?utm_source=naver&utm_medium=article&utm_campaign=20261201110425
