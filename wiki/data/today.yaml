@@ -1,74 +1,122 @@
-generated_at: '2026-12-02T23:01:00+00:00'
-source_date: 2026-12-02T230057Z
+generated_at: '2026-12-03T23:01:01+00:00'
+source_date: 2026-12-03T230059Z
 window_hours: 72
 items:
 - rank: 1
-  title: '''조희대 탄핵 반대''‥서울중앙지법도 판사 회의'
+  title: 민주 ‘조희대 대법원장 탄핵 추진’ 속도
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 18
-    public_actor: 국회, 대표, 정부
+    public_actor: 개혁신당, 민주당
   sources:
-  - title: 조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390018.html
-  - title: 與, '소송지휘권 남용' 등 탄핵 사유 6가지…당내서도 "기각 땐 역풍"
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390016.html
-  - title: 김상욱 "조희대 탄핵, 실패하면 정계은퇴 각오해야"..."책임 못 질 탄핵...
-    url: https://www.jibs.co.kr/news/articles/articlesDetail/68193?feed=na
+  - title: 오늘 전국법원장회의…‘조희대 대법원장 탄핵’ 규탄 의견 내나
+    url: https://www.kukinews.com/article/view/kuk202612040007
+  - title: '[단독] ''페루'' 사례까지 담은 260쪽 ''조희대 탄핵안''…"백화점식 누더기...'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490031.html
+  - title: 전국법원장회의에 조희대도 참석…'탄핵 추진' 입장 나올까
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490029.html
 - rank: 2
-  title: '[속보]與 "조희대 탄핵소추안, 9일 의원총회서 보고 예정"'
+  title: '[뉴스픽] 조희대 탄핵 추진 움직임 속 오늘 전국법원장회의'
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 의원
+    outlet_count: 18
+    public_actor: 개혁신당, 민주당, 정부
   sources:
-  - title: 與 ‘260쪽 조희대 탄핵안’ 완성…법조계 집단 반발
-    url: https://www.sedaily.com/article/20122038?ref=naver
-  - title: 예산정국 끝낸 여야, 연말 국회 전운…조희대 탄핵·쟁점법안 격돌 전망
-    url: https://www.news1.kr/politics/assembly/6373873
-  - title: 與, '계엄 2년' 맞아 의원·지역위원장 연석회의…'국민주권의 날' 기념...
-    url: https://www.newsis.com/view/NISX20261202_0003893162
+  - title: 오늘 전국법원장회의…‘조희대 대법원장 탄핵’ 규탄 의견 내나
+    url: https://www.kukinews.com/article/view/kuk202612040007
+  - title: '[단독] ''페루'' 사례까지 담은 260쪽 ''조희대 탄핵안''…"백화점식 누더기...'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490031.html
+  - title: 전국법원장회의에 조희대도 참석…'탄핵 추진' 입장 나올까
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490029.html
 - rank: 3
-  title: 비상계엄 D-1, '조희대 탄핵안' 완성...국힘 장외로
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  title: 민주당, 조희대 탄핵안 9일 의총 보고…12월 임시국회 처리 가능성
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 의원
+    news_count: 3
+    outlet_count: 3
+    public_actor: 국회, 민주당
   sources:
-  - title: 與, '소송지휘권 남용' 등 탄핵 사유 6가지…당내서도 "기각 땐 역풍"
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390016.html
-  - title: 與 ‘260쪽 조희대 탄핵안’ 완성…법조계 집단 반발
-    url: https://www.sedaily.com/article/20122038?ref=naver
-  - title: '[YTN 실시간뉴스] 김정은 톈진서 귀국길…첫 국빈방중 마무리'
-    url: https://www.ytn.co.kr/_ln/0104_202612030659155888
-  related_issue: martial-law-incident-2025
+  - title: 예산안 마친 與 '조희대 탄핵' 속도...국힘·개혁 '탄핵저지' 공동투쟁 ...
+    url: http://www.joseilbo.com/news/news_read.php?uid=581056&class=32&grp=
+  - title: '[맞수다] 발언 수위 높아지는 유시민‥"사회에 해악 끼치는 사람들" 누...'
+    url: https://imnews.imbc.com/replay/2026/nw1400/article/6870340_36974.html
+  - title: “3일 의결 vs 예산안 먼저”…범여권, 대법원장 탄핵 시간표 미묘한 ‘...
+    url: https://www.kukinews.com/article/view/kuk202612020080
 - rank: 4
-  title: '"총선 공천 이어 대권까지"…일찍 불붙은 여권 내분'
+  title: 북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란
   status: 정식 검토
   score: 7
-  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 8
-    outlet_count: 8
-    public_actor: 의원
+    news_count: 4
+    outlet_count: 4
+    public_actor: 정부
   sources:
-  - title: '[김성탁의 민심풍향계] "총선 공천 이어 대권까지"…일찍 불붙은 여권 ...'
-    url: https://www.joongang.co.kr/article/25484126
-  - title: 유시민, MB·朴·尹 "나라 안망해"...이재명은 "필연적 실패" 왜?
-    url: http://www.joseilbo.com/news/news_read.php?uid=580953&class=32&grp=
-  - title: '[심층취재] 기초의원부터 대통령까지…대한민국 정치인 ‘쩐의 전쟁’'
-    url: https://www.ekn.kr/web/view.php?key=20261202024427816
+  - title: 태권도, 北 인류무형유산 됐다... 남북 공동 등재 무산
+    url: https://www.chosun.com/culture-life/culture_general/2026/12/03/RNRM6RAY6ZHVNNYFE34DP3VKOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+  - title: 태권도, 北 인류무형유산 됐다…남북 공동 등재 무산
+    url: https://www.hankyung.com/article/202612037189i
+  - title: 북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란
+    url: https://www.ytn.co.kr/_ln/0106_202612031255584220
 - rank: 5
-  title: 미래대응기금 162조원 논란…초과세수 편입에 지방재정·국회 권한 '흔들'
+  title: 정부, 공무원 시험 부정행위 방지 공동 대응…성적 특이사항 분석
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 13건, 매체 13곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 13
+    outlet_count: 13
+    public_actor: 정부
+  sources:
+  - title: AI 활용 시험 부정행위 막는다…인사처, 관계부처 협의체 출범
+    url: https://www.viva100.com/article/20261203501226
+  - title: '"시험 끝나도 추적 조사" 공무원 시험 부정행위 범정부 공동 대응'
+    url: https://imnews.imbc.com/news/2026/politics/article/6870733_36911.html
+  - title: 정부, 공무원 시험 부정행위 방지 공동 대응…성적 특이사항 분석
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729477&ref=A
+- rank: 6
+  title: 민주당, 15일 ‘조희대 탄핵 소추안’ 본회의 보고 가능성… “소송 지휘권 남용”
+  status: 기존 이슈와 함께 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 20
+    public_actor: 개혁신당, 국회, 민주당
+  sources:
+  - title: 전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나
+    url: https://www.hani.co.kr/arti/society/society_general/1290496.html
+  - title: 전국 법원장들 오늘 대법원에…'조희대 탄핵' 반대 목소리 이어질까
+    url: https://www.wikitree.co.kr/articles/1180270
+  - title: 여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...
+    url: https://www.dailian.co.kr/news/view/1723254/?sc=Naver
+  related_issue: special-counsel-investigation-2026
+- rank: 7
+  title: 與 260쪽 ‘조희대 탄핵안’에 페루·파키스탄 사례까지 넣었다
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 민주당
+  sources:
+  - title: '[단독] ''페루'' 사례까지 담은 260쪽 ''조희대 탄핵안''…"백화점식 누더기...'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490031.html
+  - title: 전국 법원장들 오늘 대법원에…'조희대 탄핵' 반대 목소리 이어질까
+    url: https://www.wikitree.co.kr/articles/1180270
+  - title: 여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...
+    url: https://www.dailian.co.kr/news/view/1723254/?sc=Naver
+- rank: 8
+  title: '[825조 내년 예산 대해부] ⑤ ''쌈짓돈'' 논란 미래기금, 국회 통제 걸고 살렸다'
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
@@ -77,17 +125,29 @@ items:
     outlet_count: 1
     public_actor: 국회
   sources:
-  - title: 미래대응기금 162조원 논란…초과세수 편입에 지방재정·국회 권한 '흔들...
-    url: https://www.ngonews.kr/news/articleView.html?idxno=244818
-- rank: 6
-  title: 예산 정국 끝나자 '조희대 탄핵 시계' 돌리는 민주당…법조계 반발 확산
+  - title: '[825조 내년 예산 대해부] ⑤ ''쌈짓돈'' 논란 미래기금, 국회 통제 걸고 ...'
+    url: https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612030017551760746
+- rank: 9
+  title: 201.5조 미래대응기금 출범…‘쌈짓돈 논란’ 정부 증액재량, 절반 줄여 5.8조
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 1
     outlet_count: 1
-    public_actor: 민주당
+    public_actor: 정부
   sources:
-  - title: 예산 정국 끝나자 '조희대 탄핵 시계' 돌리는 민주당…법조계 반발 확산
-    url: https://www.imaeil.com/page/view/2026120216525855766
+  - title: 201.5조 미래대응기금 출범…‘쌈짓돈 논란’ 정부 증액재량, 절반 줄여...
+    url: https://www.hani.co.kr/arti/economy/economy_general/1290446.html
+- rank: 10
+  title: '[사설] 미래대응기금 신설로 더 허리 휘는 지방정부'
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 정부
+  sources:
+  - title: '[사설] 미래대응기금 신설로 더 허리 휘는 지방정부'
+    url: https://www.daejonilbo.com/news/articleView.html?idxno=2318475
