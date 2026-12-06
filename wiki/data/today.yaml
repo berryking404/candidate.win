@@ -1,158 +1,144 @@
-generated_at: '2026-12-05T23:01:12+00:00'
-source_date: 2026-12-05T230107Z
+generated_at: '2026-12-06T23:01:05+00:00'
+source_date: 2026-12-06T230100Z
 window_hours: 72
 items:
 - rank: 1
-  title: 이번주 각급법원 판사회의 줄줄이…'조희대 탄핵 반대' 번지나
+  title: 與 '조희대 260쪽 탄핵소추안'? 전국 판사 줄줄이 규탄회의·성명
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 12
-    public_actor: 개혁신당, 국회, 민주당, 정부
+    outlet_count: 17
+    public_actor: 개혁신당, 민주당
   sources:
-  - title: '''조희대 탄핵'' 사법부 반발 확산일로…내일부터 릴레이 법관회의'
-    url: https://www.newsis.com/view/NISX20261204_0003896782
-  - title: “탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731126&ref=A
-  - title: '[Who Is ?] 최인호 청와대 정무수석비서관'
-    url: https://www.businesspost.co.kr/BP?command=article_view&num=453437
+  - title: '''조희대 탄핵'' 이번 주 격랑…연쇄 판사회의 속 민주당 발의 채비'
+    url: https://www.straightnews.co.kr/news/articleView.html?idxno=317041
+  - title: 與 '조희대 260쪽 탄핵소추안'? 전국 판사 줄줄이 규탄회의·성명
+    url: https://www.pennmike.com/news/articleView.html?idxno=133649
+  - title: '''조희대 탄핵'' 반발 전국으로… 일선 법원 연쇄 판사회의'
+    url: https://www.newscj.com/news/articleView.html?idxno=3455176
 - rank: 2
-  title: 與 최고위원이 "조희대 탄핵 기각하면 헌재도 문 닫아야"
+  title: 민주, 曺 탄핵 속도…9일 의총 보고
   status: 정식 검토
   score: 9
-  summary: 최근 보도 14건, 매체 13곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 14
-    outlet_count: 13
-    public_actor: 민주당, 의원
+    news_count: 20
+    outlet_count: 18
+    public_actor: 국민의힘, 국회
   sources:
-  - title: 한준호 학력 누락에 언론도 비판 "문제는 학벌 아닌 정직성"
-    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=338945
-  - title: 국힘 “민주당, 曺 탄핵 인용에 자신 있다면 기각시 전원 의원직 사퇴·...
-    url: https://www.sedaily.com/article/20123121?ref=naver
-  - title: 국힘 "與, '曺탄핵 기각시 전원 의원직 사퇴·당해산' 약속해야"
-    url: https://www.slist.kr/news/articleView.html?idxno=787385
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261207010100011?input=1195m
+  - title: '''전국 최대'' 서울중앙지법, 오늘 판사회의… ''曺 탄핵 반대'' 입장 전망'
+    url: https://www.hankookilbo.com/news/article/A2026120706510000983?did=NA
+  - title: 서울중앙지법 오늘 연쇄 판사회의…'曺탄핵 규탄' 입장 낼듯
+    url: https://www.slist.kr/news/articleView.html?idxno=787575
 - rank: 3
-  title: '[양준서의 정조준] 해외사례 동원한 민주당에 부메랑…국제법관협회 “조희대 탄핵, 법치주의 위협”'
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국민의힘, 국회, 대표, 민주당, 의원
-  sources:
-  - title: 조희대 '탄핵'·한준호 '학력 누락' 뇌관…'살얼음판' 연말 정국
-    url: https://www.news1.kr/politics/assembly/6376942
-  - title: 장동혁 "이재명 재판 즉각 재개하라"…국민의힘, 영주서 '탈옥법' 규탄
-    url: http://www.weeklytoday.com/news/articleView.html?idxno=804696
-  - title: '[막전막후] 조희대 탄핵 추진에 ''사법파동'' 조짐…법관대표 이어 법원장...'
-    url: https://www.pennmike.com/news/articleView.html?idxno=133598
-- rank: 4
-  title: 9일 조희대 탄핵안 보고…10일부터 개각 청문회
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 개혁신당, 국민의힘, 국회, 대표
-  sources:
-  - title: '''조희대 탄핵'' 사법부 반발 확산일로…내일부터 릴레이 법관회의'
-    url: https://www.newsis.com/view/NISX20261204_0003896782
-  - title: 9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박
-    url: https://www.yna.co.kr/view/AKR20261205045900001?input=1195m
-  - title: 조희대 '탄핵'·한준호 '학력 누락' 뇌관…'살얼음판' 연말 정국
-    url: https://www.news1.kr/politics/assembly/6376942
-- rank: 5
-  title: 민주당, 한준호 논란 엄호 나서…"인사청문회서 밝혀질 것"
+  title: 한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로
   status: 정식 검토
   score: 7
-  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 16건, 매체 9곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 3
-    outlet_count: 3
-    public_actor: 민주당
-  sources:
-  - title: 민주 모경종 "연세대 동문 한준호 자랑스럽다…'학력 위조' 표현은 악의...
-    url: http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5234794
-  - title: '"동문이라 자랑스럽다" "김건희는?"…한준호 사수 나선 與'
-    url: https://www.sisajournal.com/news/articleView.html?idxno=396480
-  - title: 민주당, 한준호 논란 엄호 나서…"인사청문회서 밝혀질 것"
-    url: https://www.segye.com/newsView/20261205505459?OutUrl=naver
-- rank: 6
-  title: 한준호 행안부 장관 후보자 '학력 누락 논란'…중수청에 고발장 접수
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 5
+    news_count: 16
+    outlet_count: 9
     public_actor: 장관
   sources:
-  - title: '''원광보건대 학력 누락'' 한준호, 중수청에 ''공무집행방해'' 고발'
-    url: https://www.goodnews1.com/news/articleView.html?idxno=467061
-  - title: 한준호 행안부 장관 후보자 '학력 누락 논란'…중수청에 고발장 접수
-    url: https://news.bbsi.co.kr/news/articleView.html?idxno=4122959
-  - title: ‘학력 누락 논란’ 한준호 행안부 장관 후보자 고발…중수청에 수사 요...
-    url: https://www.kwnews.co.kr/article/20261205500012
-- rank: 7
-  title: 선거용품 입찰 비리 의혹’ 업체 대표 3명 영장 기각
+  - title: 한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로
+    url: https://www.hani.co.kr/arti/politics/assembly/1290776.html
+  - title: 개각 후보자 5명 10일부터 청문회…한준호·강금실 검증 쟁점
+    url: https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093233
+  - title: 중수청 고발·외신 보도까지…한준호 논란 가열
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261206154146VQx
+- rank: 4
+  title: 여당, 조희대 탄핵소추안 9일 보고…15일 처리 검토
   status: 정식 검토
   score: 7
-  summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 11건, 매체 9곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 20
-    public_actor: 대표
-  sources:
-  - title: 선거용품 입찰비리 업자 구속영장 기각
-    url: https://www.goodnews1.com/news/articleView.html?idxno=467055
-  - title: 선관위 특검 입찰비리 수사, 법원에 의해 제동…"업체 대표 3명 구속영...
-    url: https://www.ngonews.kr/news/articleView.html?idxno=245221
-  - title: ‘선거용품 입찰비리’ 업체 대표 3명 구속영장 기각…“혐의 소명 부족...
-    url: https://www.sedaily.com/article/20123112?ref=naver
-- rank: 8
-  title: 한준호 학력 누락 논란 확산⋯10일 인사청문회 핵심 쟁점으로 부상
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 3
-    outlet_count: 3
-    public_actor: 확인 중
-  sources:
-  - title: 한준호 학력 누락 논란 확산⋯10일 인사청문회 핵심 쟁점으로 부상
-    url: https://www.kbsm.net/news/view.php?idx=544651
-  - title: '[한준호 인사청문회] ''학력 누락''에 ''과거 이력''도 부상'
-    url: https://www.sisaweek.com/news/articleView.html?idxno=239366
-  - title: '[미리보는 인사청문회] "김승원‧용혜인 판박이?!" 강금실 국정원장-한...'
-    url: https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526030
-- rank: 9
-  title: 민주당, 조희대 탄핵 추진 본격화...사법부 반발·내부 이견에 고심
-  status: 추가 확인
-  score: 5
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 2
+    news_count: 11
+    outlet_count: 9
     public_actor: 민주당
   sources:
-  - title: 與, 쟁점입법·曺탄핵 추진에 野반발…'한준호·강금실' 공방도 격화
-    url: https://www.yna.co.kr/view/AKR20261205034100001?input=1195m
-  - title: 민주당, 조희대 탄핵 추진 본격화...사법부 반발·내부 이견에 고심
-    url: https://www.ntoday.co.kr/news/articleView.html?idxno=131415
-- rank: 10
-  title: '''사상 최대'' 정부 예산안…경기도 역차별 논란'
+  - title: 예산 고개 넘자마자 연말 정국 급랭 조짐
+    url: https://www.ulsanpress.net/news/articleView.html?idxno=588411
+  - title: '''曺 탄핵'' 격돌…판사들 3차례 집단 반발, 정국은 일촉즉발'
+    url: https://www.newsgn.com/news/articleView.html?idxno=590315
+  - title: 정청래 "민주당 쇄신"…김민석 "원칙있게 정리"
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261206161359ECi
+- rank: 5
+  title: 서울중앙지법 오늘 판사회의…조희대 탄핵 추진 논의
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 19
+    public_actor: 민주당
+  sources:
+  - title: 李대통령 지지율 35.3%·1%p↓…민주 32.2%·국힘 42.7%[리얼미터]
+    url: https://news.einfomax.co.kr/news/articleView.html?idxno=4448237
+  - title: '[속보] 李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주...'
+    url: https://www.dt.co.kr/article/12099185?ref=naver
+  - title: 오늘부터 '릴레이 판사회의'…전국 법원으로 번지는 '탄핵 반발'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790023.html
+- rank: 6
+  title: 민주당, 조희대 탄핵 속도전…이르면 15일 본회의 표결
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 4
+    outlet_count: 4
+    public_actor: 민주당
+  sources:
+  - title: '''조희대 탄핵'' 운명의 한주…사활 건 與野 ''강대강'' 예고'
+    url: https://www.nocutnews.co.kr/news/6617712?utm_source=naver&utm_medium=article&utm_campaign=20261207063934
+  - title: 조희대 대법원장 탄핵 속도전…여야 정면충돌 초읽기
+    url: https://www.ksilbo.co.kr/news/articleView.html?idxno=1074476
+  - title: 민주당, '조희대 탄핵' 9일 의총 보고… 이르면 15일 본회의 처리 가능성
+    url: http://www.metroseoul.co.kr/article/20261206500243
+- rank: 7
+  title: ‘曺 탄핵 열차’ 시동에 연쇄 반발…전국 법원 들썩이고 野·시민사회...
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 3
+    outlet_count: 2
+    public_actor: 국회
+  sources:
+  - title: ‘曺 탄핵 열차’ 시동에 연쇄 반발…전국 법원 들썩이고 野·시민사회...
+    url: https://www.dt.co.kr/article/12099137?ref=naver
+  - title: 9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박(종합)
+    url: https://www.yna.co.kr/view/AKR20261205045951001?input=1195m
+  - title: 9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박
+    url: https://www.yna.co.kr/view/AKR20261205045900001?input=1195m
+- rank: 8
+  title: 사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것”
+  status: 추가 확인
+  score: 5
+  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 3
+    outlet_count: 2
+    public_actor: 확인 중
+  sources:
+  - title: 대법원장 탄핵 절차 본격 돌입…이르면 15일 처리
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008880157&plink=ORI&cooper=NAVER
+  - title: 대법원장 탄핵 절차 본격 돌입…술렁이는 사법부
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008879974&plink=ORI&cooper=NAVER
+  - title: 사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것”
+    url: https://www.hani.co.kr/arti/politics/politics_general/1290751.html
+- rank: 9
+  title: '''학력누락 논란'' 한준호 행안부장관 후보, 중수청에 고발당해[간추린 주말 뉴스]'
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 1
     outlet_count: 1
-    public_actor: 정부
+    public_actor: 장관
   sources:
-  - title: '''사상 최대'' 정부 예산안…경기도 역차별 논란'
-    url: https://www.obsnews.co.kr/news/articleView.html?idxno=1546117
+  - title: '''학력누락 논란'' 한준호 행안부장관 후보, 중수청에 고발당해[간추린 주...'
+    url: https://www.newsis.com/view/NISX20261206_0003897752
