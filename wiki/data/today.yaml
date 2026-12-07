@@ -1,144 +1,161 @@
-generated_at: '2026-12-06T23:01:05+00:00'
-source_date: 2026-12-06T230100Z
+generated_at: '2026-12-07T23:02:44+00:00'
+source_date: 2026-12-07T230239Z
 window_hours: 72
 items:
 - rank: 1
-  title: 與 '조희대 260쪽 탄핵소추안'? 전국 판사 줄줄이 규탄회의·성명
+  title: 민주당, 오늘 의원총회서 조희대 탄핵소추안 보고
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 민주당, 의원
+  sources:
+  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
+    url: https://www.kukinews.com/article/view/kuk202612080004
+  - title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890012.html
+  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
+    url: https://www.hg-times.com/news/articleView.html?idxno=307689
+- rank: 2
+  title: 與 김한규 "조희대 탄핵소추안, 9일 발의하는 것이 원칙"
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 국회, 대표, 민주당, 의원
+  sources:
+  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
+    url: https://slownews.kr/170823
+  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
+    url: https://www.hg-times.com/news/articleView.html?idxno=307689
+  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
+    url: https://www.khan.co.kr/article/202612080734001
+- rank: 3
+  title: 민주, 의원총회 하루 앞당겨..."조희대 탄핵안 보고"
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 17
-    public_actor: 개혁신당, 민주당
+    public_actor: 민주당, 의원
   sources:
-  - title: '''조희대 탄핵'' 이번 주 격랑…연쇄 판사회의 속 민주당 발의 채비'
-    url: https://www.straightnews.co.kr/news/articleView.html?idxno=317041
-  - title: 與 '조희대 260쪽 탄핵소추안'? 전국 판사 줄줄이 규탄회의·성명
-    url: https://www.pennmike.com/news/articleView.html?idxno=133649
-  - title: '''조희대 탄핵'' 반발 전국으로… 일선 법원 연쇄 판사회의'
-    url: https://www.newscj.com/news/articleView.html?idxno=3455176
-- rank: 2
-  title: 민주, 曺 탄핵 속도…9일 의총 보고
+  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
+    url: https://www.kukinews.com/article/view/kuk202612080004
+  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
+    url: https://slownews.kr/170823
+  - title: 민주당, 조희대 대법원장 탄핵안 공유…발의·표결 시점 논의
+    url: https://www.jnilbo.com/news/articleView.html?idxno=90000090979
+- rank: 4
+  title: 신장식 "조희대 탄핵소추안, 10일 본회의서 처리하자"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 18
-    public_actor: 국민의힘, 국회
+    outlet_count: 17
+    public_actor: 개혁신당, 국민의힘, 국회, 민주당
   sources:
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261207010100011?input=1195m
-  - title: '''전국 최대'' 서울중앙지법, 오늘 판사회의… ''曺 탄핵 반대'' 입장 전망'
-    url: https://www.hankookilbo.com/news/article/A2026120706510000983?did=NA
-  - title: 서울중앙지법 오늘 연쇄 판사회의…'曺탄핵 규탄' 입장 낼듯
-    url: https://www.slist.kr/news/articleView.html?idxno=787575
-- rank: 3
-  title: 한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 16건, 매체 9곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 16
-    outlet_count: 9
-    public_actor: 장관
-  sources:
-  - title: 한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로
-    url: https://www.hani.co.kr/arti/politics/assembly/1290776.html
-  - title: 개각 후보자 5명 10일부터 청문회…한준호·강금실 검증 쟁점
-    url: https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093233
-  - title: 중수청 고발·외신 보도까지…한준호 논란 가열
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261206154146VQx
-- rank: 4
-  title: 여당, 조희대 탄핵소추안 9일 보고…15일 처리 검토
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 11건, 매체 9곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 11
-    outlet_count: 9
-    public_actor: 민주당
-  sources:
-  - title: 예산 고개 넘자마자 연말 정국 급랭 조짐
-    url: https://www.ulsanpress.net/news/articleView.html?idxno=588411
-  - title: '''曺 탄핵'' 격돌…판사들 3차례 집단 반발, 정국은 일촉즉발'
-    url: https://www.newsgn.com/news/articleView.html?idxno=590315
-  - title: 정청래 "민주당 쇄신"…김민석 "원칙있게 정리"
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261206161359ECi
+  - title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890012.html
+  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
+    url: https://www.hg-times.com/news/articleView.html?idxno=307689
+  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
+    url: https://www.khan.co.kr/article/202612080734001
 - rank: 5
-  title: 서울중앙지법 오늘 판사회의…조희대 탄핵 추진 논의
+  title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
   status: 정식 검토
-  score: 7
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 민주당, 의원
+  sources:
+  - title: 김병주 "한준호, 국민정서 건드려…낙마 수준까진 아냐"[한판승부]
+    url: https://www.nocutnews.co.kr/news/6618346?utm_source=naver&utm_medium=article&utm_campaign=20261208080046
+  - title: '[동그라미 만평] 나는 침묵했다.'
+    url: https://www.goodmorningcc.com/news/articleView.html?idxno=457299
+  - title: '''징역 9년'' 이상민, 열흘 뒤 풀려나나...대법원 선고 ''감감무소식'''
+    url: https://www.jibs.co.kr/news/articles/articlesDetail/68383?feed=na
+- rank: 6
+  title: '[AM-PM] 민주당, 의총서 조희대 대법원장 탄핵안 논의 外'
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 민주당, 의원
+  sources:
+  - title: '''징역 9년'' 이상민, 열흘 뒤 풀려나나...대법원 선고 ''감감무소식'''
+    url: https://www.jibs.co.kr/news/articles/articlesDetail/68383?feed=na
+  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
+    url: https://www.kukinews.com/article/view/kuk202612080004
+  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
+    url: https://slownews.kr/170823
+- rank: 7
+  title: 경찰, 시험 부정행위TF 47건 조사 중…자체 첩보로 3건 수사
+  status: 추가 확인
+  score: 6
   summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 19
-    public_actor: 민주당
+    public_actor: 확인 중
   sources:
-  - title: 李대통령 지지율 35.3%·1%p↓…민주 32.2%·국힘 42.7%[리얼미터]
-    url: https://news.einfomax.co.kr/news/articleView.html?idxno=4448237
-  - title: '[속보] 李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주...'
-    url: https://www.dt.co.kr/article/12099185?ref=naver
-  - title: 오늘부터 '릴레이 판사회의'…전국 법원으로 번지는 '탄핵 반발'
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790023.html
-- rank: 6
-  title: 민주당, 조희대 탄핵 속도전…이르면 15일 본회의 표결
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 4
-    outlet_count: 4
-    public_actor: 민주당
-  sources:
-  - title: '''조희대 탄핵'' 운명의 한주…사활 건 與野 ''강대강'' 예고'
-    url: https://www.nocutnews.co.kr/news/6617712?utm_source=naver&utm_medium=article&utm_campaign=20261207063934
-  - title: 조희대 대법원장 탄핵 속도전…여야 정면충돌 초읽기
-    url: https://www.ksilbo.co.kr/news/articleView.html?idxno=1074476
-  - title: 민주당, '조희대 탄핵' 9일 의총 보고… 이르면 15일 본회의 처리 가능성
-    url: http://www.metroseoul.co.kr/article/20261206500243
-- rank: 7
-  title: ‘曺 탄핵 열차’ 시동에 연쇄 반발…전국 법원 들썩이고 野·시민사회...
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 3
-    outlet_count: 2
-    public_actor: 국회
-  sources:
-  - title: ‘曺 탄핵 열차’ 시동에 연쇄 반발…전국 법원 들썩이고 野·시민사회...
-    url: https://www.dt.co.kr/article/12099137?ref=naver
-  - title: 9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박(종합)
-    url: https://www.yna.co.kr/view/AKR20261205045951001?input=1195m
-  - title: 9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박
-    url: https://www.yna.co.kr/view/AKR20261205045900001?input=1195m
+  - title: '''李대통령과 내란특수본 동행'' 논란에 김종철 "수사상황 보고 안 받아" ...'
+    url: https://www.fnnews.com/news/202612071832173906
+  - title: 경찰, 시험 부정행위TF 47건 조사 중…자체 첩보로 3건 수사
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732021&ref=A
+  - title: 경찰, 시험 부정행위 47건 수사…“공범·배후까지 엄정 수사”
+    url: https://www.hani.co.kr/arti/society/society_general/1290907.html
 - rank: 8
-  title: 사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것”
+  title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
   status: 추가 확인
   score: 5
-  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 3
+    news_count: 2
+    outlet_count: 2
+    public_actor: 민주당
+  sources:
+  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
+    url: https://www.khan.co.kr/article/202612080734001
+  - title: 與, 의총 앞당겨 오늘 ‘曺 탄핵안’ 보고… 10일 본회의 의결 가능성
+    url: https://www.donga.com/news/Politics/article/all/20261208/135159181/2
+- rank: 9
+  title: 서울교육감 후보 단일화 과정 '대납 의혹' 6명 기소
+  status: 기존 이슈와 함께 검토
+  score: 4
+  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 5
+    outlet_count: 5
+    public_actor: 확인 중
+  sources:
+  - title: 서울시교육감 단일화 경선 참가비 대신 냈나…정근식 캠프 관계자 6명 ...
+    url: https://www.fnnews.com/news/202612071939141260
+  - title: 서울교육감 후보 단일화 '참가비 대납'… 정근식 캠프 관계자 6명 기소
+    url: https://www.hankookilbo.com/news/article/A2026120718370000271?did=NA
+  - title: '''서울교육감 단일화 경선 참가비 대납'' 정근식 캠프 관계자 등 6명 기소'
+    url: https://www.news1.kr/society/court-prosecution/6378878
+  related_issue: local-election-nomination-2026
+- rank: 10
+  title: 네이버 노사, 계열사 통합교섭 갈등…중앙노동위 재심 청구
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 2
     outlet_count: 2
     public_actor: 확인 중
   sources:
-  - title: 대법원장 탄핵 절차 본격 돌입…이르면 15일 처리
-    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008880157&plink=ORI&cooper=NAVER
-  - title: 대법원장 탄핵 절차 본격 돌입…술렁이는 사법부
-    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008879974&plink=ORI&cooper=NAVER
-  - title: 사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것”
-    url: https://www.hani.co.kr/arti/politics/politics_general/1290751.html
-- rank: 9
-  title: '''학력누락 논란'' 한준호 행안부장관 후보, 중수청에 고발당해[간추린 주말 뉴스]'
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 장관
-  sources:
-  - title: '''학력누락 논란'' 한준호 행안부장관 후보, 중수청에 고발당해[간추린 주...'
-    url: https://www.newsis.com/view/NISX20261206_0003897752
+  - title: 네이버 통합교섭 갈등, 중앙노동위로…노조 "재심 청구"
+    url: https://www.ddaily.co.kr/page/view/2026120717325903494
+  - title: 네이버 노조, 계열사까지 통합교섭 요구…지노위 기각에 재심 청구
+    url: https://www.joongangenews.com/news/articleView.html?idxno=569332
