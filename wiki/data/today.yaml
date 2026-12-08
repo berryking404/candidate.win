@@ -1,161 +1,164 @@
-generated_at: '2026-12-07T23:02:44+00:00'
-source_date: 2026-12-07T230239Z
+generated_at: '2026-12-08T23:01:29+00:00'
+source_date: 2026-12-08T230125Z
 window_hours: 72
 items:
 - rank: 1
-  title: 민주당, 오늘 의원총회서 조희대 탄핵소추안 보고
+  title: 김민석 "조희대 탄핵, 민주주의 큰 획.. 가장 이른 시기 표결"
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 16
-    public_actor: 민주당, 의원
+    public_actor: 개혁신당, 국회, 민주당
   sources:
-  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
-    url: https://www.kukinews.com/article/view/kuk202612080004
-  - title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890012.html
-  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
-    url: https://www.hg-times.com/news/articleView.html?idxno=307689
+  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
+  - title: '[전국 주요 신문 사설](9일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261209018100011?input=1195m
+  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
+    url: https://www.hankyung.com/article/2026120979637
 - rank: 2
-  title: 與 김한규 "조희대 탄핵소추안, 9일 발의하는 것이 원칙"
+  title: 정점식 "曺 탄핵기각시 與의원 총사퇴·자진해산하라" [대법원장 탄핵 ...
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 14건, 매체 11곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국회, 대표, 민주당, 의원
-  sources:
-  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
-    url: https://slownews.kr/170823
-  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
-    url: https://www.hg-times.com/news/articleView.html?idxno=307689
-  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
-    url: https://www.khan.co.kr/article/202612080734001
-- rank: 3
-  title: 민주, 의원총회 하루 앞당겨..."조희대 탄핵안 보고"
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 17
+    news_count: 14
+    outlet_count: 11
     public_actor: 민주당, 의원
   sources:
-  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
-    url: https://www.kukinews.com/article/view/kuk202612080004
-  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
-    url: https://slownews.kr/170823
-  - title: 민주당, 조희대 대법원장 탄핵안 공유…발의·표결 시점 논의
-    url: https://www.jnilbo.com/news/articleView.html?idxno=90000090979
-- rank: 4
-  title: 신장식 "조희대 탄핵소추안, 10일 본회의서 처리하자"
+  - title: 조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표...
+    url: https://www.news1.kr/politics/assembly/6380383
+  - title: ‘계엄 적극 안막아’가 曺 탄핵 첫 사유… “파면 요건으로 부족” 지...
+    url: https://www.donga.com/news/Politics/article/all/20261209/135165729/2
+  - title: 與, 曺탄핵안 내일 발의·금주처리…대법원장 탄핵심판 초읽기(종합2보...
+    url: https://www.yna.co.kr/view/AKR20261208123252001?input=1195m
+- rank: 3
+  title: 정점식, 與 향해 "曺 탄핵 기각 시 의원직 총사퇴·당 해산 약속하라"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 17건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 17
+    outlet_count: 14
+    public_actor: 민주당, 의원
+  sources:
+  - title: 조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표...
+    url: https://www.news1.kr/politics/assembly/6380383
+  - title: ‘계엄 적극 안막아’가 曺 탄핵 첫 사유… “파면 요건으로 부족” 지...
+    url: https://www.donga.com/news/Politics/article/all/20261209/135165729/2
+  - title: 與, 曺탄핵안 내일 발의·금주처리…대법원장 탄핵심판 초읽기(종합2보...
+    url: https://www.yna.co.kr/view/AKR20261208123252001?input=1195m
+- rank: 4
+  title: 정점식 “탄핵 기각 시 민주당 총사퇴·자진 해산 약속하라”
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 17
+    outlet_count: 18
     public_actor: 개혁신당, 국민의힘, 국회, 민주당
   sources:
-  - title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890012.html
-  - title: 민주, 오늘 조희대 탄핵안 의총 보고…9일 본회의 보고 가시화
-    url: https://www.hg-times.com/news/articleView.html?idxno=307689
-  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
-    url: https://www.khan.co.kr/article/202612080734001
+  - title: 민주당, '조희대 탄핵안' 이번 주 처리…초유의 대법원장 탄핵 임박
+    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235322
+  - title: 조희대 탄핵 놓고 여야 정면충돌…국민의힘, 국회·장외 전면전
+    url: https://www.newsian.co.kr/news/articleView.html?idxno=102857
+  - title: 민주당, 대법원장 탄핵안 공개·오늘 발의…국힘 “착란성 집단 사고”
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733678&ref=A
 - rank: 5
-  title: 민주당, '조희대 탄핵' 정조준…오늘 의총 열고 탄핵안 보고
+  title: 정점식 "조희대 탄핵 기각 시 의원직 총사퇴·민주당 해산 하라"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 16
+    news_count: 4
+    outlet_count: 4
     public_actor: 민주당, 의원
   sources:
-  - title: 김병주 "한준호, 국민정서 건드려…낙마 수준까진 아냐"[한판승부]
-    url: https://www.nocutnews.co.kr/news/6618346?utm_source=naver&utm_medium=article&utm_campaign=20261208080046
-  - title: '[동그라미 만평] 나는 침묵했다.'
-    url: https://www.goodmorningcc.com/news/articleView.html?idxno=457299
-  - title: '''징역 9년'' 이상민, 열흘 뒤 풀려나나...대법원 선고 ''감감무소식'''
-    url: https://www.jibs.co.kr/news/articles/articlesDetail/68383?feed=na
+  - title: 與, 조희대 '정년 D-179'에 탄핵안 발의... 국힘 "헌정질서 유린 범죄행...
+    url: http://www.joseilbo.com/news/news_read.php?uid=581355&class=32&grp=
+  - title: 정점식 "조희대 탄핵 기각 시 의원직 총사퇴·민주당 해산 하라"
+    url: http://www.sisafocus.co.kr/news/articleView.html?idxno=368654
+  - title: 정점식, '조희대 탄핵안' 예고에 "모든 수단 동원해 대응"
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008883437&plink=ORI&cooper=NAVER
 - rank: 6
-  title: '[AM-PM] 민주당, 의총서 조희대 대법원장 탄핵안 논의 外'
+  title: 민주당, 조희대 대법원장 탄핵소추안 공개…국회 절차 본격화
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 16
-    public_actor: 민주당, 의원
+    outlet_count: 17
+    public_actor: 개혁신당, 국회, 민주당
   sources:
-  - title: '''징역 9년'' 이상민, 열흘 뒤 풀려나나...대법원 선고 ''감감무소식'''
-    url: https://www.jibs.co.kr/news/articles/articlesDetail/68383?feed=na
-  - title: 與, 오늘 ‘조희대 탄핵안’ 의총서 보고…본회의 보고 시점 등 논의될...
-    url: https://www.kukinews.com/article/view/kuk202612080004
-  - title: '스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...'
-    url: https://slownews.kr/170823
+  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
+  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
+    url: https://www.hankyung.com/article/2026120979637
+  - title: 민주당, 조희대 대법원장 탄핵소추안 공개…국회 절차 본격화
+    url: http://www.biztribune.co.kr/news/articleView.html?idxno=363992
 - rank: 7
-  title: 경찰, 시험 부정행위TF 47건 조사 중…자체 첩보로 3건 수사
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  title: 한준호 '인종 비하 발언' 해외서도 논란…외교부에 정부 대응 요구 민원
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 8
+    outlet_count: 8
+    public_actor: 정부
+  sources:
+  - title: 한준호 의혹 총정리…학력·경력·정치자금 논란과 해명은
+    url: https://www.topstarnews.net/news/articleView.html?idxno=16296869
+  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기됐다
+    url: https://www.joongang.co.kr/article/25485741
+  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733160&ref=A
+- rank: 8
+  title: 한준호 '인종 비하' 발언에…"외교부가 대응해달라" 민원 제기
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 9건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 9
+    outlet_count: 9
+    public_actor: 국회
+  sources:
+  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기됐다
+    url: https://www.joongang.co.kr/article/25485741
+  - title: '"한준호 ''인종'' 발언에 대응해달라"…외교부에 민원 접수'
+    url: https://www.obsnews.co.kr/news/articleView.html?idxno=1546409
+  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733160&ref=A
+- rank: 9
+  title: 與 '조희대 탄핵안' 공개에…국힘 "처음부터 끝까지 궤변"
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 19
-    public_actor: 확인 중
-  sources:
-  - title: '''李대통령과 내란특수본 동행'' 논란에 김종철 "수사상황 보고 안 받아" ...'
-    url: https://www.fnnews.com/news/202612071832173906
-  - title: 경찰, 시험 부정행위TF 47건 조사 중…자체 첩보로 3건 수사
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732021&ref=A
-  - title: 경찰, 시험 부정행위 47건 수사…“공범·배후까지 엄정 수사”
-    url: https://www.hani.co.kr/arti/society/society_general/1290907.html
-- rank: 8
-  title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
-  status: 추가 확인
-  score: 5
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 2
+    outlet_count: 13
     public_actor: 민주당
   sources:
-  - title: 민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯
-    url: https://www.khan.co.kr/article/202612080734001
-  - title: 與, 의총 앞당겨 오늘 ‘曺 탄핵안’ 보고… 10일 본회의 의결 가능성
-    url: https://www.donga.com/news/Politics/article/all/20261208/135159181/2
-- rank: 9
-  title: 서울교육감 후보 단일화 과정 '대납 의혹' 6명 기소
-  status: 기존 이슈와 함께 검토
-  score: 4
-  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 5
-    public_actor: 확인 중
-  sources:
-  - title: 서울시교육감 단일화 경선 참가비 대신 냈나…정근식 캠프 관계자 6명 ...
-    url: https://www.fnnews.com/news/202612071939141260
-  - title: 서울교육감 후보 단일화 '참가비 대납'… 정근식 캠프 관계자 6명 기소
-    url: https://www.hankookilbo.com/news/article/A2026120718370000271?did=NA
-  - title: '''서울교육감 단일화 경선 참가비 대납'' 정근식 캠프 관계자 등 6명 기소'
-    url: https://www.news1.kr/society/court-prosecution/6378878
-  related_issue: local-election-nomination-2026
+  - title: '[전국 주요 신문 사설](9일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261209018100011?input=1195m
+  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
+  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
+    url: https://www.hankyung.com/article/2026120979637
 - rank: 10
-  title: 네이버 노사, 계열사 통합교섭 갈등…중앙노동위 재심 청구
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  title: 與, 대법원장 탄핵소추안 오늘 발의…헌정사상 두 번째
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 8건, 매체 7곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 확인 중
+    news_count: 8
+    outlet_count: 7
+    public_actor: 개혁신당
   sources:
-  - title: 네이버 통합교섭 갈등, 중앙노동위로…노조 "재심 청구"
-    url: https://www.ddaily.co.kr/page/view/2026120717325903494
-  - title: 네이버 노조, 계열사까지 통합교섭 요구…지노위 기각에 재심 청구
-    url: https://www.joongangenews.com/news/articleView.html?idxno=569332
+  - title: 국힘 "탄핵사유, 모조리 궤변"…개혁신당과 오늘 공동성명[오늘아침]
+    url: https://www.nocutnews.co.kr/news/6619008?utm_source=naver&utm_medium=article&utm_campaign=20261209074458
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261209015700011?input=1195m
+  - title: 與, 오늘 조희대 탄핵안 발의… 10~12일 본회의 표결 전망
+    url: https://www.newscj.com/news/articleView.html?idxno=3455862
