@@ -1,164 +1,154 @@
-generated_at: '2026-12-08T23:01:29+00:00'
-source_date: 2026-12-08T230125Z
+generated_at: '2026-12-09T23:01:36+00:00'
+source_date: 2026-12-09T230133Z
 window_hours: 72
 items:
 - rank: 1
-  title: 김민석 "조희대 탄핵, 민주주의 큰 획.. 가장 이른 시기 표결"
+  title: 靑, 한준호 논란에 "내일 청문회서 책임 있게 답변할 것으로 기대"
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 19
+    public_actor: 국회, 민주당, 장관
+  sources:
+  - title: 조선일보 "한준호, 장관 되겠다며 버텨… 민주당 후보라 그럴 수 있어"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339040
+  - title: 靑 “한준호, 장관 임명되면 리더십 발휘할 분…대통령이 역량 높이 사...
+    url: https://www.munhwa.com/article/11637562?ref=naver
+  - title: '[투나잇이슈] 한준호 인사청문회 앞두고 여야 격돌…쟁점은?'
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261209225159RYy
+- rank: 2
+  title: 인천시 대설 대응 우수 지방정부 선정… 행정안전부 장관 표창
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 14건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 14
+    outlet_count: 14
+    public_actor: 장관, 정부
+  sources:
+  - title: 인천시, 대설 대응 '행안부 장관' 표창 및 '생활체육 공모 선정' 국비 1...
+    url: https://www.cstimes.com/news/articleView.html?idxno=731367
+  - title: 인천시, 대설특보 5차례에도 피해 0건…행안부 장관 표창
+    url: https://www.globalepic.co.kr/view.php?ud=202612091726437306e1e092a28_29
+  - title: 인천시, 겨울철 한파 대응 종합대책 추진 및 대설 분야 우수 지방정부 ...
+    url: http://www.breaknews.com/1258160
+- rank: 3
+  title: '"헌정사상 첫 사례 되나"…조희대 대법원장 탄핵소추안 본회의 표결 추...'
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 19
+    public_actor: 국회, 민주당, 의원, 장관, 정부
+  sources:
+  - title: '[AI 10년 전 오늘] 황교안 대통령 권한대행 공식 업무 개시…첫 조치는...'
+    url: http://www.sisunnews.co.kr/news/articleView.html?idxno=250375
+  - title: 이기인 의원, 대법원장 탄핵반대 ‘단식’ 열흘만에 중단
+    url: https://www.munhwa.com/article/11637603?ref=naver
+  - title: '‘양치기 소년’ 한준호, 인사청문회 버틸 수 있을까: 슬로우레터 12월...'
+    url: https://slownews.kr/170962
+- rank: 4
+  title: 與, 10일 曺 대법원장 탄핵소추안 표결 추진
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 12
+    public_actor: 국회, 민주당, 의원
+  sources:
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261210022700011?input=1195m
+  - title: 與, 오늘 '曺탄핵안' 표결 추진…헌정사 첫 탄핵안 가결 초읽기
+    url: https://www.slist.kr/news/articleView.html?idxno=788562
+  - title: 與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기
+    url: https://www.yna.co.kr/view/AKR20261209180500001?input=1195m
+- rank: 5
+  title: 조희대 탄핵안 이르면 오늘 표결…이 시각 국회
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 16
-    public_actor: 개혁신당, 국회, 민주당
+    public_actor: 국회, 민주당, 의원, 장관, 정부
   sources:
-  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
-  - title: '[전국 주요 신문 사설](9일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261209018100011?input=1195m
-  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
-    url: https://www.hankyung.com/article/2026120979637
-- rank: 2
-  title: 정점식 "曺 탄핵기각시 與의원 총사퇴·자진해산하라" [대법원장 탄핵 ...
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 14건, 매체 11곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 14
-    outlet_count: 11
-    public_actor: 민주당, 의원
-  sources:
-  - title: 조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표...
-    url: https://www.news1.kr/politics/assembly/6380383
-  - title: ‘계엄 적극 안막아’가 曺 탄핵 첫 사유… “파면 요건으로 부족” 지...
-    url: https://www.donga.com/news/Politics/article/all/20261209/135165729/2
-  - title: 與, 曺탄핵안 내일 발의·금주처리…대법원장 탄핵심판 초읽기(종합2보...
-    url: https://www.yna.co.kr/view/AKR20261208123252001?input=1195m
-- rank: 3
-  title: 정점식, 與 향해 "曺 탄핵 기각 시 의원직 총사퇴·당 해산 약속하라"
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 17건, 매체 14곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 17
-    outlet_count: 14
-    public_actor: 민주당, 의원
-  sources:
-  - title: 조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표...
-    url: https://www.news1.kr/politics/assembly/6380383
-  - title: ‘계엄 적극 안막아’가 曺 탄핵 첫 사유… “파면 요건으로 부족” 지...
-    url: https://www.donga.com/news/Politics/article/all/20261209/135165729/2
-  - title: 與, 曺탄핵안 내일 발의·금주처리…대법원장 탄핵심판 초읽기(종합2보...
-    url: https://www.yna.co.kr/view/AKR20261208123252001?input=1195m
-- rank: 4
-  title: 정점식 “탄핵 기각 시 민주당 총사퇴·자진 해산 약속하라”
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 개혁신당, 국민의힘, 국회, 민주당
-  sources:
-  - title: 민주당, '조희대 탄핵안' 이번 주 처리…초유의 대법원장 탄핵 임박
-    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235322
-  - title: 조희대 탄핵 놓고 여야 정면충돌…국민의힘, 국회·장외 전면전
-    url: https://www.newsian.co.kr/news/articleView.html?idxno=102857
-  - title: 민주당, 대법원장 탄핵안 공개·오늘 발의…국힘 “착란성 집단 사고”
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733678&ref=A
-- rank: 5
-  title: 정점식 "조희대 탄핵 기각 시 의원직 총사퇴·민주당 해산 하라"
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  - title: '[전국 주요 신문 톱뉴스](10일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261210026100011?input=1195m
+  - title: '‘양치기 소년’ 한준호, 인사청문회 버틸 수 있을까: 슬로우레터 12월...'
+    url: https://slownews.kr/170962
+  - title: 조선일보 "한준호, 장관 되겠다며 버텨… 민주당 후보라 그럴 수 있어"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339040
+- rank: 6
+  title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 4건, 매체 3곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 4
-    outlet_count: 4
-    public_actor: 민주당, 의원
+    outlet_count: 3
+    public_actor: 확인 중
   sources:
-  - title: 與, 조희대 '정년 D-179'에 탄핵안 발의... 국힘 "헌정질서 유린 범죄행...
-    url: http://www.joseilbo.com/news/news_read.php?uid=581355&class=32&grp=
-  - title: 정점식 "조희대 탄핵 기각 시 의원직 총사퇴·민주당 해산 하라"
-    url: http://www.sisafocus.co.kr/news/articleView.html?idxno=368654
-  - title: 정점식, '조희대 탄핵안' 예고에 "모든 수단 동원해 대응"
-    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008883437&plink=ORI&cooper=NAVER
-- rank: 6
-  title: 민주당, 조희대 대법원장 탄핵소추안 공개…국회 절차 본격화
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  - title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
+    url: https://www.ytn.co.kr/_ln/0115_202612092149321387
+  - title: '''흙수저 서사'' 줄줄이 허점…한준호 청문회 쟁점 총정리'
+    url: https://news.jtbc.co.kr/article/NB12332195?influxDiv=NAVER
+  - title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
+    url: https://www.ytn.co.kr/_ln/0115_202612091755168493
+- rank: 7
+  title: 조희대 탄핵소추안…민주 “이번주 처리”
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 5건, 매체 3곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 17
-    public_actor: 개혁신당, 국회, 민주당
+    news_count: 5
+    outlet_count: 3
+    public_actor: 확인 중
   sources:
+  - title: '[뷰리핑] 민주, ‘조희대 탄핵안’ 이번주 처리'
+    url: https://www.hani.co.kr/arti/politics/politics_general/1291148.html
   - title: '[전국 주요 신문 톱뉴스](9일 조간)'
     url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
-  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
-    url: https://www.hankyung.com/article/2026120979637
-  - title: 민주당, 조희대 대법원장 탄핵소추안 공개…국회 절차 본격화
-    url: http://www.biztribune.co.kr/news/articleView.html?idxno=363992
-- rank: 7
-  title: 한준호 '인종 비하 발언' 해외서도 논란…외교부에 정부 대응 요구 민원
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 8
-    outlet_count: 8
-    public_actor: 정부
-  sources:
-  - title: 한준호 의혹 총정리…학력·경력·정치자금 논란과 해명은
-    url: https://www.topstarnews.net/news/articleView.html?idxno=16296869
-  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기됐다
-    url: https://www.joongang.co.kr/article/25485741
-  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733160&ref=A
+  - title: 조희대 탄핵소추안…민주 “이번주 처리”
+    url: https://www.hani.co.kr/arti/politics/politics_general/1291133.html
 - rank: 8
-  title: 한준호 '인종 비하' 발언에…"외교부가 대응해달라" 민원 제기
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 9건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  title: '[AM-PM] ''거짓말 논란'' 한준호 행안장관 후보 인사청문회 外'
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 9
-    outlet_count: 9
+    news_count: 1
+    outlet_count: 1
+    public_actor: 장관
+  sources:
+  - title: '[AM-PM] ''거짓말 논란'' 한준호 행안장관 후보 인사청문회 外'
+    url: http://www.yonhapnewstv.co.kr/news/MYH202612100655454in
+- rank: 9
+  title: '''학력·이력 논란'' 한준호, 오늘 국회 청문회… 여야 난타전 전망'
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
     public_actor: 국회
   sources:
-  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기됐다
-    url: https://www.joongang.co.kr/article/25485741
-  - title: '"한준호 ''인종'' 발언에 대응해달라"…외교부에 민원 접수'
-    url: https://www.obsnews.co.kr/news/articleView.html?idxno=1546409
-  - title: “한준호 ‘인종’ 발언에 대응해달라”…외교부에 민원 제기
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733160&ref=A
-- rank: 9
-  title: 與 '조희대 탄핵안' 공개에…국힘 "처음부터 끝까지 궤변"
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 13
-    public_actor: 민주당
-  sources:
-  - title: '[전국 주요 신문 사설](9일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261209018100011?input=1195m
-  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
-  - title: '"사상 두 번째" 초유의 사태 ''촉각''…대법원장 탄핵 ''전운'''
-    url: https://www.hankyung.com/article/2026120979637
+  - title: '''학력·이력 논란'' 한준호, 오늘 국회 청문회… 여야 난타전 전망'
+    url: https://www.hankookilbo.com/news/article/A2026121006450000124?did=NA
 - rank: 10
-  title: 與, 대법원장 탄핵소추안 오늘 발의…헌정사상 두 번째
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 8건, 매체 7곳에서 확인된 공적 쟁점입니다.
+  title: 조희대 대법원장 탄핵을 둘러싼 배경과 핵심 쟁점은?
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 8
-    outlet_count: 7
-    public_actor: 개혁신당
+    news_count: 2
+    outlet_count: 2
+    public_actor: 확인 중
   sources:
-  - title: 국힘 "탄핵사유, 모조리 궤변"…개혁신당과 오늘 공동성명[오늘아침]
-    url: https://www.nocutnews.co.kr/news/6619008?utm_source=naver&utm_medium=article&utm_campaign=20261209074458
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261209015700011?input=1195m
-  - title: 與, 오늘 조희대 탄핵안 발의… 10~12일 본회의 표결 전망
-    url: https://www.newscj.com/news/articleView.html?idxno=3455862
+  - title: '"판사 집단행동은 정치중립 위반"...조희대 등 법관 48명 중수청 고발'
+    url: http://www.4th.kr/news/articleView.html?idxno=2123761
+  - title: 초유의 대법원장 탄핵 강행…가결땐 대법원장 대행 체제
+    url: https://www.hankyung.com/article/202612099255H
