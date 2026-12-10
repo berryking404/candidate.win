@@ -1,154 +1,164 @@
-generated_at: '2026-12-09T23:01:36+00:00'
-source_date: 2026-12-09T230133Z
+generated_at: '2026-12-10T23:00:59+00:00'
+source_date: 2026-12-10T230057Z
 window_hours: 72
 items:
 - rank: 1
-  title: 靑, 한준호 논란에 "내일 청문회서 책임 있게 답변할 것으로 기대"
+  title: 한준호 행안 장관 후보자, 학력·경력 논란 사과
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 19
-    public_actor: 국회, 민주당, 장관
+    outlet_count: 17
+    public_actor: 국민의힘, 대변인, 장관
   sources:
-  - title: 조선일보 "한준호, 장관 되겠다며 버텨… 민주당 후보라 그럴 수 있어"
-    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339040
-  - title: 靑 “한준호, 장관 임명되면 리더십 발휘할 분…대통령이 역량 높이 사...
-    url: https://www.munhwa.com/article/11637562?ref=naver
-  - title: '[투나잇이슈] 한준호 인사청문회 앞두고 여야 격돌…쟁점은?'
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261209225159RYy
+  - title: 경찰·중수청 수사받는 한준호…장관 되면 '이해충돌' 우려
+    url: https://www.nocutnews.co.kr/news/6620369?utm_source=naver&utm_medium=article&utm_campaign=20261211063522
+  - title: 한준호 행안장관 후보자 인사청문회…잇단 의혹 해명 속 적극 반박도(종...
+    url: https://www.dailian.co.kr/news/view/1726022/?sc=Naver
+  - title: 툭 하면 “기억 안 난다” “자료 못 찾아”…경찰계급도 잘 몰라(종합...
+    url: http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261211.22005003706
 - rank: 2
-  title: 인천시 대설 대응 우수 지방정부 선정… 행정안전부 장관 표창
+  title: 국회, 조희대 대법원장 탄핵소추안 ‘가결’…헌정사 최초
   status: 정식 검토
   score: 9
-  summary: 최근 보도 14건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 14
-    outlet_count: 14
-    public_actor: 장관, 정부
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국민의힘, 국회, 정부
   sources:
-  - title: 인천시, 대설 대응 '행안부 장관' 표창 및 '생활체육 공모 선정' 국비 1...
-    url: https://www.cstimes.com/news/articleView.html?idxno=731367
-  - title: 인천시, 대설특보 5차례에도 피해 0건…행안부 장관 표창
-    url: https://www.globalepic.co.kr/view.php?ud=202612091726437306e1e092a28_29
-  - title: 인천시, 겨울철 한파 대응 종합대책 추진 및 대설 분야 우수 지방정부 ...
-    url: http://www.breaknews.com/1258160
+  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
+    url: https://www.ajunews.com/view/20261211074855686
+  - title: '[대구·경북 조간 헤드라인]'
+    url: https://www.newsis.com/view/NISX20261211_0003904642
+  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3456612
 - rank: 3
-  title: '"헌정사상 첫 사례 되나"…조희대 대법원장 탄핵소추안 본회의 표결 추...'
+  title: 조희대 대법원장 탄핵소추안 국회 본회의 통과
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 19
-    public_actor: 국회, 민주당, 의원, 장관, 정부
+    outlet_count: 18
+    public_actor: 국민의힘, 국회, 민주당, 의원, 장관
   sources:
-  - title: '[AI 10년 전 오늘] 황교안 대통령 권한대행 공식 업무 개시…첫 조치는...'
-    url: http://www.sisunnews.co.kr/news/articleView.html?idxno=250375
-  - title: 이기인 의원, 대법원장 탄핵반대 ‘단식’ 열흘만에 중단
-    url: https://www.munhwa.com/article/11637603?ref=naver
-  - title: '‘양치기 소년’ 한준호, 인사청문회 버틸 수 있을까: 슬로우레터 12월...'
-    url: https://slownews.kr/170962
+  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
+    url: https://www.ajunews.com/view/20261211074855686
+  - title: 초유의 대법원장 탄핵심판…헌재, 오늘 주심 배당
+    url: http://www.joseilbo.com/news/news_read.php?uid=581576&class=32&grp=
+  - title: 사상 첫 대법원장 탄핵 현실로…전원합의체·사법행정 사실상 올스톱
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190032.html
 - rank: 4
-  title: 與, 10일 曺 대법원장 탄핵소추안 표결 추진
+  title: 조희대 대법원장 탄핵소추안 국회 통과‥헌정사 최초
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 12
-    public_actor: 국회, 민주당, 의원
+    outlet_count: 14
+    public_actor: 국회, 정부
   sources:
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261210022700011?input=1195m
-  - title: 與, 오늘 '曺탄핵안' 표결 추진…헌정사 첫 탄핵안 가결 초읽기
-    url: https://www.slist.kr/news/articleView.html?idxno=788562
-  - title: 與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기
-    url: https://www.yna.co.kr/view/AKR20261209180500001?input=1195m
+  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
+    url: https://www.ajunews.com/view/20261211074855686
+  - title: '[대구·경북 조간 헤드라인]'
+    url: https://www.newsis.com/view/NISX20261211_0003904642
+  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3456612
 - rank: 5
-  title: 조희대 탄핵안 이르면 오늘 표결…이 시각 국회
+  title: 조희대 대법원장 탄핵소추안 국회 통과…헌정사 첫 탄핵심판
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 의원, 장관, 정부
+    outlet_count: 15
+    public_actor: 국회, 민주당
   sources:
-  - title: '[전국 주요 신문 톱뉴스](10일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261210026100011?input=1195m
-  - title: '‘양치기 소년’ 한준호, 인사청문회 버틸 수 있을까: 슬로우레터 12월...'
-    url: https://slownews.kr/170962
-  - title: 조선일보 "한준호, 장관 되겠다며 버텨… 민주당 후보라 그럴 수 있어"
-    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339040
+  - title: '[오늘의 신문] 헌정사 첫 대법원장 탄핵소추·오늘 수능 성적 통지·이스...'
+    url: http://kor.theasian.asia/archives/424742
+  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3456612
+  - title: 헌정사 첫 '대법원장 탄핵안' 국회 통과
+    url: https://imnews.imbc.com/replay/2026/nwtoday/article/6872573_37012.html
 - rank: 6
-  title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 4건, 매체 3곳에서 확인된 공적 쟁점입니다.
+  title: 한준호 청문회, 학력·경력 논란 사과…여야 공방 격화
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 4
-    outlet_count: 3
-    public_actor: 확인 중
+    news_count: 5
+    outlet_count: 4
+    public_actor: 의원
   sources:
-  - title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
-    url: https://www.ytn.co.kr/_ln/0115_202612092149321387
-  - title: '''흙수저 서사'' 줄줄이 허점…한준호 청문회 쟁점 총정리'
-    url: https://news.jtbc.co.kr/article/NB12332195?influxDiv=NAVER
-  - title: 내일 한준호 청문회...'흙수저·학벌' 논란 소명될까
-    url: https://www.ytn.co.kr/_ln/0115_202612091755168493
+  - title: 조희대 탄핵 후폭풍에 인사청문까지…여야 대치 격화 [투데이 여의도 스...
+    url: https://www.segye.com/newsView/20261210520680?OutUrl=naver
+  - title: 한준호 인사청문회서 난타전…‘거짓말 논란’ 공방 격화
+    url: http://www.jndn.com/article.php?aid=1796896280444802093
+  - title: '"학력 콤플렉스 고백"에 "청문회 안 하면 안 되나" 초강수까지…한준호...'
+    url: https://www.idaegu.co.kr/news/articleView.html?idxno=567922
 - rank: 7
-  title: 조희대 탄핵소추안…민주 “이번주 처리”
-  status: 추가 확인
-  score: 6
+  title: 완도군, 폭염·한파 대응 '우수 지방정부' 선정
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 8
+    outlet_count: 8
+    public_actor: 정부
+  sources:
+  - title: 완도군, 자연재난 대응 우수 지방정부 선정…특교세 5000만원 확보
+    url: https://www.shinailbo.co.kr/news/articleView.html?idxno=5093780
+  - title: 완도군, 폭염·한파 대응 '우수 지방정부' 선정
+    url: https://www.cbci.co.kr/news/articleView.html?idxno=635057
+  - title: 완도군, 자연재난 대응 성과 인정...특별교부세 5천만 원 확보
+    url: https://www.thebigdata.co.kr/view.php?ud=202612101212376163e91b94b033_23
+- rank: 8
+  title: 조희대 대법원장 탄핵안 가결…민주당, 사법부 독립 침해 우려에도 강행 처리
+  status: 정식 검토
+  score: 7
   summary: 최근 보도 5건, 매체 3곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 5
     outlet_count: 3
-    public_actor: 확인 중
+    public_actor: 민주당
   sources:
-  - title: '[뷰리핑] 민주, ‘조희대 탄핵안’ 이번주 처리'
-    url: https://www.hani.co.kr/arti/politics/politics_general/1291148.html
-  - title: '[전국 주요 신문 톱뉴스](9일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261209018000011?input=1195m
-  - title: 조희대 탄핵소추안…민주 “이번주 처리”
-    url: https://www.hani.co.kr/arti/politics/politics_general/1291133.html
-- rank: 8
-  title: '[AM-PM] ''거짓말 논란'' 한준호 행안장관 후보 인사청문회 外'
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 장관
-  sources:
-  - title: '[AM-PM] ''거짓말 논란'' 한준호 행안장관 후보 인사청문회 外'
-    url: http://www.yonhapnewstv.co.kr/news/MYH202612100655454in
+  - title: 조희대 대법원장 탄핵안 가결…민주당, 사법부 독립 침해 우려에도 강행...
+    url: https://www.bbc.com/korean/articles/cqpv934kl9veo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
+  - title: '"침통, 완전 날벼락"…판사 일부 ''자성론''도 약해지나[조희대 탄핵안 가...'
+    url: https://www.newsis.com/view/NISX20261210_0003904094
+  - title: '''대법원장 탄핵 심판'' 눈앞…법관 사회 반발 다시 타오르나'
+    url: https://www.newsis.com/view/NISX20261209_0003902642
 - rank: 9
-  title: '''학력·이력 논란'' 한준호, 오늘 국회 청문회… 여야 난타전 전망'
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  title: '[속보] 조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵'
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
+    news_count: 20
+    outlet_count: 15
     public_actor: 국회
   sources:
-  - title: '''학력·이력 논란'' 한준호, 오늘 국회 청문회… 여야 난타전 전망'
-    url: https://www.hankookilbo.com/news/article/A2026121006450000124?did=NA
+  - title: '[속보] 조희대 대법원장에 탄핵 소추의결서 송달...직무 정지'
+    url: https://www.wikitree.co.kr/articles/1182226
+  - title: 조희대 탄핵소추안 '가결'...헌정사상 첫 직무정지 현실화
+    url: https://www.ytn.co.kr/_ln/0101_202612101913442645
+  - title: '[속보] 삼권분립 허문 광기의 탄핵열차…헌정사 첫 대법원장 권한정지'
+    url: https://www.kmib.co.kr/article/20261210501763
 - rank: 10
-  title: 조희대 대법원장 탄핵을 둘러싼 배경과 핵심 쟁점은?
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  title: 조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 10건, 매체 7곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 확인 중
+    news_count: 10
+    outlet_count: 7
+    public_actor: 국회
   sources:
-  - title: '"판사 집단행동은 정치중립 위반"...조희대 등 법관 48명 중수청 고발'
-    url: http://www.4th.kr/news/articleView.html?idxno=2123761
-  - title: 초유의 대법원장 탄핵 강행…가결땐 대법원장 대행 체제
-    url: https://www.hankyung.com/article/202612099255H
+  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3456612
+  - title: 조희대 탄핵안 본회의 가결…사상 초유 대법원장 탄핵심판 절차 현실화...
+    url: https://www.newsis.com/view/NISX20261210_0003904500
+  - title: “내란동조 판결” vs “삼권분립 무너져”
+    url: https://www.bigtanews.co.kr/article/view/big202612100028
