@@ -1,164 +1,164 @@
-generated_at: '2026-12-10T23:00:59+00:00'
-source_date: 2026-12-10T230057Z
+generated_at: '2026-12-11T23:01:03+00:00'
+source_date: 2026-12-11T230100Z
 window_hours: 72
 items:
 - rank: 1
-  title: 한준호 행안 장관 후보자, 학력·경력 논란 사과
+  title: 與 "한준호 논란, 장관 업무와 무관"…방어막 치며 여론 주시
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 13건, 매체 12곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 17
-    public_actor: 국민의힘, 대변인, 장관
+    news_count: 13
+    outlet_count: 12
+    public_actor: 국회, 민주당, 장관
   sources:
-  - title: 경찰·중수청 수사받는 한준호…장관 되면 '이해충돌' 우려
-    url: https://www.nocutnews.co.kr/news/6620369?utm_source=naver&utm_medium=article&utm_campaign=20261211063522
-  - title: 한준호 행안장관 후보자 인사청문회…잇단 의혹 해명 속 적극 반박도(종...
-    url: https://www.dailian.co.kr/news/view/1726022/?sc=Naver
-  - title: 툭 하면 “기억 안 난다” “자료 못 찾아”…경찰계급도 잘 몰라(종합...
-    url: http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261211.22005003706
+  - title: 민주당 김민석·한병도, 대법원장 탄핵 심판·민생 현안 챙긴다.
+    url: http://www.breaknews.com/1259339
+  - title: 한준호 행안장관 후보자, 최대 결격 사유는 ‘역량 미달’…지명 철회해...
+    url: https://shindonga.donga.com/3/all/13/6497671/1
+  - title: '[기자의 눈] 청년 가슴에 대못 박은 한준호, 공직 신뢰 말할 자격 있나'
+    url: http://www.00news.co.kr/news/articleView.html?idxno=108788
 - rank: 2
-  title: 국회, 조희대 대법원장 탄핵소추안 ‘가결’…헌정사 최초
+  title: 국회 문체부 장관 청문회, 강유정 후보자 교통법규 위반·전별금 논란 공방
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 7건, 매체 7곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 7
+    outlet_count: 7
+    public_actor: 국회, 장관
+  sources:
+  - title: 강금실 "미국과 많은 교류‥ 취임하면 방미부터"
+    url: https://imnews.imbc.com/replay/2026/nw2500/article/10000005_36989.html
+  - title: 강유정 문체부 장관 후보자 청문회, '교통위반·전별금' 격돌
+    url: http://www.finomy.com/news/articleView.html?idxno=269755
+  - title: 강유정 청문회 공방…국힘 "무법 운전자"·與 "문화예술 전문가"(종합2보...
+    url: https://www.yna.co.kr/view/AKR20261211081652001?input=1195m
+- rank: 3
+  title: '[타임라인] 李대통령 사법사건 7년…‘대법원장 탄핵’까지 기록'
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 17
-    public_actor: 국민의힘, 국회, 정부
+    public_actor: 국민의힘, 국회, 민주당, 의원
   sources:
-  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
-    url: https://www.ajunews.com/view/20261211074855686
-  - title: '[대구·경북 조간 헤드라인]'
-    url: https://www.newsis.com/view/NISX20261211_0003904642
-  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3456612
-- rank: 3
-  title: 조희대 대법원장 탄핵소추안 국회 본회의 통과
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 국민의힘, 국회, 민주당, 의원, 장관
-  sources:
-  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
-    url: https://www.ajunews.com/view/20261211074855686
-  - title: 초유의 대법원장 탄핵심판…헌재, 오늘 주심 배당
-    url: http://www.joseilbo.com/news/news_read.php?uid=581576&class=32&grp=
-  - title: 사상 첫 대법원장 탄핵 현실로…전원합의체·사법행정 사실상 올스톱
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190032.html
+  - title: 국힘, 헌재 앞 의총 시작으로 장외투쟁…청문회 빼고 국회 '올스톱'
+    url: https://www.newsworks.co.kr/news/articleView.html?idxno=906414
+  - title: 민주당 김민석·한병도, 대법원장 탄핵 심판·민생 현안 챙긴다.
+    url: http://www.breaknews.com/1259339
+  - title: '"의정 공백 최소화했다"…규탄대회 참석 포항 시도 의원들 비판에 선 긋...'
+    url: http://www.breaknews.com/1259283
 - rank: 4
-  title: 조희대 대법원장 탄핵소추안 국회 통과‥헌정사 최초
+  title: ‘조희대 탄핵소추안’ 표결…국회 본회의
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 14
-    public_actor: 국회, 정부
+    outlet_count: 15
+    public_actor: 국민의힘, 국회, 민주당
   sources:
-  - title: 조희대 탄핵에 대학가 '시국 선언'..."판사들에게 '숨은 목줄' 채웠다"
-    url: https://www.ajunews.com/view/20261211074855686
-  - title: '[대구·경북 조간 헤드라인]'
-    url: https://www.newsis.com/view/NISX20261211_0003904642
-  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3456612
+  - title: 국힘, 헌재 앞 의총 시작으로 장외투쟁…청문회 빼고 국회 '올스톱'
+    url: https://www.newsworks.co.kr/news/articleView.html?idxno=906414
+  - title: 민주당 김민석·한병도, 대법원장 탄핵 심판·민생 현안 챙긴다.
+    url: http://www.breaknews.com/1259339
+  - title: 국민의힘 장동혁·정점식, 대법원장 탄핵 규탄 및 사법독립 촉구
+    url: http://www.breaknews.com/1259338
 - rank: 5
-  title: 조희대 대법원장 탄핵소추안 국회 통과…헌정사 첫 탄핵심판
+  title: “조희대 탄핵소추 규탄” 대학가 시국선언 확산
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 15
-    public_actor: 국회, 민주당
+    public_actor: 국민의힘, 민주당
   sources:
-  - title: '[오늘의 신문] 헌정사 첫 대법원장 탄핵소추·오늘 수능 성적 통지·이스...'
-    url: http://kor.theasian.asia/archives/424742
-  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3456612
-  - title: 헌정사 첫 '대법원장 탄핵안' 국회 통과
-    url: https://imnews.imbc.com/replay/2026/nwtoday/article/6872573_37012.html
+  - title: 주말에도 “조희대 파면 정당하다”는 민주당…국힘은 울산으로
+    url: https://www.munhwa.com/article/11638176?ref=naver
+  - title: 국민의힘 장동혁·정점식, 대법원장 탄핵 규탄 및 사법독립 촉구
+    url: http://www.breaknews.com/1259338
+  - title: '[초점] 조희대 탄핵 후폭풍 확산…여야 여론전 격화 속 헌재 심판 본격...'
+    url: https://www.newsian.co.kr/news/articleView.html?idxno=103100
 - rank: 6
-  title: 한준호 청문회, 학력·경력 논란 사과…여야 공방 격화
+  title: 천대엽 "탄핵소추, 참담"...법관대표회의 21일 임시회 소집
   status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 4
-    public_actor: 의원
-  sources:
-  - title: 조희대 탄핵 후폭풍에 인사청문까지…여야 대치 격화 [투데이 여의도 스...
-    url: https://www.segye.com/newsView/20261210520680?OutUrl=naver
-  - title: 한준호 인사청문회서 난타전…‘거짓말 논란’ 공방 격화
-    url: http://www.jndn.com/article.php?aid=1796896280444802093
-  - title: '"학력 콤플렉스 고백"에 "청문회 안 하면 안 되나" 초강수까지…한준호...'
-    url: https://www.idaegu.co.kr/news/articleView.html?idxno=567922
-- rank: 7
-  title: 완도군, 폭염·한파 대응 '우수 지방정부' 선정
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 8
-    outlet_count: 8
-    public_actor: 정부
-  sources:
-  - title: 완도군, 자연재난 대응 우수 지방정부 선정…특교세 5000만원 확보
-    url: https://www.shinailbo.co.kr/news/articleView.html?idxno=5093780
-  - title: 완도군, 폭염·한파 대응 '우수 지방정부' 선정
-    url: https://www.cbci.co.kr/news/articleView.html?idxno=635057
-  - title: 완도군, 자연재난 대응 성과 인정...특별교부세 5천만 원 확보
-    url: https://www.thebigdata.co.kr/view.php?ud=202612101212376163e91b94b033_23
-- rank: 8
-  title: 조희대 대법원장 탄핵안 가결…민주당, 사법부 독립 침해 우려에도 강행 처리
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 3곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 3
-    public_actor: 민주당
-  sources:
-  - title: 조희대 대법원장 탄핵안 가결…민주당, 사법부 독립 침해 우려에도 강행...
-    url: https://www.bbc.com/korean/articles/cqpv934kl9veo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
-  - title: '"침통, 완전 날벼락"…판사 일부 ''자성론''도 약해지나[조희대 탄핵안 가...'
-    url: https://www.newsis.com/view/NISX20261210_0003904094
-  - title: '''대법원장 탄핵 심판'' 눈앞…법관 사회 반발 다시 타오르나'
-    url: https://www.newsis.com/view/NISX20261209_0003902642
-- rank: 9
-  title: '[속보] 조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵'
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 15
-    public_actor: 국회
+    outlet_count: 16
+    public_actor: 대표, 의원
   sources:
-  - title: '[속보] 조희대 대법원장에 탄핵 소추의결서 송달...직무 정지'
-    url: https://www.wikitree.co.kr/articles/1182226
-  - title: 조희대 탄핵소추안 '가결'...헌정사상 첫 직무정지 현실화
-    url: https://www.ytn.co.kr/_ln/0101_202612101913442645
-  - title: '[속보] 삼권분립 허문 광기의 탄핵열차…헌정사 첫 대법원장 권한정지'
-    url: https://www.kmib.co.kr/article/20261210501763
-- rank: 10
-  title: 조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)
+  - title: 대법관 긴급 회의…법관들은 추가 행동 예고
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008889562&plink=ORI&cooper=NAVER
+  - title: “참담”에 “비통한 심정”…대법원, 대행 체제 전환
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736974&ref=A
+  - title: '[사설] 헌정 첫 대법원장 탄핵 가결, 헌법재판소는 신속하고 엄정하게 ...'
+    url: https://www.gokorea.kr/news/articleView.html?idxno=889009
+- rank: 7
+  title: 사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 16건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 16
+    outlet_count: 14
+    public_actor: 국회, 민주당, 의원
+  sources:
+  - title: 헌정사상 첫 대법원장 탄핵심판···헌재 오늘 주심 배당
+    url: http://www.finomy.com/news/articleView.html?idxno=269610
+  - title: '“잘하고 계세요”, 청와대 관계자가 한준호에게 보낸 메시지: 슬로우레...'
+    url: https://slownews.kr/170987
+  - title: 민주당이 민주주의를 짓밟았다
+    url: https://www.chosun.com/politics/politics_general/2026/12/11/L4BAFPKEZFEOBHQZ2A2TSGOYQU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- rank: 8
+  title: '''학력 논란'' 한준호 장관 후보자, 청문회날 명예제주도민 됐다'
   status: 정식 검토
   score: 7
-  summary: 최근 보도 10건, 매체 7곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 10
-    outlet_count: 7
-    public_actor: 국회
+    news_count: 4
+    outlet_count: 4
+    public_actor: 장관
   sources:
-  - title: '[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 ''고금리...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3456612
-  - title: 조희대 탄핵안 본회의 가결…사상 초유 대법원장 탄핵심판 절차 현실화...
-    url: https://www.newsis.com/view/NISX20261210_0003904500
-  - title: “내란동조 판결” vs “삼권분립 무너져”
-    url: https://www.bigtanews.co.kr/article/view/big202612100028
+  - title: 학력·경력 논란 한준호, 청문회날 ‘제주명예도민’ 됐다
+    url: https://www.munhwa.com/article/11638113?ref=naver
+  - title: '''학력 논란'' 한준호 장관 후보자, 청문회날 명예제주도민 됐다'
+    url: https://www.jejusori.net/news/articleView.html?idxno=509202
+  - title: 한준호, 감귤농사 의혹에도…청문회날 ‘제주 명예도민’ 됐다
+    url: https://www.joongang.co.kr/article/25486674
+- rank: 9
+  title: 대법원장 탄핵, 여론은 이렇다
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국민의힘
+  sources:
+  - title: 국민의힘 장동혁·정점식, 대법원장 탄핵 규탄 및 사법독립 촉구
+    url: http://www.breaknews.com/1259338
+  - title: 한동훈 “이재명 판결 보복” 김형연 “쿠데타 부역”…‘曺탄핵’ 공...
+    url: https://www.sedaily.com/article/20125853?ref=naver
+  - title: '[초점] 조희대 탄핵 후폭풍 확산…여야 여론전 격화 속 헌재 심판 본격...'
+    url: https://www.newsian.co.kr/news/articleView.html?idxno=103100
+- rank: 10
+  title: 조희대 대법원장 탄핵소추안 가결… 헌정사 최초
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국민의힘
+  sources:
+  - title: 조희대 탄핵에…이석연 "헌정사적 폭거", 금태섭 "크나큰 잘못"
+    url: https://www.pressian.com/pages/articles/2026121117474826895?utm_source=naver&utm_medium=search
+  - title: '[노트북을 열며] 계속되는 법란...부추기는 국민의힘과 언론들'
+    url: https://www.goodmorningcc.com/news/articleView.html?idxno=457607
+  - title: 조희대 탄핵에 법조계 한 목소리…성명에 대리인단 구성, 법관회의까지
+    url: https://www.sedaily.com/article/20125855?ref=naver
