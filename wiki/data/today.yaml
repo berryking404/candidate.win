@@ -1,87 +1,89 @@
-generated_at: '2026-12-12T23:01:18+00:00'
-source_date: 2026-12-12T230115Z
+generated_at: '2026-12-13T23:01:15+00:00'
+source_date: 2026-12-13T230103Z
 window_hours: 72
 items:
 - rank: 1
+  title: 범여권 5당, 조희대 '보복 탄핵' 논란 반박…“탄핵 안 하는 게 국회 책무 방기”
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국회, 민주당
+  sources:
+  - title: '[이채정의 엮어읽기] 문형배가 고백한 사법독립·삼권분립 위기'
+    url: https://www.pennmike.com/news/articleView.html?idxno=134263
+  - title: 불붙는 ‘탄핵 여론전’…여권 “탄핵은 책무”·야 “범국민 서명운동...
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737500&ref=A
+  - title: 尹계엄도 曺탄핵도 반대…대학가, 2년 만에 다시 권력에 '헌법'을 묻다
+    url: https://www.news1.kr/society/incident-accident/6385194
+- rank: 2
   title: ‘조희대 탄핵소추안’ 표결…국회 본회의
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 15
-    public_actor: 국회, 민주당, 의원
+    outlet_count: 19
+    public_actor: 국회, 민주당, 조국혁신당
   sources:
-  - title: 대학가 번지는 시국선언…배경엔 흔들린 삼권분립 가치 [안현덕의 LawSto...
-    url: https://www.sedaily.com/article/20125921?ref=naver
-  - title: 이번주 한덕수 '내란 혐의' 파기환송심 시작…'尹 체포방해' 국힘 의원...
-    url: https://www.newsis.com/view/NISX20261211_0003906040
-  - title: 조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의
-    url: https://www.yna.co.kr/view/AKR20261212037700004?input=1195m
-- rank: 2
-  title: 영암군, 인구감소 대응 우수사례 경진대회 ‘행정안전부장관상’ 수상
+  - title: '''보복성 탄핵'' 비판 커지자…범여권 5당 한자리에'
+    url: https://news.jtbc.co.kr/article/NB12332800?influxDiv=NAVER
+  - title: 안철수 “曺 탄핵 반대한 전국 대학 시국선언…제2의 4·19 도화선 될 것...
+    url: https://biz.heraldcorp.com/article/10968103?ref=naver
+  - title: 나경원, 李 대통령 고향 안동서 대법원장 탄핵 규탄…“사법부 독립 훼...
+    url: https://www.pressian.com/pages/articles/2026121400112959846?utm_source=naver&utm_medium=search
+- rank: 3
+  title: 고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산
   status: 정식 검토
   score: 9
-  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 19건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 4
-    outlet_count: 4
-    public_actor: 장관, 정부
+    news_count: 19
+    outlet_count: 16
+    public_actor: 민주당, 조국혁신당
   sources:
-  - title: 영암군, 산업·농촌 잇는 지역순환경제로 인구감소 대응 장관상
-    url: https://www.sentv.co.kr/article/view/sentv202612110109
-  - title: 영암군, 지역순환경제로 인구감소 대응…226명 순유입·행안부장관상 수...
-    url: https://www.betanews.net/article/view/beta202612110046
-  - title: 영암군, 지방정부 인구감소 대응 ‘행안부장관상’ 수상
-    url: https://www.sportsseoul.com/news/read/1655911?ref=naver
-- rank: 3
-  title: ‘조희대 대법원장 탄핵소추’에 대학가 시국선언 잇따라
+  - title: '[AI 10년 전 오늘] 헌재 "탄핵심판 방해 우려"…경찰에 집회 대책 및 재...'
+    url: http://www.sisunnews.co.kr/news/articleView.html?idxno=250960
+  - title: '''보복성 탄핵'' 비판 커지자…범여권 5당 한자리에'
+    url: https://news.jtbc.co.kr/article/NB12332800?influxDiv=NAVER
+  - title: 안철수 “曺 탄핵 반대한 전국 대학 시국선언…제2의 4·19 도화선 될 것...
+    url: https://biz.heraldcorp.com/article/10968103?ref=naver
+- rank: 4
+  title: ‘대법원장 탄핵소추 반발’ 충북 대학가 시국선언 잇따라
   status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  score: 9
+  summary: 최근 보도 19건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 19
+    outlet_count: 17
+    public_actor: 의원, 정부
+  sources:
+  - title: “응원한다” vs “계엄 땐 뭐 했나”
+    url: https://www.bigtanews.co.kr/article/view/big202612140002
+  - title: '[단독] 與 단체 대화방에 ''대학생 시국선언'' 공유…"들불처럼 연쇄 확산...'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490017.html
+  - title: 헌재, 재판관 첫 전체 회의…탄핵 심판 속도전 예상
+    url: https://news.jtbc.co.kr/article/NB12332801?influxDiv=NAVER
+- rank: 5
+  title: '''조희대 탄핵소추'' 여진 대학가로…고려대선 찬반 대자보 훼손'
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 14
-    public_actor: 민주당
+    outlet_count: 16
+    public_actor: 민주당, 장관, 조국혁신당
   sources:
-  - title: 조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의
-    url: https://www.yna.co.kr/view/AKR20261212037700004?input=1195m
-  - title: 대학가 번지는 시국선언…배경엔 흔들린 삼권분립 가치 [안현덕의 LawSto...
-    url: https://www.sedaily.com/article/20125921?ref=naver
-  - title: '''曺탄핵'' 장동혁 강경투쟁에 비당권파도 동참...내홍 잠잠'
-    url: https://www.slist.kr/news/articleView.html?idxno=789352
-- rank: 4
-  title: 한준호 행안부 장관 후보자, 과거 추진한 中 합작사업 관련 보안 논란
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 3
-    outlet_count: 3
-    public_actor: 장관
-  sources:
-  - title: 이만희 "한준호 외교 성과로 내세운 中합작사의 모회사…미국서 보안 우...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290116.html
-  - title: 한준호 행안부 장관 후보자, 과거 추진한 中 합작사업 관련 보안 논란
-    url: https://www.ekn.kr/web/view.php?key=20261212025212379
-  - title: 한준호가 '외교 성과' 자랑한 中기업…美서 '안보 위험' 지목
-    url: https://www.hankyung.com/article/2026121257997
-- rank: 5
-  title: 조희대 대법원장 탄핵소추 의결…6대 사유의 법적 근거와 국회의 책임
-  status: 추가 확인
-  score: 5
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 국회
-  sources:
-  - title: 조희대 탄핵에 한겨레 "여당도 각하 예상 지배적" 경향신문 "'당내 갈등...
-    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339072
-  - title: '[종합]조희대, 탄핵 사유 6가지 조목조목 반박…헌재, 사법권 독립·헌법...'
-    url: https://www.ppss.kr/news/articleView.html?idxno=326058
+  - title: 李 지지율 33.2% '최저 경신'.. 曺 탄핵소추 직후 조사선 첫 20%대
+    url: https://www.jibs.co.kr/news/articles/articlesDetail/68610?feed=na
+  - title: '''보복성 탄핵'' 비판 커지자…범여권 5당 한자리에'
+    url: https://news.jtbc.co.kr/article/NB12332800?influxDiv=NAVER
+  - title: 안철수 “曺 탄핵 반대한 전국 대학 시국선언…제2의 4·19 도화선 될 것...
+    url: https://biz.heraldcorp.com/article/10968103?ref=naver
 - rank: 6
-  title: 조희대 탄핵소추단장 서영교, 중국 출장 가려다 논란에 취소
+  title: 대법원장 탄핵, 여론은 이렇다
   status: 추가 확인
   score: 4
   summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
@@ -90,24 +92,12 @@ items:
     outlet_count: 2
     public_actor: 확인 중
   sources:
-  - title: 조희대 탄핵소추단장 서영교, 중국 출장 가려다 논란에 취소
-    url: https://weekly.khan.co.kr/article/202612122010001
-  - title: 조희대 탄핵소추단장 맡을 서영교, 中출장 가려다 논란에 취소
-    url: https://www.hankyung.com/article/2026121258757
+  - title: 【오늘의 법조】 2026년 12월 14일
+    url: https://www.lawtimes.co.kr/news/articleView.html?idxno=231001
+  - title: 대통령 지지율 35% 최저치...'조희대 탄핵·한준호 논란'
+    url: https://www.ytn.co.kr/_ln/0101_202612121654270100
 - rank: 7
-  title: 한준호 청문회 후폭풍…시민단체도 자진사퇴 촉구, 정부 인사검증 책임론 확산
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 정부
-  sources:
-  - title: 한준호 청문회 후폭풍…시민단체도 자진사퇴 촉구, 정부 인사검증 책임...
-    url: https://www.ppss.kr/news/articleView.html?idxno=326285
-- rank: 8
-  title: 曺탄핵에 국회 사실상 스톱…여야, 대국민 여론전에 연말대치 격화
+  title: 국회 '냉기류'에 치열해지는 특별사법경찰 법안 논쟁
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
@@ -116,10 +106,41 @@ items:
     outlet_count: 1
     public_actor: 국회
   sources:
-  - title: 曺탄핵에 국회 사실상 스톱…여야, 대국민 여론전에 연말대치 격화
-    url: https://www.yna.co.kr/view/AKR20261212045600001?input=1195m
+  - title: 국회 '냉기류'에 치열해지는 특별사법경찰 법안 논쟁
+    url: https://www.kpanews.co.kr/news/articleView.html?idxno=551313
+- rank: 8
+  title: '[사설] 헌재는 대법원장 탄핵소추 심판을 속히 결정해야'
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 2
+    outlet_count: 2
+    public_actor: 확인 중
+  sources:
+  - title: '[사설] 헌재, 여당·정권 눈치 보지 말고 조희대 탄핵 신속 결론 내라'
+    url: https://www.imaeil.com/page/view/2026121317565846826
+  - title: '[사설] 헌재는 대법원장 탄핵소추 심판을 속히 결정해야'
+    url: https://www.kyeonggi.com/article/20261213580422
 - rank: 9
-  title: 조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?
+  title: 로스쿨생 1063명 "조희대 탄핵 소추 가결 우려‥사법 독립 존중해야"
+  status: 기존 이슈와 함께 검토
+  score: 4
+  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 19
+    public_actor: 확인 중
+  sources:
+  - title: '[오늘의 신문] 헌재 대법원장 탄핵심판 본격화·마이애미 G20 개막·가계...'
+    url: http://kor.theasian.asia/archives/425532
+  - title: 서울대도 '조희대 탄핵' 우려 시국선언…헌재 오늘 재판관회의
+    url: https://www.etoday.co.kr/news/view/2660227
+  - title: 한준호 "잘하고 계셔요♥" 문자 인정했는데…靑 "주고받은 적 없다"등 [...
+    url: https://www.dailian.co.kr/news/view/1726768/?sc=Naver
+  related_issue: special-counsel-investigation-2026
+- rank: 10
+  title: 김웅 “민주당 탄핵소추서, 한준호가 쓴 것 같아”
   status: 추가 확인
   score: 4
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
@@ -128,5 +149,5 @@ items:
     outlet_count: 1
     public_actor: 민주당
   sources:
-  - title: 조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?
-    url: https://weekly.chosun.com/news/articleView.html?idxno=60633
+  - title: 김웅 “민주당 탄핵소추서, 한준호가 쓴 것 같아”
+    url: https://www.munhwa.com/article/11638368?ref=naver
