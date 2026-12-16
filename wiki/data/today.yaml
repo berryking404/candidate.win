@@ -1,164 +1,140 @@
-generated_at: '2026-12-15T23:01:09+00:00'
-source_date: 2026-12-15T230107Z
+generated_at: '2026-12-16T23:01:36+00:00'
+source_date: 2026-12-16T230134Z
 window_hours: 72
 items:
 - rank: 1
-  title: 정치권 ‘曺 탄핵’ 여론전 국제사회로 확대
+  title: 야 “탄핵 사유 거짓”…국회에서, 거리에서 총력 여론전
   status: 정식 검토
   score: 9
+  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 14
+    public_actor: 국민의힘, 국회, 민주당
+  sources:
+  - title: 권력의 바이러스- 무너지는 사회의 기준 [정상환의 시대읽기]
+    url: https://www.dailian.co.kr/news/view/1728127/?sc=Naver
+  - title: 야 “탄핵 사유 거짓”…국회에서, 거리에서 총력 여론전
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741003&ref=A
+  - title: '[시사천국] "오늘이 최고 지지율"…이재명 첫 20%대, 추가 하락 경고등'
+    url: https://news.cpbc.co.kr/article/1177773?division=NAVER
+- rank: 2
+  title: '[천지일보 여론조사] 국민 65.2% "조희대 탄핵소추안 가결 부적절"… ''매...'
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 18
+    public_actor: 민주당, 장관, 정부
+  sources:
+  - title: '[속보] 李지지율 31%·29.1% 또 최저치 행렬, ‘진보 과반’ 깨져…曺 탄...'
+    url: https://www.dt.co.kr/article/12101085?ref=naver
+  - title: '[속보] 국민 65.2% "조희대 탄핵소추안 가결 부적절"… ''매우 부적절'' 59...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3458219
+  - title: 탄핵으로 다시 불 붙은 대학가…"진영 아닌 민주주의·공정성 문제"
+    url: https://www.news1.kr/society/incident-accident/6389058
+- rank: 3
+  title: '''조희대 탄핵''에서 민주당이 간과한 세 가지'
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국민의힘, 대표, 민주당, 의원, 장관
+  sources:
+  - title: '[속보] 李지지율 31%·29.1% 또 최저치 행렬, ‘진보 과반’ 깨져…曺 탄...'
+    url: https://www.dt.co.kr/article/12101085?ref=naver
+  - title: ‘복붙 시국선언’ 논란에 민주당 “청년 목소리 무겁게 듣지 못했다”...
+    url: https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564886
+  - title: 헌법재판소 앞으로 나온 장동혁 대표
+    url: https://www.yna.co.kr/view/PYH20261217011000013?input=1196m
+- rank: 4
+  title: 헌재, 조희대 탄핵심판 첫 전원 평의…쟁점·심리 일정 논의
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 12곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 12
+    public_actor: 국회
+  sources:
+  - title: 헌재, 오늘 조희대 탄핵심판 첫 평의… 대법원도 2차 대법관회의 개최
+    url: https://www.newscj.com/news/articleView.html?idxno=3458226
+  - title: '[AM-PM] 헌재, ''조희대 탄핵심판'' 재판관 전원 첫 평의'
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261217071819I7O
+  - title: 헌법재판소, 오늘 첫 전원재판부 평의…김상환 소장 '회피' 논의할까
+    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236793
+- rank: 5
+  title: '[AM-PM] 헌재, ''조희대 탄핵심판'' 재판관 전원 첫 평의'
+  status: 정식 검토
+  score: 7
   summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 13
-    public_actor: 국회, 민주당
+    public_actor: 민주당
   sources:
-  - title: 대학가 ‘曺탄핵 규탄’ 거리투쟁으로…반탄·찬탄 찢어져 맞불회견도
-    url: https://www.mk.co.kr/article/12235220
-  - title: '[천지일보 이슈종합] 조희대 대법원장 탄핵소추·법관 반발·대학가 시...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3457876
-  - title: 국힘 오늘 ‘曺 부당탄핵’ 보고대회…거리선 민심 잡고 국회선 탄핵 반...
-    url: https://www.sedaily.com/article/20126962?ref=naver
-- rank: 2
-  title: 대구경북 국민의힘 의원들, 조희대 탄핵 규탄
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 19
-    public_actor: 국민의힘, 국회, 대표, 의원
-  sources:
-  - title: 정옥임 "한동훈 집회 현장서 폭행 봉변, 엄벌에 처해야"[한판승부]
-    url: https://www.nocutnews.co.kr/news/6622376?utm_source=naver&utm_medium=article&utm_campaign=20261216073022
-  - title: '[오늘의 주요일정·16일] ''쿠팡 퇴직금 미지급'' 전현직 대표 선고'
-    url: https://www.safetimes.co.kr/news/articleView.html?idxno=248582
-  - title: 영남대 집회 참석한 한동훈, 피습에 "폭행 아닌 학생들 의기에 집중해달...
-    url: https://www.dailian.co.kr/news/view/1727790/?sc=Naver
-- rank: 3
-  title: 국민의힘 제주도의원 "대법원장 탄핵소추, 삼권분립 훼손"
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 17
-    public_actor: 국민의힘, 민주당, 의원
-  sources:
-  - title: '"민주당은 할 일이 그렇게 없을까?"[오찬호의 틈새]'
-    url: https://www.pressian.com/pages/articles/2026121516524367340?utm_source=naver&utm_medium=search
-  - title: 정옥임 "한동훈 집회 현장서 폭행 봉변, 엄벌에 처해야"[한판승부]
-    url: https://www.nocutnews.co.kr/news/6622376?utm_source=naver&utm_medium=article&utm_campaign=20261216073022
-  - title: 거리로 나선 대학생들…영남대 집회 한동훈 '봉변'
-    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236608
-- rank: 4
-  title: 조희대 대법원장 탄핵소추안 가결 규탄
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국민의힘, 국회, 대표, 민주당, 의원
-  sources:
-  - title: 진짜 민심은 2027년 ‘대법원장 탄핵’ 심판 이후 드러난다
-    url: https://shindonga.donga.com/3/all/13/6502486/1
-  - title: '[천지일보 이슈종합] 조희대 대법원장 탄핵소추·법관 반발·대학가 시...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3457876
-  - title: 대법원장 탄핵 여야 후보군 잇단 '한마디'…강릉 보선 쟁점 되나
-    url: https://www.news1.kr/local/kangwon/6387878
-- rank: 5
-  title: 국힘 소속 시도 의원, '대법원장 탄핵소추 규탄'
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국민의힘, 국회, 의원
-  sources:
-  - title: 들불 번지는 '탄핵 반대'…서울대 찬성 집회엔 대진연·79학번 OB 앞장
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690021.html
-  - title: 정옥임 "한동훈 집회 현장서 폭행 봉변, 엄벌에 처해야"[한판승부]
-    url: https://www.nocutnews.co.kr/news/6622376?utm_source=naver&utm_medium=article&utm_campaign=20261216073022
-  - title: 대학가 ‘曺탄핵 규탄’ 거리투쟁으로…반탄·찬탄 찢어져 맞불회견도
-    url: https://www.mk.co.kr/article/12235220
+  - title: 헌재, 오늘 조희대 탄핵심판 첫 평의… 대법원도 2차 대법관회의 개최
+    url: https://www.newscj.com/news/articleView.html?idxno=3458226
+  - title: 헌법재판소, 오늘 첫 평의…조희대 측 "소추권 남용 검토"
+    url: https://news.jtbc.co.kr/article/NB12333394?influxDiv=NAVER
+  - title: 지역 조희대 탄핵 촉구.. 대학가 중심 엇갈린 반응에 민주당 '사과'
+    url: https://kjmbc.co.kr/NewsArticle/1550660
 - rank: 6
-  title: 제주지법 판사회의 “대법원장 탄핵소추, 깊은 우려와 유감”
+  title: 與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취
   status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  score: 7
+  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 17
-    public_actor: 국민의힘, 의원, 장관
+    outlet_count: 14
+    public_actor: 민주당
   sources:
-  - title: '[오늘의 신문] 한준호 행안부 장관 취임·대법원장 탄핵 영남대 총학생...'
-    url: http://kor.theasian.asia/archives/425916
-  - title: '[천지일보 이슈종합] 조희대 대법원장 탄핵소추·법관 반발·대학가 시...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3457876
-  - title: 법원·법조계·대학가 曺 탄핵소추 반발 확산…이제 '헌재의 시간'
-    url: https://www.news1.kr/society/court-prosecution/6388053
+  - title: '[전국 주요 신문 사설](17일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261217019800011?input=1195m
+  - title: '''曺탄핵'' 여론 악화에 청년 다독이기 나선 與…''청년 민심 간담회'' 개최'
+    url: https://www.newsis.com/view/NISX20261216_0003912013
+  - title: 與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취
+    url: https://www.yna.co.kr/view/AKR20261216170800001?input=1195m
 - rank: 7
-  title: 대법원장 탄핵 논란에 민주당 설득전
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
+  title: 광주지법 판사들, 대법원장 탄핵소추 입장 23일 발표한다
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 9건, 매체 8곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 5
-    outlet_count: 5
-    public_actor: 민주당
+    news_count: 9
+    outlet_count: 8
+    public_actor: 확인 중
   sources:
-  - title: 시국선언 번지자 與 '설득전' 총력…'말조심' 주의령도
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261215210352hX4
-  - title: 대법원장 탄핵 논란에 민주당 설득전
-    url: https://www.newswhoplus.com/news/articleView.html?idxno=77165
-  - title: 대법원장 탄핵 격랑…외신서도 터져 나온 "정치 보복" 공방
-    url: https://www.newsgn.com/news/articleView.html?idxno=592359
+  - title: 광주지법 판사들, 대법원장 탄핵소추 입장 낸다
+    url: https://www.nocutnews.co.kr/news/6623091?utm_source=naver&utm_medium=article&utm_campaign=20261217072834
+  - title: 후폭풍 확산, 전국 법원으로 번지는 반발[초유의 대법원장 탄핵]
+    url: https://www.fnnews.com/news/202612170554531325
+  - title: 사흘째 "탄핵 유감" 외치는 판사들, 광주지법도 입장 발표하기로
+    url: https://www.pressian.com/pages/articles/2026121615401909104?utm_source=naver&utm_medium=search
 - rank: 8
-  title: 인천경실련, 재외동포청 이전 반대 발언 입증 촉구…인천시 대정부 대응 자료도 ‘부존재’ 논란
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
+  title: 정청래, 한준호 논란에 “미움받을 용기 없는 민주당”…뒤늦은 쓴소리
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 3
-    outlet_count: 3
-    public_actor: 정부
-  sources:
-  - title: 인천 시민단체, 박찬대 시장에 '재외동포청 이전 반대' 입증 촉구
-    url: https://www.joongdo.co.kr/web/view.php?key=20261214010004686
-  - title: 재외동포청 이전 반대했다더니…박찬대 인천시장 국무회의 발언도 대정...
-    url: https://www.viva100.com/article/20261214500577
-  - title: 재외동포청 이전 반대했다던 박찬대 시장…국무회의록에 발언 없고 市 ...
-    url: https://www.siminsori.com/news/articleView.html?idxno=402809
-- rank: 9
-  title: 건진법사 '공천헌금 의혹' 2심 내달 선고…징역 3년 구형
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 18건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 18
-    outlet_count: 15
-    public_actor: 의원
-  sources:
-  - title: 공천헌금 김경, ‘현역의원’ 차명 정치자금 후원 혐의 추가기소
-    url: https://www.munhwa.com/article/11638935?ref=naver
-  - title: ‘공천헌금 1억’ 김경 세 번째 기소…차명 후원 혐의
-    url: https://www.hani.co.kr/arti/society/society_general/1292131.html
-  - title: 86세대의 공정·평등 가치, 자기 사람 '부도덕'엔 눈 감아
-    url: https://www.imaeil.com/page/view/2026121516351473058
-- rank: 10
-  title: 기장 "대법원장 탄핵소추, 사법부 무너뜨리는 일 아니다"
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 16건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 16
-    outlet_count: 16
+    news_count: 1
+    outlet_count: 1
     public_actor: 민주당
   sources:
-  - title: 與, 탄핵 설명회… 외신기자 “들을수록 정치 보복” “한국인 아니라 ...
-    url: https://www.chosun.com/politics/assembly/2026/12/16/JEKYNNLTZVAXPI6THCTSYEDZJI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-  - title: '[시사천국] 한준호 임명할 결심…김유정 "李, 국민과의 정면승부 우려"'
-    url: https://news.cpbc.co.kr/article/1177753?division=NAVER
-  - title: 범여권 5당 "사법부 독립이 헌법 책임까지 면제하는 건 아니다"
-    url: https://www.idaegu.co.kr/news/articleView.html?idxno=568495
+  - title: 정청래, 한준호 논란에 “미움받을 용기 없는 민주당”…뒤늦은 쓴소리
+    url: https://www.mk.co.kr/article/12235986
+- rank: 9
+  title: 민주당 김동아 "대학가 시국선언 복붙" 논란 확산...지도부, 뒤늦게 입단속? [자막뉴스]
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 민주당
+  sources:
+  - title: 민주당 김동아 "대학가 시국선언 복붙" 논란 확산...지도부, 뒤늦게 입단...
+    url: https://www.ytn.co.kr/_ln/0134_202612160947526236
