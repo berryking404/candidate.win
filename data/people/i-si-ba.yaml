@@ -1,9 +1,9 @@
 slug: i-si-ba
 name_ko: 이시바
 name_en: null
-party: null
-role: 전 총리
-status: stub
+party: 자유민주당
+role: 전 일본 총리(이시바 시게루)
+status: curated
 aliases:
 - 이시바
 discovered_via_issue: korea-japan-acsa-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 이시바
   youtube_channels: []
+  official_urls:
+  - https://www.wikidata.org/wiki/Q1335527

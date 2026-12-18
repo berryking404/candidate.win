@@ -2,8 +2,8 @@ slug: gim-dong-cheol
 name_ko: 김동철
 name_en: null
 party: null
-role: 한전 사장
-status: stub
+role: 한국전력 사장
+status: curated
 aliases:
 - 김동철
 discovered_via_issue: energy-price-inflation-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 김동철
   youtube_channels: []
+  official_urls:
+  - https://www.newsis.com/view/NISX20261120_0003876321

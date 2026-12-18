@@ -1,8 +1,9 @@
 ---
 title: 전석광
 slug: jeon-seok-gwang
-role: 대덕구의회 의원
-status: stub
+role: 대덕구의회 의장
+status: curated
+party: 국민의힘
 ---
 
 ## 행적

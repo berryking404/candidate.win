@@ -1,8 +1,9 @@
 ---
 title: 이시바
 slug: i-si-ba
-role: 전 총리
-status: stub
+role: 전 일본 총리(이시바 시게루)
+status: curated
+party: 자유민주당
 ---
 
 ## 행적

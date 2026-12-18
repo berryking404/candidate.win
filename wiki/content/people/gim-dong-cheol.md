@@ -1,8 +1,8 @@
 ---
 title: 김동철
 slug: gim-dong-cheol
-role: 한전 사장
-status: stub
+role: 한국전력 사장
+status: curated
 ---
 
 ## 행적
