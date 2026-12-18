@@ -1,156 +1,141 @@
-generated_at: '2026-12-17T23:01:31+00:00'
-source_date: 2026-12-17T230126Z
+generated_at: '2026-12-18T23:01:00+00:00'
+source_date: 2026-12-18T230057Z
 window_hours: 72
 items:
 - rank: 1
-  title: 고려대 학생총회, '대법원장 탄핵 규탄' 결의안 가결
+  title: 헌재, 소추안 개별 검토...조희대 측 "탄핵, 사법 독립 문제"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 18
-    public_actor: 국민의힘, 민주당
+    outlet_count: 17
+    public_actor: 국회, 민주당, 의원, 정부
   sources:
-  - title: '''李탈의 시대'' 이재명은 어디서 길을 잃었나'
-    url: https://www.sisajournal.com/news/articleView.html?idxno=397828
-  - title: 국민의힘 장동혁·정점식, “사법독립 수호·탄핵 기각” 결의대회
-    url: http://www.breaknews.com/1261483
-  - title: 조희대 탄핵, 여당 청년 당원마저 “나도 잘 모르겠다”
-    url: https://www.wikitree.co.kr/articles/1184262
+  - title: '[오늘의 신문] 한미 정상회담 개최·고려대 이어 서울대도 학생총회 소...'
+    url: http://kor.theasian.asia/archives/426422
+  - title: 조희대 탄핵에 술렁이는 법원…판사회의ㆍ사직 움직임 주목
+    url: https://www.etoday.co.kr/news/view/2662931
+  - title: '''曺탄핵'' 놓고 고려대·서울대 이어 연세대도 총회 연다[오늘아침]'
+    url: https://www.nocutnews.co.kr/news/6624341?utm_source=naver&utm_medium=article&utm_campaign=20261219073611
 - rank: 2
-  title: 고려대 ‘조희대 탄핵 규탄 결의’ 새벽 2시58분 채택
+  title: 대학가 '탄핵소추 규탄' 공동행동 확산…서울대도 학생총회(종합2보)
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 국민의힘, 민주당
-  sources:
-  - title: 국민의힘 장동혁·정점식, “사법독립 수호·탄핵 기각” 결의대회
-    url: http://www.breaknews.com/1261483
-  - title: 새벽 3시, 2166명 뜻 모았다…고대 학생총회 '규탄' 결의
-    url: https://news.jtbc.co.kr/article/NB12333586?influxDiv=NAVER
-  - title: '[속보] 조갑제, ''고대 탄핵규탄 결의''에 "''민주당 귀염둥이'' 정동혁 설 ...'
-    url: https://www.pressian.com/pages/articles/2026121807550110123?utm_source=naver&utm_medium=search
-- rank: 3
-  title: 조희대 탄핵 반대한 민주당원 출신 50대, 국회 앞 차량 화재 일주일 만에 사망
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 국회, 민주당
-  sources:
-  - title: 조희대 탄핵 반대한 민주당원 출신 50대, 국회 앞 차량 화재 일주일 만...
-    url: https://weekly.chosun.com/news/articleView.html?idxno=60825
-  - title: “조희대 탄핵 반대” 국회 앞 분신한 민주당원 출신 尹지지자 끝내 사...
-    url: https://www.mk.co.kr/article/12236932
-- rank: 4
-  title: 정청래發 ‘탄핵 명분’ 논란에 대리인 구인난까지…꼬이는 與 탄핵 전략
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 민주당
-  sources:
-  - title: '[아침신문 깊이 읽기·12.18] 삼성은 미국에 180조원 투자, 국내 건설업...'
-    url: http://kor.theasian.asia/archives/426133
-  - title: '''李탈의 시대'' 이재명은 어디서 길을 잃었나'
-    url: https://www.sisajournal.com/news/articleView.html?idxno=397828
-  - title: '[전국 주요 신문 톱뉴스](18일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261218019400011?input=1195m
-- rank: 5
-  title: 고려대 학생총회, 조희대 탄핵소추 규탄 결의
-  status: 정식 검토
-  score: 7
   summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 20
-    public_actor: 민주당
+    public_actor: 민주당, 정부
   sources:
-  - title: 새벽 3시, 2166명 뜻 모았다…고대 학생총회 '규탄' 결의
-    url: https://news.jtbc.co.kr/article/NB12333586?influxDiv=NAVER
-  - title: 고려대 학생총회 2년 만에 성사…새벽까지 토론 끝 '조희대 탄핵 규탄'...
-    url: https://view.asiae.co.kr/article/2026121807480591002
-  - title: 고려대 학생총회, 2000명 달성해 개의…대법원장 탄핵 규탄 결의 가결
-    url: https://www.mk.co.kr/article/12237419
-- rank: 6
-  title: 조희대 대법원장 탄핵소추안 놓고 찬반 목소리
+  - title: 연세대 22일 학생총회 소집...'탄핵 반발' 대학가 확산
+    url: https://www.ytn.co.kr/_ln/0103_202612190755564730
+  - title: 연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다
+    url: https://www.munhwa.com/article/11639868?ref=naver
+  - title: '[오늘의 신문] 한미 정상회담 개최·고려대 이어 서울대도 학생총회 소...'
+    url: http://kor.theasian.asia/archives/426422
+- rank: 3
+  title: 고려대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결
   status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 10곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 10
-    public_actor: 민주당
-  sources:
-  - title: 고려대 학생총회, '조희대 탄핵소추 규탄안' 가결…조희대 수사 촉구 집...
-    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237014
-  - title: 고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의
-    url: https://www.ytn.co.kr/_ln/0103_202612180448411495
-  - title: 고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의
-    url: https://www.ytn.co.kr/_ln/0103_202612180406239817
-- rank: 7
-  title: 광주지법 부장판사 사의…'대법원장 탄핵소추 부당'
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 확인 중
-  sources:
-  - title: 첫 평의, 탄핵 논의 안 해…일선 법원선 규탄 잇따라
-    url: https://news.jtbc.co.kr/article/NB12333587?influxDiv=NAVER
-  - title: 광주지법 부장판사 사의…'대법원장 탄핵소추 부당'
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261218073322PkD
-  - title: 판사 뭉치고, 법원장 옷 벗고…조희대 탄핵소추 후폭풍
-    url: https://www.nocutnews.co.kr/news/6623742?utm_source=naver&utm_medium=article&utm_campaign=20261218050058
-- rank: 8
-  title: 고려대 학생총회서 '曺 탄핵 규탄' 결의안 의결
-  status: 추가 확인
-  score: 6
+  score: 9
   summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 14
-    public_actor: 확인 중
+    public_actor: 대변인, 대표, 민주당, 의원
   sources:
-  - title: 새벽 3시, 광장에 모인 2200명... 고려대 학생총회, '조희대 탄핵 규탄'...
-    url: https://www.hankookilbo.com/news/article/A2026121807330003889?did=NA
-  - title: '"시험 기간에도 넘게 2000명 넘게 모였다"…고려대 학생총회, ''曺탄핵 규...'
-    url: https://www.dailian.co.kr/news/view/1728897/?sc=Naver
-  - title: 고려대 '曺탄핵 규탄' 가결…대학가서 첫 공식 입장
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261218073252VVH
-- rank: 9
-  title: 고려대 학생총회 2년 만에 개의…조희대 탄핵소추 규탄 논의
-  status: 추가 확인
-  score: 6
+  - title: 고려대 2천 명 "탄핵 규탄…대법원장 추종자 아냐"
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008900337&plink=ORI&cooper=NAVER
+  - title: 대법원장 탄핵 규탄 대학생 공동 행동 확산
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743180&ref=A
+  - title: 고려대생 98.4% ‘조희대 탄핵 규탄’…與 “소통 부족” 野 “민주주의...
+    url: https://www.segye.com/newsView/20261218509446?OutUrl=naver
+- rank: 4
+  title: “대법원장 탄핵소추에 깊은 유감”…사법부 반발 지속
+  status: 정식 검토
+  score: 7
   summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 16
+    public_actor: 국회
+  sources:
+  - title: 평의 앞두고 기록 검토…판사들은 어제도 성토
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008900339&plink=ORI&cooper=NAVER
+  - title: “대법원장 탄핵소추에 깊은 유감”…사법부 반발 지속
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743184&ref=A
+  - title: 曺측 “헌재 답변서, 탄핵소추권 남용 초점 맞춰 작성”
+    url: https://www.donga.com/news/Society/article/all/20261218/135228986/2
+- rank: 5
+  title: 서울남·북부지법 판사들 "탄핵소추 사법권 독립 침해‥ 깊은 유감"
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 18
+    public_actor: 국회
+  sources:
+  - title: 평의 앞두고 기록 검토…판사들은 어제도 성토
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008900339&plink=ORI&cooper=NAVER
+  - title: 절차 진행부터 꼬이는 국회, 탄핵 대리인 선임 ‘구인난’
+    url: https://www.joongang.co.kr/article/25488967
+  - title: 전국 법원 40곳 중 21곳서 “탄핵소추 규탄”
+    url: https://www.chosun.com/national/court_law/2026/12/19/6LF6S3QPMZDOZI5GGSFX5WST2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- rank: 6
+  title: 엔비디아 자체 판매금지 명단 논란…전 상무장관 "정부 명단 선호"
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 장관, 정부
+  sources:
+  - title: 엔비디아 자체 판매금지 명단 논란…전 상무장관 "정부 명단 선호"
+    url: https://www.tokenpost.kr/news/economy/457490
+- rank: 7
+  title: ‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 7건, 매체 6곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 7
+    outlet_count: 6
     public_actor: 확인 중
   sources:
-  - title: 계엄 2년 만에 열린 고려대 학생총회…'조희대 탄핵 규탄' 새벽 채택
-    url: https://www.busan.com/view/busan/view.php?code=2026121807355954002
-  - title: 고려대 학생총회... '조희대 대법원장 탄핵 규탄안' 가결
-    url: https://www.insight.co.kr/news/586606
-  - title: 고려대 학생총회, '조희대 탄핵' 규탄 결의…찬성 2,166표
-    url: https://www.gokorea.kr/news/articleView.html?idxno=889652
-- rank: 10
-  title: 국회 없애자는 불신은 어쩌고, 국회의원 2년 째 내년 연봉 448만원 인상 논란
+  - title: 서울대 이어 연세대도 학생총회 소집 충족…대학가 움직임 확산(종합2보...
+    url: https://www.news1.kr/society/incident-accident/6392176
+  - title: 서울대도 학생총회 소집 요건 충족…대학가 움직임 확산(종합)
+    url: https://www.news1.kr/society/incident-accident/6392126
+  - title: ‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대
+    url: https://www.khan.co.kr/article/202612181659001
+- rank: 8
+  title: '[뉴스분석] 대법원장 탄핵 일주일…허우적대는 민주당, 전선 넓히는 국민의힘'
   status: 추가 확인
-  score: 5
-  summary: 최근 보도 0건, 매체 0곳에서 확인된 공적 쟁점입니다.
+  score: 6
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 0
-    outlet_count: 0
-    public_actor: 국회, 의원
-  sources: []
+    news_count: 1
+    outlet_count: 1
+    public_actor: 국민의힘, 민주당
+  sources:
+  - title: '[뉴스분석] 대법원장 탄핵 일주일…허우적대는 민주당, 전선 넓히는 국...'
+    url: https://www.newspim.com/news/view/20261218000842
+- rank: 9
+  title: '탄핵 소추안 뜻? 조희대 대법원장 탄핵 논란 속 의미와 절차 주목 : 사회'
+  status: 기존 이슈와 함께 검토
+  score: 5
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 4
+    outlet_count: 4
+    public_actor: 국민의힘
+  sources:
+  - title: '[사사건건] 고려대의 9시간 학생총회, 정치권이 느껴야 할 것은?'
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742735&ref=A
+  - title: '[신년인터뷰] 오세훈 서울시장 "지금 나라 상황 정상 아냐"'
+    url: https://monthly.chosun.com/news/articleView.html?idxno=72325
+  - title: '[칼럼]누구를 위한 탄핵인가…대통령의 사법리스크와 흔들리는 삼권분...'
+    url: https://www.ppss.kr/news/articleView.html?idxno=327113
+  related_issue: special-counsel-investigation-2026
