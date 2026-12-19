@@ -1,8 +1,9 @@
 ---
 title: 오천수
 slug: o-cheon-su
-role: 지방의회 동료 의원
-status: stub
+role: 성동구의회 의장
+status: curated
+party: 더불어민주당
 ---
 
 ## 행적

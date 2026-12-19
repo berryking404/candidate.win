@@ -1,9 +1,9 @@
 slug: o-cheon-su
 name_ko: 오천수
 name_en: null
-party: null
-role: 지방의회 동료 의원
-status: stub
+party: 더불어민주당
+role: 성동구의회 의장
+status: curated
 aliases:
 - 오천수
 discovered_via_issue: gender-conflict-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 오천수
   youtube_channels: []
+  official_urls:
+  - https://sdcouncil.sd.go.kr/kr/member/active2

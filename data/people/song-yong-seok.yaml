@@ -1,9 +1,9 @@
 slug: song-yong-seok
 name_ko: 송용석
 name_en: null
-party: null
-role: 더불어민주당 의원
-status: stub
+party: 더불어민주당
+role: 대전 서구의회 의원
+status: curated
 aliases:
 - 송용석
 discovered_via_issue: social-safety-net-aging-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 송용석
   youtube_channels: []
+  official_urls:
+  - https://seogucouncil.daejeon.kr/svc/mbr/HpMbrMain.do?mbrMnCd=MBR0153
