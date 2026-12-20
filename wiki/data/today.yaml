@@ -1,114 +1,158 @@
-generated_at: '2026-12-19T23:01:00+00:00'
-source_date: 2026-12-19T230056Z
+generated_at: '2026-12-20T23:01:16+00:00'
+source_date: 2026-12-20T230113Z
 window_hours: 72
 items:
 - rank: 1
-  title: 다음 주 조희대 탄핵심판 답변서…최태원-노소영 재산분할 재상고심 결...
+  title: “고대생들 힘내세요”…‘조희대 탄핵 규탄’에 선결제 릴레이
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국회, 민주당, 정부
-  sources:
-  - title: '[초점] 탄핵 충돌에 민생 입법 볼모…여야, 연말 ''강 대 강'' 대치'
-    url: https://www.newsian.co.kr/news/articleView.html?idxno=103522
-  - title: 고려대 선배 김상욱 울산시장 "후배들 자랑스럽다…정치적 비판과 탄핵...
-    url: https://www.busan.com/view/busan/view.php?code=2026122007190236206
-  - title: 국힘, 장외 여론전 고삐…민주, 호남 민심 다잡기
-    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008901134&plink=ORI&cooper=NAVER
-- rank: 2
-  title: '''탄핵소추'' 질문에 말 아낀 김상환...답변서 제출 임박'
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당
-  sources:
-  - title: '"이 당연한 얘기, MBC는 못하나요?"…자사 보도 비판한 아나운서'
-    url: http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200004&t=NN
-  - title: '[초점] 탄핵 충돌에 민생 입법 볼모…여야, 연말 ''강 대 강'' 대치'
-    url: https://www.newsian.co.kr/news/articleView.html?idxno=103522
-  - title: '"''85학번 같다''가 칭찬? 민주당이 보는 청년은 허상이다"'
-    url: https://www.pressian.com/pages/articles/2026121816460813496?utm_source=naver&utm_medium=search
-- rank: 3
-  title: '''조희대 탄핵'' 여론전 격화…본회의 앞두고 필리버스터 예고'
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당
-  sources:
-  - title: '"이 당연한 얘기, MBC는 못하나요?"…자사 보도 비판한 아나운서'
-    url: http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200004&t=NN
-  - title: '"''85학번 같다''가 칭찬? 민주당이 보는 청년은 허상이다"'
-    url: https://www.pressian.com/pages/articles/2026121816460813496?utm_source=naver&utm_medium=search
-  - title: '[초점] 탄핵 충돌에 민생 입법 볼모…여야, 연말 ''강 대 강'' 대치'
-    url: https://www.newsian.co.kr/news/articleView.html?idxno=103522
-- rank: 4
-  title: 고대 이어 줄줄이…‘탄핵 규탄’ 대학가 확산
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 정부
-  sources:
-  - title: '"이 당연한 얘기, MBC는 못하나요?"…자사 보도 비판한 아나운서'
-    url: http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200004&t=NN
-  - title: '[초점] 탄핵 충돌에 민생 입법 볼모…여야, 연말 ''강 대 강'' 대치'
-    url: https://www.newsian.co.kr/news/articleView.html?idxno=103522
-  - title: 고려대 이어 중앙대·연세대·서울대도…시국선언 넘어 광장으로 나오는...
-    url: https://www.busan.com/view/busan/view.php?code=2026122007492840763
-- rank: 5
-  title: 조희대 대법원장 탄핵소추안 가결에 대학가 학생총회 소집 움직임 확산
-  status: 정식 검토
-  score: 7
   summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 19
+    public_actor: 개혁신당, 국회, 대표, 민주당, 의원, 장관
+  sources:
+  - title: 클릭 대신 거수… 대학생들은 왜 다시 '학생총회'에 모이나
+    url: https://www.hankookilbo.com/news/article/A2026122009490001357?did=NA
+  - title: 이 대통령, 5박 9일 순방 마치고 귀국… 통상 압박·탄핵 정국 시험대
+    url: https://www.ziksir.com/news/articleView.html?idxno=157690
+  - title: '[주간팩트체크] ‘대학가 시국선언’, ‘외국인 정치활동’, ‘AI 비서’'
+    url: https://www.newstopkorea.com/ko-kr/articles/49841
+- rank: 2
+  title: 부산대도 21일 학생총회 소집…대법원장 탄핵소추 규탄 논의
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 18
+    public_actor: 국회, 민주당
+  sources:
+  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
+    url: https://www.sedaily.com/article/20129020?ref=naver
+  - title: 다음 주 대학생들 '조희대 탄핵 규탄' 총궐기 집회·국회 행진
+    url: http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237407
+  - title: 李대통령, 순방 마치고 귀국…탄핵 역풍에 국정 동력 회복 과제
+    url: https://www.newsworks.co.kr/news/articleView.html?idxno=907451
+- rank: 3
+  title: “사법부 잘못된 판결 통제하기 위해 헌법이 마련한 절차가 '탄핵소추'...조희대, 위헌·위법 의심드는 사건에 설명할 의무 있어”
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국회, 의원, 장관
+  sources:
+  - title: 이 대통령, 5박 9일 순방 마치고 귀국… 통상 압박·탄핵 정국 시험대
+    url: https://www.ziksir.com/news/articleView.html?idxno=157690
+  - title: 트럼프 "내 탄핵 찬성했던 의원들, 거의 물러나"
+    url: https://biz.sbs.co.kr/article_hub/20000353991?division=NAVER
+  - title: 트럼프의 뒤끝..."내 탄핵 찬성한 의원들 1명 빼고 다 물러났다"
+    url: https://www.ytn.co.kr/_ln/0104_202612210758300547
+- rank: 4
+  title: 김민석 “탄핵은 민주주의 성장통…여론 변할 것”
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 16건, 매체 10곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 16
+    outlet_count: 10
     public_actor: 국회
   sources:
-  - title: 고려대 이어 중앙대·연세대·서울대도…시국선언 넘어 광장으로 나오는...
-    url: https://www.busan.com/view/busan/view.php?code=2026122007492840763
-  - title: 서울대 '조희대 탄핵 규탄' 총회 일정 결정…중앙대 21일·연세대 22일 개...
-    url: https://www.news1.kr/society/incident-accident/6392553
-  - title: '[천지일보 이슈종합] 한미정상회담·강금실 홍익표 임명안 재가·조희대...'
-    url: https://www.newscj.com/news/articleView.html?idxno=3458888
+  - title: 김민석 "대법원장 탄핵은 성장통, 여론 변할 것"
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008901877&plink=ORI&cooper=NAVER
+  - title: 김민석 “탄핵은 민주주의 성장통…여론 변할 것”
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743677&ref=A
+  - title: '''9명 규모'' 국회 대리인단 출범...김민석 "여론 변할 것"'
+    url: https://www.ytn.co.kr/_ln/0101_202612210356297652
+- rank: 5
+  title: '[뉴스1번지] ''曺탄핵'' 여론전 격화…연말 ''강 대 강'' 대치'
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 국회
+  sources:
+  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
+    url: https://www.sedaily.com/article/20129020?ref=naver
+  - title: 李대통령, 서울공항 귀국…시국선언 등 산적한 국내현안에 고심
+    url: https://www.kmib.co.kr/article/20261221500085
+  - title: 순방 마친 이 대통령 귀국…지지율 하락·曺탄핵·한준호 논란 등 현안...
+    url: https://www.newsis.com/view/NISX20261220_0003916593
 - rank: 6
-  title: '''한은 이전'' 논란, 정치 쟁점화?...이 대통령 "국가정책 협조해라"'
+  title: 전국 대학 공동행동 "조희대 탄핵소추는 정치보복...23일 총궐기집회"
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국회
+  sources:
+  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
+    url: https://www.sedaily.com/article/20129020?ref=naver
+  - title: 다음 주 대학생들 '조희대 탄핵 규탄' 총궐기 집회·국회 행진
+    url: http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237407
+  - title: '"조희대 탄핵은 민주주의 자해", 대학생들 국회로'
+    url: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295980&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- rank: 7
+  title: “曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 5
+    outlet_count: 5
+    public_actor: 국회
+  sources:
+  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
+    url: https://www.sedaily.com/article/20129020?ref=naver
+  - title: “曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진
+    url: https://www.joongang.co.kr/article/25489281
+  - title: 조희대 탄핵 반대여론 커져도… 김민석 “민주주의 성장통”
+    url: https://www.donga.com/news/Politics/article/all/20261221/135235324/2
+- rank: 8
+  title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
   status: 추가 확인
-  score: 4
-  summary: 최근 보도 3건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  score: 6
+  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 3
-    outlet_count: 1
-    public_actor: 확인 중
+    outlet_count: 2
+    public_actor: 정부
   sources:
-  - title: '''한은 이전'' 논란, 정치 쟁점화?...이 대통령 "국가정책 협조해라"'
-    url: https://www.ytn.co.kr/_ln/0101_202612200023184309
-  - title: '''한은 이전'' 논란, 정치 쟁점화?...이 대통령 "국가정책 협조해라"'
-    url: https://www.ytn.co.kr/_ln/0101_202612192237520464
-  - title: '''한은 이전'' 논란, 정치 쟁점화?...이 대통령 "국가정책 협조해라"'
-    url: https://www.ytn.co.kr/_ln/0101_202612191449127190
-- rank: 7
-  title: 대학가에 잇따르는 학생총회 소집 요구…대법원장 탄핵소추안 가결 사태 대응 논의
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261221008300011?input=1195m
+  - title: 지방 이전 이어 이익금 출연까지…한은 독립성 논란 확산
+    url: https://biz.sbs.co.kr/article_hub/20000353950?division=NAVER
+  - title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
+    url: https://www.yna.co.kr/view/AKR20261220047700002?input=1195m
+- rank: 9
+  title: 조희대 탄핵소추 후 첫 법관대표회의…입장문 수위 주목
   status: 추가 확인
-  score: 4
+  score: 5
   summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 2
     outlet_count: 2
-    public_actor: 확인 중
+    public_actor: 대표
   sources:
-  - title: 고려대 2년 만에 학생총회…'조희대 탄핵'에 들끓는 대학가
-    url: http://www.newstomato.com/ReadNews.aspx?no=1324712&inflow=N
-  - title: 高大, 밤샘 학생총회서 '대법원장 탄핵 규탄' 결의[종합]
-    url: http://www.inews24.com/view/2038912
+  - title: 조희대 탄핵소추 후 첫 법관대표회의…입장문 수위 주목
+    url: https://news.tf.co.kr/read/life/2403337.htm
+  - title: '''조희대 탄핵'' 전국 법원 절반 반발…법관 집단행동 수위 촉각'
+    url: https://www.edaily.co.kr/News/Read?newsId=01485846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- rank: 10
+  title: 李대통령까지 나선 ‘한은 이전’ 논란...정부-중앙은행 갈등 최고조
+  status: 추가 확인
+  score: 4
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 1
+    outlet_count: 1
+    public_actor: 정부
+  sources:
+  - title: 李대통령까지 나선 ‘한은 이전’...정부-중앙은행 갈등 최고조
+    url: https://www.ekn.kr/web/view.php?key=20261220026565750
