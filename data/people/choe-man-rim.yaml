@@ -2,8 +2,8 @@ slug: choe-man-rim
 name_ko: 최만림
 name_en: null
 party: null
-role: 부지사
-status: stub
+role: 경상남도 혁신성장부지사
+status: curated
 aliases:
 - 최만림
 discovered_via_issue: regional-balance-development-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 최만림
   youtube_channels: []
+  official_urls:
+  - https://www.gyeongnam.go.kr/index.gyeong?menuCd=DOM_000000137001001019

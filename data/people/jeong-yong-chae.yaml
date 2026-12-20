@@ -1,9 +1,9 @@
 slug: jeong-yong-chae
 name_ko: 정용채
 name_en: null
-party: null
-role: 국회의원
-status: stub
+party: 더불어민주당
+role: 경상북도의회 의원
+status: curated
 aliases:
 - 정용채
 discovered_via_issue: regional-balance-development-2026
@@ -12,3 +12,5 @@ sources:
   news_keywords:
   - 정용채
   youtube_channels: []
+  official_urls:
+  - https://council.gb.go.kr/member/main?search_code=13580

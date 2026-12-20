@@ -310,6 +310,9 @@ def test_recent_curation_batch_has_safe_source():
         # 2026-12-19
         "song-yong-seok",
         "o-cheon-su",
+        # 2026-12-20
+        "jeong-yong-chae",
+        "choe-man-rim",
     ]
     for slug in batch:
         data = yaml.safe_load((PEOPLE_DIR / f"{slug}.yaml").read_text(encoding="utf-8"))
