@@ -1,158 +1,164 @@
-generated_at: '2026-12-20T23:01:16+00:00'
-source_date: 2026-12-20T230113Z
+generated_at: '2026-12-21T23:01:13+00:00'
+source_date: 2026-12-21T230110Z
 window_hours: 72
 items:
 - rank: 1
-  title: “고대생들 힘내세요”…‘조희대 탄핵 규탄’에 선결제 릴레이
+  title: 국힘, 22일 본회의 필리버스터 방침... “전체 법안에 할지는 당일 결정...
   status: 정식 검토
   score: 9
+  summary: 최근 보도 7건, 매체 6곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 7
+    outlet_count: 6
+    public_actor: 국민의힘, 국회
+  sources:
+  - title: 국힘, 내일 본회의 필버 방침…"전체 법안에 할지는 당일 결정"(종합)
+    url: https://www.yna.co.kr/view/AKR20261221157051001?input=1195m
+  - title: 국힘, 22일 본회의 필리버스터 방침... “전체 법안에 할지는 당일 결정...
+    url: https://www.chosun.com/politics/assembly/2026/12/21/CJYVGS4YGJF67CJ7VMYHWK3SRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+  - title: 국민의힘, 대법원장 탄핵 반발 필리버스터
+    url: https://www.daejonilbo.com/news/articleView.html?idxno=2322315
+- rank: 2
+  title: 연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 19건, 매체 13곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 19
+    outlet_count: 13
+    public_actor: 국회, 대표, 민주당
+  sources:
+  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
+    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
+  - title: '''대법원장 탄핵 소추 논의'' 연세대 학생총회 입장 기다리는 학생들'
+    url: https://www.news1.kr/photos/8275086
+  - title: 대법원장 탄핵 규탄 논의 학생총회 속 연대 물결
+    url: https://www.news1.kr/photos/8275088
+- rank: 3
+  title: 대법원장 탄핵소추에 대학가 규탄 확산
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 20
+    public_actor: 국회, 민주당
+  sources:
+  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
+    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
+  - title: “연예인이니까 목소리낸다”더니…조희대 탄핵에는 ‘침묵’하는 스타...
+    url: https://biz.heraldcorp.com/article/10976526?ref=naver
+  - title: 대학가 조희대 대법원장 탄핵 규탄 확산…연세대·부산대 등 잇단 결의
+    url: https://www.kado.net/news/articleView.html?idxno=2093040
+- rank: 4
+  title: 정부, 한은 이익금 서민금융 활용 타진…재무 독립성 논란
+  status: 정식 검토
+  score: 7
   summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 19
-    public_actor: 개혁신당, 국회, 대표, 민주당, 의원, 장관
+    public_actor: 정부
   sources:
-  - title: 클릭 대신 거수… 대학생들은 왜 다시 '학생총회'에 모이나
-    url: https://www.hankookilbo.com/news/article/A2026122009490001357?did=NA
-  - title: 이 대통령, 5박 9일 순방 마치고 귀국… 통상 압박·탄핵 정국 시험대
-    url: https://www.ziksir.com/news/articleView.html?idxno=157690
-  - title: '[주간팩트체크] ‘대학가 시국선언’, ‘외국인 정치활동’, ‘AI 비서’'
-    url: https://www.newstopkorea.com/ko-kr/articles/49841
-- rank: 2
-  title: 부산대도 21일 학생총회 소집…대법원장 탄핵소추 규탄 논의
+  - title: 한국은행 이익금을 서민금융에 쓰라고? 독립성 논란
+    url: https://www.munhwa.com/article/11640336?ref=naver
+  - title: ‘한은 이익금, 서민금융 출연’ 타진한 정부…지방 이전 갈등 맞물려 ...
+    url: https://www.khan.co.kr/article/202612212026005
+  - title: 정부, 한은 이익금 떼 서민금융 출연 검토… 독립성 침해 논란 [뉴스 투...
+    url: https://www.segye.com/newsView/20261221515018?OutUrl=naver
+- rank: 5
+  title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
   status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 국회, 민주당
-  sources:
-  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
-    url: https://www.sedaily.com/article/20129020?ref=naver
-  - title: 다음 주 대학생들 '조희대 탄핵 규탄' 총궐기 집회·국회 행진
-    url: http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237407
-  - title: 李대통령, 순방 마치고 귀국…탄핵 역풍에 국정 동력 회복 과제
-    url: https://www.newsworks.co.kr/news/articleView.html?idxno=907451
-- rank: 3
-  title: “사법부 잘못된 판결 통제하기 위해 헌법이 마련한 절차가 '탄핵소추'...조희대, 위헌·위법 의심드는 사건에 설명할 의무 있어”
-  status: 정식 검토
-  score: 9
+  score: 7
   summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 16
-    public_actor: 국회, 의원, 장관
+    public_actor: 정부
   sources:
-  - title: 이 대통령, 5박 9일 순방 마치고 귀국… 통상 압박·탄핵 정국 시험대
-    url: https://www.ziksir.com/news/articleView.html?idxno=157690
-  - title: 트럼프 "내 탄핵 찬성했던 의원들, 거의 물러나"
-    url: https://biz.sbs.co.kr/article_hub/20000353991?division=NAVER
-  - title: 트럼프의 뒤끝..."내 탄핵 찬성한 의원들 1명 빼고 다 물러났다"
-    url: https://www.ytn.co.kr/_ln/0104_202612210758300547
-- rank: 4
-  title: 김민석 “탄핵은 민주주의 성장통…여론 변할 것”
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 16건, 매체 10곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 16
-    outlet_count: 10
-    public_actor: 국회
-  sources:
-  - title: 김민석 "대법원장 탄핵은 성장통, 여론 변할 것"
-    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008901877&plink=ORI&cooper=NAVER
-  - title: 김민석 “탄핵은 민주주의 성장통…여론 변할 것”
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743677&ref=A
-  - title: '''9명 규모'' 국회 대리인단 출범...김민석 "여론 변할 것"'
-    url: https://www.ytn.co.kr/_ln/0101_202612210356297652
-- rank: 5
-  title: '[뉴스1번지] ''曺탄핵'' 여론전 격화…연말 ''강 대 강'' 대치'
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국회
-  sources:
-  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
-    url: https://www.sedaily.com/article/20129020?ref=naver
-  - title: 李대통령, 서울공항 귀국…시국선언 등 산적한 국내현안에 고심
-    url: https://www.kmib.co.kr/article/20261221500085
-  - title: 순방 마친 이 대통령 귀국…지지율 하락·曺탄핵·한준호 논란 등 현안...
-    url: https://www.newsis.com/view/NISX20261220_0003916593
+  - title: 한국은행 이익금을 서민금융에 쓰라고? 독립성 논란
+    url: https://www.munhwa.com/article/11640336?ref=naver
+  - title: 정부, 한은 이익금으로 서민금융지원 검토 논란
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261222054427I6k
+  - title: 한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립...
+    url: https://www.seoul.co.kr/news/economy/finance/2026/12/22/20261222029001?wlog_tag3=naver
 - rank: 6
-  title: 전국 대학 공동행동 "조희대 탄핵소추는 정치보복...23일 총궐기집회"
+  title: 국회, 대법원장 탄핵소추 후 첫 본회의…국힘, 필리버스터 예고
   status: 정식 검토
   score: 7
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 17
-    public_actor: 국회
-  sources:
-  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
-    url: https://www.sedaily.com/article/20129020?ref=naver
-  - title: 다음 주 대학생들 '조희대 탄핵 규탄' 총궐기 집회·국회 행진
-    url: http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237407
-  - title: '"조희대 탄핵은 민주주의 자해", 대학생들 국회로'
-    url: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295980&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- rank: 7
-  title: “曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 5
-    outlet_count: 5
+    outlet_count: 4
     public_actor: 국회
   sources:
-  - title: “94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...
-    url: https://www.sedaily.com/article/20129020?ref=naver
-  - title: “曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진
-    url: https://www.joongang.co.kr/article/25489281
-  - title: 조희대 탄핵 반대여론 커져도… 김민석 “민주주의 성장통”
-    url: https://www.donga.com/news/Politics/article/all/20261221/135235324/2
+  - title: 국회, '曺탄핵소추' 후 첫 본회의…국힘, 필리버스터 예고
+    url: https://www.slist.kr/news/articleView.html?idxno=791513
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261222015800011?input=1195m
+  - title: 국회, 오늘 ‘조희대 탄핵소추’ 후 첫 본회의…국힘, 필리버스터 예고
+    url: https://www.joongang.co.kr/article/25489724
+- rank: 7
+  title: 조희대 탄핵소추 후 첫 본회의..국힘, 필리버스터 예고
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 5
+    outlet_count: 4
+    public_actor: 국회
+  sources:
+  - title: 국회, '曺탄핵소추' 후 첫 본회의…국힘, 필리버스터 예고
+    url: https://www.slist.kr/news/articleView.html?idxno=791513
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261222015800011?input=1195m
+  - title: 국회, 오늘 ‘조희대 탄핵소추’ 후 첫 본회의…국힘, 필리버스터 예고
+    url: https://www.joongang.co.kr/article/25489724
 - rank: 8
-  title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
+  title: 연대 학생총회, 조희대 탄핵소추 규탄 결의‥밤새 난상토론
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 민주당
+  sources:
+  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
+    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
+  - title: '''대법원장 탄핵 소추 논의'' 연세대 학생총회 입장 기다리는 학생들'
+    url: https://www.news1.kr/photos/8275086
+  - title: 대법원장 탄핵 규탄 논의 학생총회 속 연대 물결
+    url: https://www.news1.kr/photos/8275088
+- rank: 9
+  title: 탄핵소추 규탄 결의한 부산대 학생들...지역 최초
   status: 추가 확인
   score: 6
-  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 13건, 매체 10곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 3
-    outlet_count: 2
-    public_actor: 정부
+    news_count: 13
+    outlet_count: 10
+    public_actor: 확인 중
   sources:
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261221008300011?input=1195m
-  - title: 지방 이전 이어 이익금 출연까지…한은 독립성 논란 확산
-    url: https://biz.sbs.co.kr/article_hub/20000353950?division=NAVER
-  - title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
-    url: https://www.yna.co.kr/view/AKR20261220047700002?input=1195m
-- rank: 9
-  title: 조희대 탄핵소추 후 첫 법관대표회의…입장문 수위 주목
-  status: 추가 확인
-  score: 5
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 대표
-  sources:
-  - title: 조희대 탄핵소추 후 첫 법관대표회의…입장문 수위 주목
-    url: https://news.tf.co.kr/read/life/2403337.htm
-  - title: '''조희대 탄핵'' 전국 법원 절반 반발…법관 집단행동 수위 촉각'
-    url: https://www.edaily.co.kr/News/Read?newsId=01485846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744815&ref=A
+  - title: 진중권 "중앙대·부산대 대단"...과제 제출 기한 연장하기도
+    url: https://www.edaily.co.kr/News/Read?newsId=02187766645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 진중권 “중앙대·부산대 대단…이 나라, 희망 남아있다”
+    url: https://www.munhwa.com/article/11640337?ref=naver
 - rank: 10
-  title: 李대통령까지 나선 ‘한은 이전’ 논란...정부-중앙은행 갈등 최고조
+  title: 연세대 학생총회 2년 만에 개의..조희대 탄핵소추 규탄 논의
   status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  score: 6
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 정부
+    news_count: 20
+    outlet_count: 18
+    public_actor: 확인 중
   sources:
-  - title: 李대통령까지 나선 ‘한은 이전’...정부-중앙은행 갈등 최고조
-    url: https://www.ekn.kr/web/view.php?key=20261220026565750
+  - title: 연세대도 밤샘 토론 끝 '조희대 탄핵규탄' 결의…찬성률 97.6%
+    url: https://view.asiae.co.kr/article/2026122207375086075
+  - title: '''이 대통령 모교'' 중앙대 찬성률이 이 정도…대학가로 번지는 ''조희대 ...'
+    url: https://www.wikitree.co.kr/articles/1185197
+  - title: 한파에도 밤새 광장 메운 대학생들, 1만명 넘었다…전국 번지는 ‘조희...
+    url: https://www.kmib.co.kr/article/20261222500049
