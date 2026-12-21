@@ -1,8 +1,9 @@
 ---
 title: 박상선
 slug: bak-sang-seon
-role: 국민의힘 의원
-status: stub
+role: 충청남도의회 의원
+status: curated
+party: 국민의힘
 ---
 
 ## 행적
