@@ -1,164 +1,170 @@
-generated_at: '2026-12-21T23:01:13+00:00'
-source_date: 2026-12-21T230110Z
+generated_at: '2026-12-22T23:01:13+00:00'
+source_date: 2026-12-22T230109Z
 window_hours: 72
 items:
 - rank: 1
-  title: 국힘, 22일 본회의 필리버스터 방침... “전체 법안에 할지는 당일 결정...
+  title: 서울대·서강대·경희대·단국대·이대까지…曺탄핵 규탄 결의
   status: 정식 검토
   score: 9
-  summary: 최근 보도 7건, 매체 6곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 7
-    outlet_count: 6
-    public_actor: 국민의힘, 국회
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국회, 민주당
   sources:
-  - title: 국힘, 내일 본회의 필버 방침…"전체 법안에 할지는 당일 결정"(종합)
-    url: https://www.yna.co.kr/view/AKR20261221157051001?input=1195m
-  - title: 국힘, 22일 본회의 필리버스터 방침... “전체 법안에 할지는 당일 결정...
-    url: https://www.chosun.com/politics/assembly/2026/12/21/CJYVGS4YGJF67CJ7VMYHWK3SRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-  - title: 국민의힘, 대법원장 탄핵 반발 필리버스터
-    url: https://www.daejonilbo.com/news/articleView.html?idxno=2322315
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 들불처럼 번지는 대학가 ‘曺 탄핵소추 규탄’ 결의…밤새 9곳으로 늘었...
+    url: https://www.seoul.co.kr/news/society/2026/12/23/20261223500009?wlog_tag3=naver
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261223016200011?input=1195m
 - rank: 2
-  title: 연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의
+  title: 청주시활성화재단 대표 청문회서 '민주당 갈등' 최대 걸림돌 부상
   status: 정식 검토
   score: 9
-  summary: 최근 보도 19건, 매체 13곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 19
-    outlet_count: 13
-    public_actor: 국회, 대표, 민주당
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국민의힘, 국회, 대표, 민주당
   sources:
-  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
-    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
-  - title: '''대법원장 탄핵 소추 논의'' 연세대 학생총회 입장 기다리는 학생들'
-    url: https://www.news1.kr/photos/8275086
-  - title: 대법원장 탄핵 규탄 논의 학생총회 속 연대 물결
-    url: https://www.news1.kr/photos/8275088
+  - title: 경기도의회, 우여곡절 끝 42조 규모 내년도 경기도 본예산 새벽 2시 처리
+    url: https://www.kpinews.kr/newsView/1065566216976723
+  - title: '[패트롤] 용인시의회 임시회 폐회-박인성-박희정-이상욱-임현수'
+    url: https://www.ekn.kr/web/view.php?key=20261223029197065
+  - title: 신상진 성남시장 “11만8000명 재산세 경감 혜택 포기할 수 없다”
+    url: http://www.beyondpost.co.kr/view.php?ud=2026122307351119064c878f8fa1_30
 - rank: 3
-  title: 대법원장 탄핵소추에 대학가 규탄 확산
+  title: '''탄핵은 성장통'' 발언 논란 거세지자…김민석 "새로 경험하는 문제란 의...'
   status: 정식 검토
-  score: 9
+  score: 7
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 4
+    outlet_count: 4
+    public_actor: 민주당
+  sources:
+  - title: 민주, 대학생 시국선언엔 "우파 조직적 준비"라더니 … "曺 탄핵 외친 분...
+    url: https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250235.html
+  - title: '''탄핵은 성장통'' 발언 논란 거세지자…김민석 "새로 경험하는 문제란 의...'
+    url: https://www.sisajournal.com/news/articleView.html?idxno=398343
+  - title: '''탄핵 성장통'' 김민석, "새로운 경험" 해명도 논란...野 "사법부 독립 침...'
+    url: https://www.jasm.co.kr/news/view/328854/?sc=Naver
+- rank: 4
+  title: '[속보]서강대 ‘조희대 탄핵소추 규탄’ 공식 결의···91% 찬성'
+  status: 기존 이슈와 함께 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 국회, 정부
+  sources:
+  - title: 대학가 밤샘 총회서 조희대 탄핵 규탄 확산…9개 대학 동참
+    url: https://www.kado.net/news/articleView.html?idxno=2093360
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 셸리의 베일과 하트의 수의…우리는 오늘의 대학생들을 제대로 바라보고...
+    url: http://kor.theasian.asia/archives/426853
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 5
+  title: 서울대 '대법원장 탄핵소추 규탄 결의안' 가결‥주요 대학서도 잇따라 통과
+  status: 기존 이슈와 함께 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 국회, 정부
+  sources:
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 셸리의 베일과 하트의 수의…우리는 오늘의 대학생들을 제대로 바라보고...
+    url: http://kor.theasian.asia/archives/426853
+  - title: 대학가 밤샘 총회서 조희대 탄핵 규탄 확산…9개 대학 동참
+    url: https://www.kado.net/news/articleView.html?idxno=2093360
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 6
+  title: 서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 13건, 매체 11곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 13
+    outlet_count: 11
+    public_actor: 확인 중
+  sources:
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 서울대·서강대·경희대·단국대·이대까지…曺탄핵 규탄 결의
+    url: https://www.ngonews.kr/news/articleView.html?idxno=246833
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261223016200011?input=1195m
+- rank: 7
+  title: 서울대 2년 만에 학생총회 성사…조희대 탄핵소추 규탄 논의
+  status: 기존 이슈와 함께 검토
+  score: 5
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국회
+  sources:
+  - title: 서울대·서강대·경희대·단국대·이대까지…曺탄핵 규탄 결의
+    url: https://www.ngonews.kr/news/articleView.html?idxno=246833
+  - title: 서강대·경희대·단국대·이화여대도 '曺 탄핵 규탄'…밤샘 총회 가결
+    url: https://www.sisajournal.com/news/articleView.html?idxno=398472
+  - title: 서울대 이어 서강대·경희대·이화여대 '曺탄핵 규탄 결의안' 가결(종합...
+    url: https://www.newsis.com/view/NISX20261223_0003920220
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 8
+  title: 단국대도 ’대법원장 탄핵 규탄’ 가결…99.5% 찬성
+  status: 기존 이슈와 함께 검토
+  score: 5
   summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 20
-    public_actor: 국회, 민주당
-  sources:
-  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
-    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
-  - title: “연예인이니까 목소리낸다”더니…조희대 탄핵에는 ‘침묵’하는 스타...
-    url: https://biz.heraldcorp.com/article/10976526?ref=naver
-  - title: 대학가 조희대 대법원장 탄핵 규탄 확산…연세대·부산대 등 잇단 결의
-    url: https://www.kado.net/news/articleView.html?idxno=2093040
-- rank: 4
-  title: 정부, 한은 이익금 서민금융 활용 타진…재무 독립성 논란
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 19
-    public_actor: 정부
-  sources:
-  - title: 한국은행 이익금을 서민금융에 쓰라고? 독립성 논란
-    url: https://www.munhwa.com/article/11640336?ref=naver
-  - title: ‘한은 이익금, 서민금융 출연’ 타진한 정부…지방 이전 갈등 맞물려 ...
-    url: https://www.khan.co.kr/article/202612212026005
-  - title: 정부, 한은 이익금 떼 서민금융 출연 검토… 독립성 침해 논란 [뉴스 투...
-    url: https://www.segye.com/newsView/20261221515018?OutUrl=naver
-- rank: 5
-  title: 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 정부
-  sources:
-  - title: 한국은행 이익금을 서민금융에 쓰라고? 독립성 논란
-    url: https://www.munhwa.com/article/11640336?ref=naver
-  - title: 정부, 한은 이익금으로 서민금융지원 검토 논란
-    url: http://www.yonhapnewstv.co.kr/news/MYH20261222054427I6k
-  - title: 한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립...
-    url: https://www.seoul.co.kr/news/economy/finance/2026/12/22/20261222029001?wlog_tag3=naver
-- rank: 6
-  title: 국회, 대법원장 탄핵소추 후 첫 본회의…국힘, 필리버스터 예고
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 4
     public_actor: 국회
   sources:
-  - title: 국회, '曺탄핵소추' 후 첫 본회의…국힘, 필리버스터 예고
-    url: https://www.slist.kr/news/articleView.html?idxno=791513
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261222015800011?input=1195m
-  - title: 국회, 오늘 ‘조희대 탄핵소추’ 후 첫 본회의…국힘, 필리버스터 예고
-    url: https://www.joongang.co.kr/article/25489724
-- rank: 7
-  title: 조희대 탄핵소추 후 첫 본회의..국힘, 필리버스터 예고
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 5건, 매체 4곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 5
-    outlet_count: 4
-    public_actor: 국회
-  sources:
-  - title: 국회, '曺탄핵소추' 후 첫 본회의…국힘, 필리버스터 예고
-    url: https://www.slist.kr/news/articleView.html?idxno=791513
-  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
-    url: https://www.yna.co.kr/view/AKR20261222015800011?input=1195m
-  - title: 국회, 오늘 ‘조희대 탄핵소추’ 후 첫 본회의…국힘, 필리버스터 예고
-    url: https://www.joongang.co.kr/article/25489724
-- rank: 8
-  title: 연대 학생총회, 조희대 탄핵소추 규탄 결의‥밤새 난상토론
-  status: 정식 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 민주당
-  sources:
-  - title: '[기고]''내란 정당''이라던 野에 뒤진 민주당'
-    url: https://www.m-i.kr/news/articleView.html?idxno=2033700
-  - title: '''대법원장 탄핵 소추 논의'' 연세대 학생총회 입장 기다리는 학생들'
-    url: https://www.news1.kr/photos/8275086
-  - title: 대법원장 탄핵 규탄 논의 학생총회 속 연대 물결
-    url: https://www.news1.kr/photos/8275088
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 대학가 밤샘 총회서 조희대 탄핵 규탄 확산…9개 대학 동참
+    url: https://www.kado.net/news/articleView.html?idxno=2093360
+  - title: 서강대·경희대·단국대·이대도 합류…탄핵소추 규탄 결의 대학 9곳으...
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390022.html
+  related_issue: jo-hui-dae-impeachment-2026
 - rank: 9
-  title: 탄핵소추 규탄 결의한 부산대 학생들...지역 최초
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 13건, 매체 10곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 13
-    outlet_count: 10
-    public_actor: 확인 중
-  sources:
-  - title: 연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의
-    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744815&ref=A
-  - title: 진중권 "중앙대·부산대 대단"...과제 제출 기한 연장하기도
-    url: https://www.edaily.co.kr/News/Read?newsId=02187766645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-  - title: 진중권 “중앙대·부산대 대단…이 나라, 희망 남아있다”
-    url: https://www.munhwa.com/article/11640337?ref=naver
-- rank: 10
-  title: 연세대 학생총회 2년 만에 개의..조희대 탄핵소추 규탄 논의
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
+  title: 경희대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결
+  status: 기존 이슈와 함께 검토
+  score: 5
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 18
-    public_actor: 확인 중
+    outlet_count: 17
+    public_actor: 국회
   sources:
-  - title: 연세대도 밤샘 토론 끝 '조희대 탄핵규탄' 결의…찬성률 97.6%
-    url: https://view.asiae.co.kr/article/2026122207375086075
-  - title: '''이 대통령 모교'' 중앙대 찬성률이 이 정도…대학가로 번지는 ''조희대 ...'
-    url: https://www.wikitree.co.kr/articles/1185197
-  - title: 한파에도 밤새 광장 메운 대학생들, 1만명 넘었다…전국 번지는 ‘조희...
-    url: https://www.kmib.co.kr/article/20261222500049
+  - title: 서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결
+    url: https://www.edaily.co.kr/News/Read?newsId=02673206645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+  - title: 대학가 밤샘 총회서 조희대 탄핵 규탄 확산…9개 대학 동참
+    url: https://www.kado.net/news/articleView.html?idxno=2093360
+  - title: 서강대·경희대·단국대·이대도 합류…탄핵소추 규탄 결의 대학 9곳으...
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390022.html
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 10
+  title: 경희대 '대법원장 탄핵 규탄' 가결…찬성률 99.7%
+  status: 기존 이슈와 함께 검토
+  score: 5
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국회
+  sources:
+  - title: 서울대·이화여대 등 5개 대학, 대법원장 탄핵 규탄 결의...전국 9곳으로...
+    url: https://www.m-economynews.com/news/article.html?no=74723
+  - title: 서울대 등 대학 5곳 '탄핵 규탄' 결의…대학생 5000여명 국회 향한다
+    url: https://www.sidae.com/article/2026122307213467323
+  - title: 밤새 5개 대학서 '조희대 탄핵 규탄' 결의 … 오늘 신촌서 국회까지 행...
+    url: https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350015.html
+  related_issue: jo-hui-dae-impeachment-2026
