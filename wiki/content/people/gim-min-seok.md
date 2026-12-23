@@ -20,5 +20,5 @@ status: curated
 - [청년 일자리와 첨단산업 육성 (2026)](/issues/youth-jobs-hightech-2026) — **지지**: AI 대전환으로 생겨날 부를 기본소득과 결합하자고 하며, 반도체·첨단산업의 성장과 분배 연계를 강조했다. [출처](https://www.newsis.com/view/NISX20260624_0003680831)
 - [호르무즈 해협 봉쇄와 미군 감축 및 동맹국 압박 (2026)](/issues/hormuz-blockade-us-reduction-2026) — **지지**: 호르무즈 해협을 운항 중인 우리 선박과 선원들의 안전한 귀환을 지원하겠다고 밝혔다. [출처](https://www.ktv.go.kr/content/view?content_id=756660)
 - [전시작전통제권(전작권) 전환 추진과 안보 논쟁 (2026)](/issues/opcon-transfer-2026) — **지지**: 전작권 환수 추진단 TF를 구성하고 김병주 의원을 단장으로 임명하며 추진 의지를 밝혔다. [출처](https://www.kukinews.com/article/view/kuk202608310084)
-- [조희대 대법원장 탄핵소추와 헌법재판소 탄핵심판 (2026)](/issues/jo-hui-dae-impeachment-2026) — **반대**: 김민석 대표는 조희대 대법원장 탄핵소추에 반발하는 대학가와 대화하며 탄핵 추진을 규탄하는 입장을 취했다.. [출처](http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220210&t=NN)
+- [조희대 대법원장 탄핵소추와 헌법재판소 탄핵심판 (2026)](/issues/jo-hui-dae-impeachment-2026) — **반대**: 탄핵소추안 가결 직후 "국회가 역사적 사명감으로 무거운 결단을 내렸다"며 헌법재판소의 엄중한 판단을 기대한다고 밝혀 탄핵소추를 정당한 책임 추궁으로 평가했다. [출처](https://www.nocutnews.co.kr/news/6620347)
 <!-- /agent:stances -->
