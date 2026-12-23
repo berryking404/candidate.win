@@ -19,4 +19,5 @@ status: curated
 - [선관위 투표 관리·홍보물 논란과 제도개혁 요구 (2026)](/issues/election-commission-management-controversy-2026) — **반대**: 선관위 부실 운영을 강하게 질타하며 야당 추천 특검 도입을 주장했다. [출처](https://www.newspim.com/news/view/20260623000713)
 - [정치권의 민생 집중도 논쟁 (2026)](/issues/politics-livelihood-focus-2026) — **반대**: 보완수사권 폐지와 원 구성 파행이 민생범죄 수사를 약화시키는 정쟁이라고 비판했다. [출처](https://www.idaegu.co.kr/news/articleView.html?idxno=552206)
 - [종합특검 관저 이전·계엄 메시지·통일교 수사무마 의혹 수사 (2026)](/issues/comprehensive-special-counsel-probes-2026) — **미확인**: 대북송금 사건 수사 검사 징계에 대해 정치보복이라고 비판했다. [출처](https://www.news1.kr/politics/assembly/6256533)
+- [조희대 대법원장 탄핵소추와 헌법재판소 탄핵심판 (2026)](/issues/jo-hui-dae-impeachment-2026) — **혼합**: 텍스트는 조희대 대법원장 탄핵소추를 둘러싼 대학가 및 정치권의 찬반 갈등과 사법권 독립 침해 여부에 대한 양측의 상반된 입장을 상세히 보여준다.. [출처](http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220210&t=NN)
 <!-- /agent:stances -->
