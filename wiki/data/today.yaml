@@ -1,151 +1,169 @@
-generated_at: '2026-12-24T23:01:07+00:00'
-source_date: 2026-12-24T230104Z
+generated_at: '2026-12-25T23:01:13+00:00'
+source_date: 2026-12-25T230110Z
 window_hours: 72
 items:
 - rank: 1
-  title: 카이스트도 ‘曺 탄핵소추 규탄’ 비상학생총회 개최
+  title: 오늘 대학생들 ‘탄핵 규탄’ 국회 행진…박성준 "정치인 만남 지양 답변 받아"
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 10건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 10
+    outlet_count: 9
+    public_actor: 국회, 민주당
+  sources:
+  - title: 대학가 들불, 李 정권 '저항' 넘어 '86 운동권' 퇴장 요구 … '20년 기득...
+    url: https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350110.html
+  - title: '[시사천국] 탄핵규탄 행진 ''태풍''…"정치권 다 태워버릴 수 있다"'
+    url: https://news.cpbc.co.kr/article/1177972?division=NAVER
+  - title: '[이슈] 국회로 향하는 ''대법원장 탄핵 반대'' 행렬…민주당, 단일대오 강...'
+    url: http://www.sisafocus.co.kr/news/articleView.html?idxno=369489
+- rank: 2
+  title: 새해 되면 효력 잃는데…여야 싸움에 '민생 법안들' 일몰 위기
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 13
-    public_actor: 국회, 의원
+    public_actor: 국민의힘, 민주당
   sources:
-  - title: 카이스트도 ‘曺 탄핵소추 규탄’ 비상학생총회 개최
-    url: https://www.dt.co.kr/article/12102379?ref=naver
-  - title: 카이스트도 '曺 탄핵소추 규탄' 안건 비상학생총회 개최
-    url: https://www.yna.co.kr/view/AKR20261225008900063?input=1195m
-  - title: 국힘, '曺탄핵 규탄' 여론전 총력…'성탄 연휴'에도 도보 투쟁
-    url: https://www.newsis.com/view/NISX20261224_0003923650
-- rank: 2
-  title: '''탄핵 여론'' 왜 돌아섰나‥집권여당이 간과한 것은?'
+  - title: 대법원장 탄핵 반대 확산…거리로 나간 국힘, ‘반사이익’ 넘어설까
+    url: https://www.etoday.co.kr/news/view/2665240
+  - title: '"어린애 취급한다" vs "내란 사과부터 하라"'
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008910088&plink=ORI&cooper=NAVER
+  - title: '[단독]AI가 찾은 법의 허점 602개…오탈자 수두룩, ‘제재 사각지대’도'
+    url: https://www.donga.com/news/Politics/article/all/20261225/135267437/1
+- rank: 3
+  title: '[여의도1번지] ''曺 탄핵'' 여야 대치…"과정일 뿐"vs"독재의 둑"'
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국민의힘, 대표, 민주당
+    news_count: 8
+    outlet_count: 8
+    public_actor: 국회, 민주당, 의원
   sources:
-  - title: 계속되는 '선택적 침묵'‥지지율은 또 하락
-    url: https://imnews.imbc.com/replay/2026/nwtoday/article/10003112_37012.html
-  - title: 장동혁·정점식 투톱, 사법독립 수호·청년행진 앞세워 여론전
-    url: http://www.breaknews.com/1264052
-  - title: '"시위 떠난 화살"‥탄핵 철회 선 긋고 정조준'
-    url: https://imnews.imbc.com/replay/2026/nwtoday/article/10003109_37012.html
-- rank: 3
-  title: 재판관 기피신청 '보류'...조희대-국회 측 '장외 공방' 지속
-  status: 추가 확인
-  score: 5
-  summary: 최근 보도 3건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 3
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: 재판관 기피신청 '보류'...조희대-국회 측 '장외 공방' 지속
-    url: https://www.ytn.co.kr/_ln/0103_202612242340428267
-  - title: 재판관 기피신청 '보류'...조희대-국회 측 '장외 공방' 지속
-    url: https://www.ytn.co.kr/_ln/0103_202612242223599426
-  - title: 재판관 기피신청 '보류'...조희대-국회 측 '장외 공방' 지속
-    url: https://www.ytn.co.kr/_ln/0103_202612241822099667
+  - title: 여야 ‘曺탄핵 대치’에 민생은 뒷전…일몰법은 처리하라 [논설실의 관...
+    url: https://www.segye.com/newsView/20261225504041?OutUrl=naver
+  - title: 與 “탄핵은 헌재서, 민생은 본회의서”…29일 일몰법 8건 기로
+    url: https://www.mk.co.kr/article/12242784
+  - title: 탄핵·인사 논란에 뒷전된 지역구 민심…민주당 의원들 '속앓이'
+    url: https://www.dailian.co.kr/news/view/1731984/?sc=Naver
 - rank: 4
-  title: 청소년도 국회 앞으로…‘대법원장 탄핵 반대’ 교복행진
+  title: 국회 탄핵소추단, 조희대 탄핵심판 주 2~3회 집중심리 요청
   status: 기존 이슈와 함께 검토
-  score: 5
-  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
+  score: 7
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 14
-    public_actor: 국회
+    outlet_count: 17
+    public_actor: 국민의힘, 국회, 민주당
   sources:
-  - title: 대학가 뒤덮은 '조희대 탄핵 규탄' 움직임… 한국사 스타 강사 최태성도...
-    url: https://www.wikitree.co.kr/articles/1186301
-  - title: 대학생 이어 중고생까지… 교복 입고 국회 앞 모여 '조희대 탄핵 반대'...
-    url: https://www.wikitree.co.kr/articles/1186299
-  - title: 장동혁, 성탄절에도 '대법원장 탄핵 반대' 도보 투쟁…천안서 평택까지...
-    url: https://www.daejonilbo.com/news/articleView.html?idxno=2323061
+  - title: '"주 2~3회 집중심리"‥본격 심리 앞두고 신경전'
+    url: https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html
+  - title: 曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 조희대
+    url: https://www.donga.com/news/Politics/article/all/20261226/135268347/2
+  - title: “오래 숙고했다, 머릿속으로” “탄핵 철회? 이해할 수가 없어”
+    url: https://www.chosun.com/politics/politics_general/2026/12/26/ZO3EHS7ZU5DEPCJHLTLIZ2WU5A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
   related_issue: jo-hui-dae-impeachment-2026
 - rank: 5
-  title: 부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산
+  title: 이번엔 중고생… 내일 ‘曺탄핵 규탄’ 교복행진
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 13
+    public_actor: 국회
+  sources:
+  - title: '[격변 2026] 한 해 내내 李 ''사법 방탄''…조작기소 특검부터 탄핵까지, ...'
+    url: https://www.dailian.co.kr/news/view/1732112/?sc=Naver
+  - title: 장동혁, 曺탄핵 규탄 도보 행진 3일차…평택 출발해 수원까지 45㎞
+    url: https://www.news1.kr/politics/assembly/6398871
+  - title: 천대엽부터 한덕수까지…헌재, 국회의 '무더기 증인' 신청 받아들일까
+    url: https://www.news1.kr/society/court-prosecution/6396534
+- rank: 6
+  title: 여야, 성탄절에도 '조희대 탄핵' 총력 여론전
   status: 기존 이슈와 함께 검토
-  score: 5
+  score: 7
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국민의힘, 국회, 대표, 민주당
+  sources:
+  - title: “장동혁 도보투쟁 아닌 도피투쟁···구간마다 태극기·성조기, 윤어게...
+    url: https://weekly.khan.co.kr/article/202612260747001
+  - title: 21년 만의 학생총회 파행… 제주대 총학생회장 탄핵안 발의에 중운위 "...
+    url: https://www.fnnews.com/news/202612260738470345
+  - title: 대학생들 조희대 탄핵 규탄 행진…언론사들 "민주당이 답할 때"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339347
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 7
+  title: 원광대 총학, 30일 '대법원장 탄핵 규탄' 임시총회
+  status: 기존 이슈와 함께 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국민의힘, 대표, 민주당
+  sources:
+  - title: 21년 만의 학생총회 파행… 제주대 총학생회장 탄핵안 발의에 중운위 "...
+    url: https://www.fnnews.com/news/202612260738470345
+  - title: 대학생들 조희대 탄핵 규탄 행진…언론사들 "민주당이 답할 때"
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339347
+  - title: 김영우 "장동혁, 이 시국에 도보투쟁? 울림 없는 도피투쟁"[한판승부]
+    url: https://www.nocutnews.co.kr/news/6627304?utm_source=naver&utm_medium=article&utm_campaign=20261226073035
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 8
+  title: 강북구의회 국힘 의원 일동 ‘대법원장 탄핵소추 강력 규탄’
+  status: 기존 이슈와 함께 검토
+  score: 7
   summary: 최근 보도 20건, 매체 19곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 19
-    public_actor: 국회
+    public_actor: 민주당, 의원
   sources:
-  - title: '[취재수첩] -심상찮은 대학가'
-    url: https://news.knn.co.kr/news/article/196292
-  - title: 부산대 이어 동아대·부경대도…부산 대학가 '조희대 탄핵 규탄' 확산
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590013.html
-  - title: 부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산
-    url: https://www.yna.co.kr/view/AKR20261224059300051?input=1195m
+  - title: 김영우 "장동혁, 이 시국에 도보투쟁? 울림 없는 도피투쟁"[한판승부]
+    url: https://www.nocutnews.co.kr/news/6627304?utm_source=naver&utm_medium=article&utm_campaign=20261226073035
+  - title: 소녀시대 유리, 도 넘은 악플 대응… "무관용 원칙"
+    url: https://www.hankookilbo.com/news/article/A2026122517350005794?did=NA
+  - title: 소녀시대 유리, '선결제' 요구에 악플까지⋯결국 법적 대응 "선처 없다...
+    url: https://www.etoday.co.kr/news/view/2665368
   related_issue: jo-hui-dae-impeachment-2026
-- rank: 6
-  title: '[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야”'
-  status: 기존 이슈와 함께 검토
-  score: 5
-  summary: 최근 보도 8건, 매체 7곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 8
-    outlet_count: 7
-    public_actor: 국회
-  sources:
-  - title: '[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야...'
-    url: https://www.voakorea.com/a/political-scientists-impeachment/8239707.html
-  - title: 정치학자들 “曺 탄핵, 계엄과 같은 잣대로 봐야…다수파의 권한 남용”
-    url: https://www.donga.com/news/Society/article/all/20261224/135265024/2
-  - title: '[대법원장 탄핵소추] 최장집 등 정치학자 112명 공동성명 "다수 의석이 ...'
-    url: http://kor.theasian.asia/archives/427071
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 7
-  title: 자격시험 부정 논란에 국회도 대응 나서
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: 자격시험 부정 논란에 국회도 대응 나서
-    url: https://www.aptn.co.kr/news/articleView.html?idxno=113569
-- rank: 8
-  title: 대법관들 '무더기 증인 신청'한 국회…탄핵심판에 무슨 도움 되나
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
-  sources:
-  - title: 대법관들 '무더기 증인 신청'한 국회…탄핵심판에 무슨 도움 되나
-    url: http://www.inews24.com/view/9992031
 - rank: 9
-  title: 대학생 총궐기 날, 국회 앞 식당서 명함 돌린 주진우…정치권 개입 논란
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  title: 최장집 등 정치학자 112명 "대법원장 탄핵소추 재논의하라"
+  status: 기존 이슈와 함께 검토
+  score: 7
+  summary: 최근 보도 11건, 매체 11곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
+    news_count: 11
+    outlet_count: 11
+    public_actor: 국회, 민주당
   sources:
-  - title: 대학생 총궐기 날, 국회 앞 식당서 명함 돌린 주진우…정치권 개입 논란
-    url: https://wemakenews.co.kr/news/view.php?no=27176
+  - title: ‘진보 원로’ 최장집 등 정치학자 112명까지…“국회, 대법원장 탄핵소...
+    url: https://www.mk.co.kr/article/12242819
+  - title: “탄핵, 정치적 수단 변질” 최장집 등 정치학자 112명 성명
+    url: https://www.munhwa.com/article/11641252?ref=naver
+  - title: 최장집 등 정치학자 112명 “국회, 대법원장 탄핵 소추 재논의하라”
+    url: https://www.khan.co.kr/article/202612251416001
+  related_issue: jo-hui-dae-impeachment-2026
 - rank: 10
-  title: '[단독] 중·고등학생도 거리로…27일 국회 앞 ''탄핵 규탄'' 시위'
+  title: 부산 대학가도 '曺 탄핵소추 규탄' 학생총회 확산
   status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  score: 6
+  summary: 최근 보도 6건, 매체 5곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회
+    news_count: 6
+    outlet_count: 5
+    public_actor: 확인 중
   sources:
-  - title: '[단독] 중·고등학생도 거리로…27일 국회 앞 ''탄핵 규탄'' 시위'
-    url: http://www.yonhapnewstv.co.kr/news/AKR20261224183413Fs9
+  - title: 대학가 들불, 李 정권 '저항' 넘어 '86 운동권' 퇴장 요구 … '20년 기득...
+    url: https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350110.html
+  - title: 주진우, 曺 탄핵 규탄 청년 지킬 ‘법률 방패’ 세운다
+    url: https://www.ekn.kr/web/view.php?key=20261225021448220
+  - title: 曺 탄핵 반대 움직임 전국 대학가로 확산 … KAIST 이어 대구·경북·부...
+    url: https://www.newdaily.co.kr/site/data/html/2026/12/25/2026122550013.html
