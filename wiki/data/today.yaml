@@ -1,150 +1,160 @@
-generated_at: '2026-12-27T23:01:34+00:00'
-source_date: 2026-12-27T230130Z
+generated_at: '2026-12-28T23:01:31+00:00'
+source_date: 2026-12-28T230125Z
 window_hours: 72
 items:
 - rank: 1
-  title: '[신년인터뷰] ⑧ 안신일 세종시의장 "행정수도특별법, 국회 계속 두드릴...'
+  title: 국회 찾은 대학생들, 민주당 면전서 "선 탄핵·후 설득 안 돼"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 10건, 매체 9곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 10
+    outlet_count: 9
+    public_actor: 국회, 민주당, 의원
+  sources:
+  - title: 與 만난 대학생들 “잘못된 판단보다 수정능력 상실이 더 위험”
+    url: https://www.donga.com/news/Politics/article/all/20261229/135280462/2
+  - title: '[김종석의 왜]與 노종면 “고법 판사도 탄핵”'
+    url: https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566522
+  - title: 국회 찾은 대학생들, 與 면전서 “선탄핵 후설득 안 돼”
+    url: https://www.seoul.co.kr/news/politics/2026/12/28/20261228500241?wlog_tag3=naver
+- rank: 2
+  title: 조희대 '탄핵 철회'가 사실상 불가능한 까닭
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당
+    outlet_count: 15
+    public_actor: 국민의힘, 국회, 민주당
   sources:
-  - title: '[미리 보는 2027]원화 스테이블코인, 내년에도 ''발행''은 없다'
-    url: https://news.bizwatch.co.kr/article/finance/2026/12/22/0026
-  - title: '[뉴시스선정 충북 10대 뉴스]지방선거 풍랑 속 미래 기반 다졌다'
-    url: https://www.newsis.com/view/NISX20261227_0003924862
-  - title: 독파모부터 프런티어·모두의 AI까지...시너지 어떻게?
-    url: https://www.digitaltoday.co.kr/news/articleView.html?idxno=725214
-- rank: 2
-  title: 동국대-DGIST도 강추위속 ‘曺탄핵 규탄’ 가결
+  - title: '[집중분석]조희대 탄핵이어, 최민희 징계 후폭풍까지… 휘청이는 ''김민...'
+    url: https://www.thepublic.kr/news/articleView.html?idxno=333465
+  - title: 음흉한 조희대, 직진하는 이재명... '어떡할래, 민주당?'
+    url: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297992&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+  - title: 장동혁 "새로운 불길 만들어야"…헌재 첫 변론 앞두고 총공세
+    url: http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238754
+- rank: 3
+  title: 전국 대학서 탄핵소추 논의…전북대 학생총회 소집
   status: 정식 검토
-  score: 7
+  score: 9
   summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 13
-    public_actor: 국회
-  sources:
-  - title: '[전국 주요 신문 톱뉴스](28일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261228014800011?input=1195m
-  - title: 수퍼 월요일… ‘曺 탄핵소추 규탄’ 학생총회 오늘만 41곳
-    url: https://biz.chosun.com/topics/topics_social/2026/12/28/CP5YHYKY6NE6PDDBNJYMWIOOBY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-  - title: ‘曺탄핵 반대’ 이언주 “대학생들 진정성에 눈물”
-    url: https://www.ekn.kr/web/view.php?key=20261228024568547
-- rank: 3
-  title: '''조희대 탄핵심판'' 이번 주 본격화...내일 첫 변론준비기일'
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 장관, 정부
-  sources:
-  - title: '[전국 주요 신문 사설](28일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261228015000011?input=1195m
-  - title: “시험 점수 마음에 안 든다고 시험 없애나”…국회 꼬집은 중고생들
-    url: https://www.wikitree.co.kr/articles/1186819
-  - title: 곽상언 "민심의 칼이 민주당 베어버릴지도"…이언주 "잘못된 길 바로잡...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890018.html
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 4
-  title: 국회 탄핵소추단 "조희대 탄핵 인용 확신...3월 중 선고 가능"
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 20곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 20
     public_actor: 국회, 대표
   sources:
-  - title: 국회 측 대리인단 대표 "조희대 탄핵심판, 내년 3월 선고 충분히 가능"
-    url: https://www.kado.net/news/articleView.html?idxno=2094045
-  - title: 국회 탄핵소추단 "조희대 파면 확신…3월 선고 충분히 가능"
-    url: http://www.newstomato.com/ReadNews.aspx?no=1325463&inflow=N
-  - title: 국회 탄핵 대리인단 “조희대, 한덕수 대선 출마 염두에 두고 이 대통령...
-    url: https://weekly.khan.co.kr/article/202612271732001
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: 전남대 이어 전북대까지…호남 대학가서 나온 압도적 탄핵소추 규탄 표...
+    url: https://www.wikitree.co.kr/articles/1187143
+  - title: 하루에만 41곳 학생총회…"대화 준비 안 된 듯"
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008913523&plink=ORI&cooper=NAVER
+  - title: ‘하루 최대’ 41개 대학 “탄핵 규탄”…일부 집회 ‘뒷말’도
+    url: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750305&ref=A
+- rank: 4
+  title: 4선 윤재옥 의원 내년 4·7 재보궐 공천관리위원장 선임
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 3
+    outlet_count: 3
+    public_actor: 국민의힘, 의원
+  sources:
+  - title: 국민의힘, '권성동 지역구' 강릉 보궐 준비 돌입.. 공관위원장에 윤재옥
+    url: https://www.jibs.co.kr/news/articles/articlesDetail/69243?feed=na
+  - title: 국힘 내년 ‘4·7 재보선’ 돌입…공관위원장에 4선 윤재옥
+    url: https://www.dt.co.kr/article/12102774?ref=naver
+  - title: 4선 윤재옥 의원 내년 4·7 재보궐 공천관리위원장 선임
+    url: https://www.mk.co.kr/article/12244224
 - rank: 5
-  title: ‘조희대 탄핵’ 반발 확산…울산대·유니스트 학생총회
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
+  title: 가처분 정국 국민의힘, 윤희석 "장동혁 공천과 출마 안 돼"
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 6건, 매체 5곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 16
-    public_actor: 국회, 민주당, 의원, 정부
+    news_count: 6
+    outlet_count: 5
+    public_actor: 국민의힘, 국회, 민주당
   sources:
-  - title: '[전국 주요 신문 사설](28일 조간)'
-    url: https://www.yna.co.kr/view/AKR20261228015000011?input=1195m
-  - title: 이언주 “학생 토론 본 뒤, 국회 세대교체돼야 한다는 확신”
-    url: https://biz.heraldcorp.com/article/10981096?ref=naver
-  - title: 수퍼 월요일… ‘曺 탄핵소추 규탄’ 학생총회 오늘만 41곳
-    url: https://biz.chosun.com/topics/topics_social/2026/12/28/CP5YHYKY6NE6PDDBNJYMWIOOBY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: 유영하, 김무성 작심비판.. "'옥새 나르샤' 차치, '박근혜 탄핵 금메달'...
+    url: https://www.jibs.co.kr/news/articles/articlesDetail/69244?feed=na
+  - title: 김정철 "탄핵 반대 시위 중학생, 불이익 걱정하며 연락와"[한판승부]
+    url: https://www.nocutnews.co.kr/news/6628182?utm_source=naver&utm_medium=article&utm_campaign=20261229070512
+  - title: '[국회라이브1/정치직설] 김민주 "대학생 탄핵 반대 목소리 존중…민주당...'
+    url: https://www.natv.go.kr/natv/news/newsView.do?newsId=514897
 - rank: 6
-  title: 동아대, 학생총회서 대법원장 탄핵소추 규탄 결의안 채택
-  status: 기존 이슈와 함께 검토
-  score: 5
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  title: 세종대·광운대도 동참…대학가 '曺 탄핵소추 규탄' 계속
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 20건, 매체 11곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 15
-    public_actor: 국회
+    outlet_count: 11
+    public_actor: 민주당
   sources:
-  - title: 부산 5개 대학, 오늘 '대법원장 탄핵소추 규탄' 학생총회 소집
-    url: https://www.newsis.com/view/NISX20261227_0003925017
-  - title: 동아·한동대 등도 탄핵 규탄안 줄가결…해외서도 "한국 대학생 부럽다...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890012.html
-  - title: 동아대, 탄핵규탄 99.18% 찬성
-    url: https://news.knn.co.kr/news/article/196324
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: ‘曺 탄핵소추 규탄’ 대학 50곳… 오늘도 25곳 학생총회
+    url: https://biz.chosun.com/topics/topics_social/2026/12/29/LN6ZPLVRRZDHFMU6AROLIZCRLI/?utm_source=naver&utm_medium=original&utm_campaign=biz
+  - title: '[연합뉴스 이 시각 헤드라인] - 07:30'
+    url: https://www.yna.co.kr/view/AKR20261229014100011?input=1195m
+  - title: 10대까지 '曺탄핵 규탄'…'정치참여' 긍정 속 '정보편향' 우려도
+    url: https://www.newsis.com/view/NISX20261228_0003926442
 - rank: 7
-  title: 동아대 학생총회…대법원장 탄핵소추 규탄 결의안 채택
-  status: 기존 이슈와 함께 검토
-  score: 5
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  title: “268쪽 탄핵소추안, 민주당 의원들은 다 읽어봤나” 박원석의 말
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 국회
+    news_count: 2
+    outlet_count: 2
+    public_actor: 민주당, 의원
   sources:
-  - title: 부산 5개 대학, 오늘 '대법원장 탄핵소추 규탄' 학생총회 소집
-    url: https://www.newsis.com/view/NISX20261227_0003925017
-  - title: 동아·한동대 등도 탄핵 규탄안 줄가결…해외서도 "한국 대학생 부럽다...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890012.html
-  - title: 동아대, 탄핵규탄 99.18% 찬성
-    url: https://news.knn.co.kr/news/article/196324
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: “268쪽 탄핵소추안, 민주당 의원들은 다 읽어봤나” 박원석의 말
+    url: https://www.munhwa.com/article/11641794?ref=naver
+  - title: 박원석 "曺 탄핵, 李 동의 없이 가능했겠나…최대 타격은 김민석"[뉴스...
+    url: https://www.nocutnews.co.kr/news/6627819?utm_source=naver&utm_medium=article&utm_campaign=20261228114602
 - rank: 8
-  title: 이천시 도심까지 번진 사법부 탄핵 논란…국민의힘, 550여 명 규탄 집회
+  title: 한은 이전 논란 커지자 정면 반박…“정부 보복·대통령실 압력 사실 아니다”
   status: 추가 확인
-  score: 4
+  score: 6
   summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 1
     outlet_count: 1
-    public_actor: 국민의힘
+    public_actor: 대통령실, 정부
   sources:
-  - title: 이천시 도심까지 번진 사법부 탄핵 논란…국민의힘, 550여 명 규탄 집회
-    url: https://www.sentv.co.kr/article/view/sentv202612270026
+  - title: 한은 이전 논란 커지자 정면 반박…“정부 보복·대통령실 압력 사실 아...
+    url: https://www.seoul.co.kr/news/economy/2026/12/28/20261228500126?wlog_tag3=naver
 - rank: 9
-  title: 한동대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결···93.3% 찬성
+  title: 광주교대 학생총회 '조희대 탄핵소추 규탄' 결의…찬성률 93.2％
   status: 기존 이슈와 함께 검토
-  score: 4
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  score: 5
+  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
-    outlet_count: 17
-    public_actor: 확인 중
+    outlet_count: 18
+    public_actor: 민주당
   sources:
-  - title: 동아·한동대 등도 탄핵 규탄안 줄가결…해외서도 "한국 대학생 부럽다...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890012.html
-  - title: 전국 대학가로 번진 '조희대 탄핵 규탄'…이번 주만 80여 곳
-    url: https://www.wikitree.co.kr/articles/1186815
-  - title: 한동대, 대법원장 탄핵 규탄 결의안 가결…93.3% 찬성
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890008.html
+  - title: '[집중분석]조희대 탄핵이어, 최민희 징계 후폭풍까지… 휘청이는 ''김민...'
+    url: https://www.thepublic.kr/news/articleView.html?idxno=333465
+  - title: ‘曺 탄핵소추 규탄’ 대학 50곳… 오늘도 25곳 학생총회
+    url: https://biz.chosun.com/topics/topics_social/2026/12/29/LN6ZPLVRRZDHFMU6AROLIZCRLI/?utm_source=naver&utm_medium=original&utm_campaign=biz
+  - title: '''부산대 남부대공'' 환호하더니…"이게 연말 시상식"'
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008913496&plink=ORI&cooper=NAVER
+  related_issue: jo-hui-dae-impeachment-2026
+- rank: 10
+  title: 영남대, 학생총회 성사…‘조희대 탄핵소추안 가결 규탄’ 안건 의결
+  status: 기존 이슈와 함께 검토
+  score: 5
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 민주당
+  sources:
+  - title: 강원대 춘천·삼척·도계, 한림대도 '대법원장 탄핵 규탄' 의결
+    url: https://www.news1.kr/local/kangwon/6401023
+  - title: ‘曺 탄핵소추 규탄’ 대학 50곳… 오늘도 25곳 학생총회
+    url: https://biz.chosun.com/topics/topics_social/2026/12/29/LN6ZPLVRRZDHFMU6AROLIZCRLI/?utm_source=naver&utm_medium=original&utm_campaign=biz
+  - title: 어둠·한파 뚫고 경북대 5746명 '역대 최대'…전국 20여 대학 추가 가결
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990017.html
   related_issue: jo-hui-dae-impeachment-2026
