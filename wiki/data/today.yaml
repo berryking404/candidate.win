@@ -1,88 +1,145 @@
-generated_at: '2026-12-29T23:01:37+00:00'
-source_date: 2026-12-29T230134Z
+generated_at: '2026-12-30T23:01:31+00:00'
+source_date: 2026-12-30T230128Z
 window_hours: 72
 items:
 - rank: 1
-  title: 윤석열 탄핵 당시 제기됐던 ‘소추권 남용’…조희대 탄핵심판의 주요 쟁점으로
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 11건, 매체 11곳에서 확인된 공적 쟁점입니다.
+  title: 與김의겸, '曺탄핵인용 확신' 묻자 "자신없어"…당 안팎 논란일자 '소추...
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 11
-    outlet_count: 11
-    public_actor: 국회, 더불어민주당, 민주당, 의원
+    news_count: 20
+    outlet_count: 16
+    public_actor: 국회, 민주당
   sources:
-  - title: 헌재, 조희대 탄핵 6개 사유 모두 보완 요구 쟁점은
-    url: https://www.mhj21.com/news/articleView.html?idxno=255579
-  - title: '[심층] 칼집 잃은 ‘헌법의 칼’…민주당의 ‘탄핵 중독’'
-    url: https://www.ekn.kr/web/view.php?key=20261229023009194
-  - title: 조희대 탄핵 첫 변론준비기일…증인 채택·향후 일정 등 논의
-    url: https://www.news1.kr/society/court-prosecution/6400665
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: '[천지일보 이슈종합] 조희대 탄핵 반대 대학생들·이정현 검찰총장 후보...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3462220
+  - title: 與김의겸 "曺탄핵 인용 확신? 그렇게까지 자신은 없다"
+    url: https://www.pressian.com/pages/articles/2026123011281376885?utm_source=naver&utm_medium=search
+  - title: 김의겸, '曺 탄핵인용' 묻자 "자신 없어"…'주의' 받고 소추단 사임
+    url: https://www.ajunews.com/view/20261230202917469
 - rank: 2
-  title: 충북대 학생총회서 조희대 탄핵소추 규탄 결의안 가결
-  status: 기존 이슈와 함께 검토
-  score: 7
+  title: 김의겸, '曺탄핵' 헌재 인용 질문에 "그렇게까지는 자신 없어"
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 17
+    public_actor: 국회, 민주당
+  sources:
+  - title: 與김의겸 "曺탄핵 인용 확신? 그렇게까지 자신은 없다"
+    url: https://www.pressian.com/pages/articles/2026123011281376885?utm_source=naver&utm_medium=search
+  - title: 국회측 “‘대법원장이 격려금 지급’ 명시 문건 확보”
+    url: https://www.donga.com/news/Politics/article/all/20261231/135294551/2
+  - title: '[데일리안 오늘뉴스 종합] 법 밀어붙이는 與에 금융권 반발 거세지나…...'
+    url: https://www.dailian.co.kr/news/view/1734130/?sc=Naver
+- rank: 3
+  title: 대구가톨릭대·전주대 등도 '탄핵소추 규탄' 결의…일부는 난항
+  status: 정식 검토
+  score: 9
+  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 15
+    public_actor: 국민의힘, 대표, 민주당, 의원, 장관
+  sources:
+  - title: 자정 넘겨 5천 명 모인 경상국립대…경남 3곳 '曺 탄핵 규탄' 결의
+    url: http://www.yonhapnewstv.co.kr/news/AKR202612310754301Sa
+  - title: 밤사이 전국 9곳 추가 가결…대학가 탄핵 규탄 찬성 10만 명 돌파
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190015.html
+  - title: 동국대 WISE캠퍼스 학생총회 정족수 부족…曺 탄핵 논의 '무산'
+    url: https://www.newsis.com/view/NISX20261231_0003930401
+- rank: 4
+  title: 與김의겸 "曺탄핵 인용 확신? 그렇게까지 자신은 없다"
+  status: 정식 검토
+  score: 9
   summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 20
     outlet_count: 14
-    public_actor: 국회, 민주당
+    public_actor: 국민의힘, 국회
   sources:
-  - title: 충북대 학생총회서 조희대 탄핵소추 규탄 결의안 가결
-    url: http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261230&SEQUENCE=0051
-  - title: '[이채정의 엮어읽기] 2026년 끝자락, 新권력이 창출되나'
-    url: https://www.pennmike.com/news/articleView.html?idxno=135603
-  - title: 조희대 탄핵소추 규탄 결의안 처리하다 총학생회장이 탄핵됐다…제주대...
-    url: https://www.kyeonggi.com/article/20261230580009
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 3
-  title: 전북대 학생총회 ‘조희대 탄핵소추안 가결’ 규탄···시민사회 “탄...
-  status: 기존 이슈와 함께 검토
+  - title: '[전국 주요 신문 사설](31일 조간)'
+    url: https://www.yna.co.kr/view/AKR20261231016500011?input=1195m
+  - title: 자정 넘겨 5천 명 모인 경상국립대…경남 3곳 '曺 탄핵 규탄' 결의
+    url: http://www.yonhapnewstv.co.kr/news/AKR202612310754301Sa
+  - title: 동국대 WISE캠퍼스 학생총회 정족수 부족…曺 탄핵 논의 '무산'
+    url: https://www.newsis.com/view/NISX20261231_0003930401
+- rank: 5
+  title: '"曺 탄핵 인용 자신 없다" 김의겸, 논란 일자 소추단 사임'
+  status: 정식 검토
   score: 7
-  summary: 최근 보도 8건, 매체 8곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 19건, 매체 16곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 8
-    outlet_count: 8
-    public_actor: 민주당, 의원
+    news_count: 19
+    outlet_count: 16
+    public_actor: 국회
   sources:
-  - title: 대학가·시민사회, 찬반갈린 '조희대 탄핵'
-    url: https://jtv.co.kr/news/article.php?id=72927
-  - title: 학생총회서 존중받은 '소수의견', 온라인선 도 넘은 인신공격 대상으로
-    url: https://www.newspim.com/news/view/20261229000708
-  - title: 전북대 학생총회 ‘조희대 탄핵소추안 가결’ 규탄···시민사회 “탄...
-    url: https://www.khan.co.kr/article/202612291530011
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 4
-  title: '"탄핵 반대 참여자 파악하라"... 강원교육청 학생 사찰 논란'
-  status: 추가 확인
-  score: 6
+  - title: '[천지일보 이슈종합] 조희대 탄핵 반대 대학생들·이정현 검찰총장 후보...'
+    url: https://www.newscj.com/news/articleView.html?idxno=3462220
+  - title: 與김의겸 "曺탄핵 인용 확신? 그렇게까지 자신은 없다"
+    url: https://www.pressian.com/pages/articles/2026123011281376885?utm_source=naver&utm_medium=search
+  - title: 국회측 “‘대법원장이 격려금 지급’ 명시 문건 확보”
+    url: https://www.donga.com/news/Politics/article/all/20261231/135294551/2
+- rank: 6
+  title: 최민희, ‘당원자격정지 2년’ 징계 무효소송·가처분 신청…민주당 계파 갈등 법정으로
+  status: 정식 검토
+  score: 7
   summary: 최근 보도 3건, 매체 3곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 3
     outlet_count: 3
+    public_actor: 민주당
+  sources:
+  - title: 최민희 "법적 대응"…김민석 "내년부터 당내 기강 잡겠다"
+    url: https://www.idaegu.co.kr/news/articleView.html?idxno=570022
+  - title: 최민희 징계 불복에 민주당 내홍 격화…최고위원 보선도 안갯속
+    url: https://www.ntoday.co.kr/news/articleView.html?idxno=132079
+  - title: 일몰법 두고 대치…"필버 철회하라"vs"탄핵 취소하라"
+    url: http://www.yonhapnewstv.co.kr/news/MYH20261230165412zkU
+- rank: 7
+  title: 김민석은 "공감 확신"…김의겸은 "탄핵 자신 없다"
+  status: 추가 확인
+  score: 6
+  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 20
+    outlet_count: 17
     public_actor: 확인 중
   sources:
-  - title: '''탄핵 반대 집회'' 참여자 파악하라니…학생 사찰 의혹에 ''발칵'''
-    url: https://www.hankyung.com/article/202612299506H
-  - title: 나경원 "반대 집회 학생 파악은 사찰"…강원교육청 "안전 조치 차원 안...
-    url: https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990279.html
-  - title: “탄핵 반대 참여자 파악하라”... 강원교육청 학생 사찰 논란
-    url: https://www.chosun.com/national/education/2026/12/29/PJGVLP6RXBGVZGC6PQIA3UY5BM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- rank: 5
-  title: 국회 탄핵소추단 "曺측, 기피 논란 접고 소추사유 본격 다퉈야"
+  - title: 금태섭 "김의겸, 조희대 탄핵 인용 자신없어 사퇴…KO 예상한 듯"
+    url: https://www.news1.kr/politics/general-politics/6403838
+  - title: 이제와서 "탄핵 인용 자신 없다"는 김의겸…논란일자 소추위원 '사임'
+    url: https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190013.html
+  - title: 뭐든 할 수 있었던 정권 초반의 동력, ‘별의 순간’이 스러지고 있다:...
+    url: https://slownews.kr/172051
+- rank: 8
+  title: '청해부대 파병 연장 동의안, 국회 통과: ‘우회 파병’ 논란부터 정부 입장, 이란 반응까지 🔍'
   status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
+  score: 5
+  summary: 최근 보도 0건, 매체 0곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 1
-    outlet_count: 1
+    news_count: 0
+    outlet_count: 0
+    public_actor: 국회, 정부
+  sources: []
+- rank: 9
+  title: 국회 탄핵소추단 "조희대측 거의 묵비권"
+  status: 추가 확인
+  score: 5
+  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  signals:
+    news_count: 2
+    outlet_count: 2
     public_actor: 국회
   sources:
-  - title: 국회 탄핵소추단 "曺측, 기피 논란 접고 소추사유 본격 다퉈야"
-    url: http://www.inews24.com/view/9992971
-- rank: 6
-  title: 李 대통령, '가짜인생' 논란 한준호에 '가짜뉴스' 대응 맡겼다
+  - title: 국회 탄핵소추단 "조희대측 거의 묵비권"
+    url: https://www.ksilbo.co.kr/news/articleView.html?idxno=1076562
+  - title: 탄핵소추단 '조희대 측 거의 묵비권'…감사원 문건에 대법원장 언급
+    url: https://www.gokorea.kr/news/articleView.html?idxno=891023
+- rank: 10
+  title: 탄핵 역풍에 산은 노조 후원금 논란까지…사면초가 김민석
   status: 추가 확인
   score: 4
   summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
@@ -91,70 +148,7 @@ items:
     outlet_count: 2
     public_actor: 확인 중
   sources:
-  - title: 李, '가짜인생 논란' 한준호에 '가짜뉴스' 대응 주문…"좀 챙겨보실랍니...
-    url: https://www.imaeil.com/page/view/2026122912314852385
-  - title: 李 대통령, '가짜인생' 논란 한준호에 '가짜뉴스' 대응 맡겼다
-    url: https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950165.html
-- rank: 7
-  title: 與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야”
-  status: 추가 확인
-  score: 4
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 정부
-  sources:
-  - title: 與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야...
-    url: https://www.etnews.com/20261229000351
-- rank: 8
-  title: 충북대 학생총회서 조희대 탄핵소추 규탄 결의안 가결
-  status: 기존 이슈와 함께 검토
-  score: 4
-  summary: 최근 보도 20건, 매체 15곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 15
-    public_actor: 확인 중
-  sources:
-  - title: 충북대 학생총회서 조희대 탄핵소추 규탄 결의안 가결
-    url: http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261230&SEQUENCE=0051
-  - title: '[이채정의 엮어읽기] 2026년 끝자락, 新권력이 창출되나'
-    url: https://www.pennmike.com/news/articleView.html?idxno=135603
-  - title: 조희대 탄핵소추 규탄 결의안 처리하다 총학생회장이 탄핵됐다…제주대...
-    url: https://www.kyeonggi.com/article/20261230580009
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 9
-  title: 충남대, 23년 만 학생총회서 '대법원장 탄핵소추 규탄' 결의
-  status: 기존 이슈와 함께 검토
-  score: 4
-  summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 13
-    public_actor: 확인 중
-  sources:
-  - title: 충북대 학생총회서 조희대 탄핵소추 규탄 결의안 가결
-    url: http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261230&SEQUENCE=0051
-  - title: '[이채정의 엮어읽기] 2026년 끝자락, 新권력이 창출되나'
-    url: https://www.pennmike.com/news/articleView.html?idxno=135603
-  - title: 조희대 탄핵소추 규탄 결의안 처리하다 총학생회장이 탄핵됐다…제주대...
-    url: https://www.kyeonggi.com/article/20261230580009
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 10
-  title: 충남대학교, 대법원장 탄핵소추 규탄 결의안 가결
-  status: 기존 이슈와 함께 검토
-  score: 4
-  summary: 최근 보도 20건, 매체 12곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 12
-    public_actor: 확인 중
-  sources:
-  - title: '[대학가 시국선언] 충남대 23년 만의 학생총회...김밥 할머니가 남긴 정...'
-    url: http://kor.theasian.asia/archives/427912
-  - title: 충남대·한밭대, '조희대 탄핵소추 규탄' 결의…한남대는 무산(종합)
-    url: https://www.news1.kr/local/daejeon-chungnam/6402393
-  - title: 충북대, 대법원장 탄핵소추 규탄 결의…후속 안건은 정족수 못 채워 12시...
-    url: https://www.jbnews.com/news/articleView.html?idxno=1519103
-  related_issue: jo-hui-dae-impeachment-2026
+  - title: 李 '돌맹이 힘' 호소에 동아일보 "반(半)통령 되지 않겠다는 다짐 되새...
+    url: https://www.mediatoday.co.kr/news/articleView.html?idxno=339474
+  - title: 탄핵 역풍에 산은 노조 후원금 논란까지…사면초가 김민석
+    url: http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261231.22005010086
