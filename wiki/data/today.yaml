@@ -1,25 +1,25 @@
-generated_at: '2026-12-31T23:01:23+00:00'
-source_date: 2026-12-31T230121Z
+generated_at: '2027-01-01T23:01:30+00:00'
+source_date: 2027-01-01T230126Z
 window_hours: 72
 items:
 - rank: 1
-  title: 금융권 공공기관 '지역이전' 논란 국회로
+  title: '[R] 국립경국대 8년 만에 학생총회..''탄핵소추 규탄'' 가결'
   status: 정식 검토
   score: 9
-  summary: 최근 보도 16건, 매체 15곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 20건, 매체 13곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 16
-    outlet_count: 15
-    public_actor: 국회, 민주당, 정부
+    news_count: 20
+    outlet_count: 13
+    public_actor: 국회, 민주당
   sources:
-  - title: 지역이전 발표 '후폭풍'에 여야 '입법 대치'…"한은·예보 등 6개 노조,...
-    url: https://weekly.hankooki.com/news/articleView.html?idxno=7201376
-  - title: 금융권 공공기관 '지역이전' 논란 국회로
-    url: https://weekly.hankooki.com/news/articleView.html?idxno=7201381
-  - title: 지역균형 퍼즐에 새마을금고도 끼웠다…중앙회 이전 논란
-    url: http://www.hansbiz.co.kr/news/articleView.html?idxno=900282
+  - title: 응원봉 들었던 2030 여성들은 어디에…침묵한다고 민주당 우군일까
+    url: https://weekly.chosun.com/news/articleView.html?idxno=61266
+  - title: 문재인, 김민석에 당내 단결·청년층과 소통 주문
+    url: https://www.jnilbo.com/news/articleView.html?idxno=90000102427
+  - title: 제미나이에 '탄핵 논리' 물었다가 딱 걸린 김민석
+    url: https://www.wikitree.co.kr/articles/1188388
 - rank: 2
-  title: 김민석, 공천 가점 논란에 "탄핵 가점 아니다"
+  title: 탄핵 앞장서면 '공천 가점', 반대하면 '징계'…김민석의 마이웨이
   status: 정식 검토
   score: 9
   summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
@@ -28,133 +28,53 @@ items:
     outlet_count: 18
     public_actor: 대표, 민주당
   sources:
-  - title: '[시사천국] "정치권은 어쩌다 사법 절차에 매달리게 됐나"…고수들이 돌...'
-    url: https://news.cpbc.co.kr/article/1178132?division=NAVER
-  - title: 2026년 마무리...올 한해 '여의도 정치' 총평은? [포커스]
-    url: https://www.ytn.co.kr/_ln/0101_202612312224496005
-  - title: “曺탄핵 역풍 맞은 김민석…與내부 비대위원장 후보군 돌아” [법정모...
-    url: https://www.donga.com/news/Politics/article/all/20261231/135300133/1
+  - title: '[새해 정국 기상도②]曺탄핵 책임론·석청대전·혁신당과 균열...민주당...'
+    url: https://www.jasm.co.kr/news/view/329671/?sc=Naver
+  - title: '[뉴스 즉설]탄핵 정국 1일 1설화…막말·실언에 흔들리는 김민석의 민주...'
+    url: https://www.daejonilbo.com/news/articleView.html?idxno=2324419
+  - title: 탄핵 가감점 이어, 이번엔 ‘당 쇄신’ 꺼낸 김민석
+    url: https://www.donga.com/news/Politics/article/all/20270101/135304508/2
 - rank: 3
-  title: '[포토뉴스] 거리로 나선 한동대생…“탄핵소추 규탄”'
+  title: 與 "수출 호황에도 격차 여전…정부와 양극화 대책 구체화"
   status: 정식 검토
   score: 9
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 국회, 대표, 민주당, 의원
-  sources:
-  - title: 대학생 공동행동, 오는 8일 '2차 총궐기'…"李 입장 밝혀라"
-    url: https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190007.html
-  - title: 장동혁, 새해 현충원 참배·봉사활동…'탄핵 규탄' 1인 시위
-    url: http://www.yonhapnewstv.co.kr/news/MYH20270101074125WRL
-  - title: 정미년 맞은 양띠 의원 10인…여 "민생" 야 "헌정 회복"
-    url: https://www.news1.kr/politics/assembly/6404504
-- rank: 4
-  title: ‘탄핵 규탄’ 총학들 오늘 회의…새해 2차 집회 논의
-  status: 정식 검토
-  score: 9
-  summary: 최근 보도 20건, 매체 17곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 17
-    public_actor: 국회, 대표, 의원
-  sources:
-  - title: 대학생 공동행동, 오는 8일 '2차 총궐기'…"李 입장 밝혀라"
-    url: https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190007.html
-  - title: 장동혁, 새해 현충원 참배·봉사활동…'탄핵 규탄' 1인 시위
-    url: http://www.yonhapnewstv.co.kr/news/MYH20270101074125WRL
-  - title: 서정욱 "주호영, 비대위 주장? 총선 불출마 선언해야 진정성"[한판승부...
-    url: https://www.nocutnews.co.kr/news/6629928?utm_source=naver&utm_medium=article&utm_campaign=20270101073049
-- rank: 5
-  title: '''조희대 대법원장 탄핵 소추 규탄 결의안'' 경상국립대 채택'
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 14곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 14
-    public_actor: 국민의힘, 대표, 민주당, 의원
-  sources:
-  - title: 정미년 맞은 양띠 의원 10인…여 "민생" 야 "헌정 회복"
-    url: https://www.news1.kr/politics/assembly/6404504
-  - title: 국힘은 청년들에 답해야 할 때다 [특별기고]
-    url: https://www.sisaon.co.kr/news/articleView.html?idxno=207404
-  - title: 차기 총선에서 '야당 후보’ 64.7%, ‘여당 후보’ 29.0%... 리얼미터
-    url: http://www.breaknews.com/1266185
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 6
-  title: 전국 대학가 ‘조희대 탄핵 규탄’ 연대 움직임 확산
-  status: 기존 이슈와 함께 검토
-  score: 7
-  summary: 최근 보도 20건, 매체 18곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 20
-    outlet_count: 18
-    public_actor: 국회, 민주당, 의원
-  sources:
-  - title: 장동혁, 새해 현충원 참배·봉사활동…'탄핵 규탄' 1인 시위
-    url: http://www.yonhapnewstv.co.kr/news/MYH20270101074125WRL
-  - title: 서정욱 "주호영, 비대위 주장? 총선 불출마 선언해야 진정성"[한판승부...
-    url: https://www.nocutnews.co.kr/news/6629928?utm_source=naver&utm_medium=article&utm_campaign=20270101073049
-  - title: 국힘은 청년들에 답해야 할 때다 [특별기고]
-    url: https://www.sisaon.co.kr/news/articleView.html?idxno=207404
-  related_issue: jo-hui-dae-impeachment-2026
-- rank: 7
-  title: '[국회] 12월 의원입법, 농협 과세 논란부터 재해·축산 악취까지'
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
-  signals:
-    news_count: 1
-    outlet_count: 1
-    public_actor: 국회, 의원
-  sources:
-  - title: '[국회] 12월 의원입법, 농협 과세 논란부터 재해·축산 악취까지'
-    url: https://www.farminsight.net/news/articleView.html?idxno=17469
-- rank: 8
-  title: 윤석열 전 대통령 '21억 영치금 논란'…앞으로 외부 사용도 증명한다
-  status: 추가 확인
-  score: 6
   summary: 최근 보도 5건, 매체 5곳에서 확인된 공적 쟁점입니다.
   signals:
     news_count: 5
     outlet_count: 5
-    public_actor: 확인 중
+    public_actor: 민주당, 정부
   sources:
-  - title: 윤석열 전 대통령 '21억 영치금 논란'…앞으로 외부 사용도 증명한다
-    url: https://www.mt.co.kr/society/2026/12/31/2026123114354428580
-  - title: '''생활비라더니 21억?''…尹부부 영치금 출금에 제동'
-    url: https://www.edaily.co.kr/News/Read?newsId=03011046645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-  - title: 尹부부 '21억 영치금' 논란에…앞으로 외부 송금 시 용도 증명해야
-    url: https://www.newsis.com/view/NISX20261231_0003930971
-- rank: 9
-  title: 총학 대표들 “與, 曺탄핵소추 입장 변화 없으면 8일 2차 총궐기”
-  status: 추가 확인
-  score: 6
-  summary: 최근 보도 3건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  - title: 민주당 "수출 호황에도 격차 여전…정부와 양극화 대책 구체화"
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008919674&plink=ORI&cooper=NAVER
+  - title: 李 신년사에 엇갈린 여야…與 “민생입법 뒷받침” vs 野 “반성없는 자...
+    url: https://biz.heraldcorp.com/article/10986015?ref=naver
+  - title: 민주 "수출 호황에도 격차 여전…대통령 약속 철저히 뒷받침"
+    url: http://www.yonhapnewstv.co.kr/news/AKR20270101153718kcb
+- rank: 4
+  title: 與, 정부와 양극화 대책 구체화
+  status: 정식 검토
+  score: 7
+  summary: 최근 보도 4건, 매체 4곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 3
-    outlet_count: 2
-    public_actor: 대표
+    news_count: 4
+    outlet_count: 4
+    public_actor: 정부
   sources:
-  - title: 총학 대표들 “與, 曺탄핵소추 입장 변화 없으면 8일 2차 총궐기”
-    url: https://www.donga.com/news/Society/article/all/20261231/135300730/2
-  - title: 대학생들 “曺탄핵 철회 안하면 1월 8일 2차 총궐기”
-    url: https://www.donga.com/news/Society/article/all/20261231/135298900/1
-  - title: 총학 공동행동, '曺 탄핵 철회' 최후통첩…외면 땐 1월 8일 '2차 총궐기...
-    url: http://www.inews24.com/view/9994160
-- rank: 10
-  title: 李대통령 “새해에는 많은 것이 바뀔 것”...지역 차별 논란에도 직접 해명
+  - title: 李 신년사에 엇갈린 여야…與 “민생입법 뒷받침” vs 野 “반성없는 자...
+    url: https://biz.heraldcorp.com/article/10986015?ref=naver
+  - title: 與 "李대통령 양극화 극복 뒷받침…3대 민생 입법 앞장설 것"
+    url: https://www.jnilbo.com/news/articleView.html?idxno=90000102180
+  - title: 與, 李대통령 신년사에 "당이 철저히 뒷받침할 것"
+    url: https://view.asiae.co.kr/article/2027010115360714639
+- rank: 5
+  title: '"전 세계서 한국만 안 털렸다?"…클로드 해킹 논란에 정부 대응 주목'
   status: 추가 확인
   score: 4
-  summary: 최근 보도 2건, 매체 2곳에서 확인된 공적 쟁점입니다.
+  summary: 최근 보도 1건, 매체 1곳에서 확인된 공적 쟁점입니다.
   signals:
-    news_count: 2
-    outlet_count: 2
-    public_actor: 확인 중
+    news_count: 1
+    outlet_count: 1
+    public_actor: 정부
   sources:
-  - title: 李대통령 “새해에는 많은 것이 바뀔 것”...지역 차별 논란에도 직접 ...
-    url: https://www.m-economynews.com/news/article.html?no=75010
-  - title: 李 대통령, ‘영남 패싱’ 논란 일축…“신청 안 해 제외된 것, 오해 거...
-    url: https://www.sedaily.com/article/20133106?ref=naver
+  - title: '"전 세계서 한국만 안 털렸다?"…클로드 해킹 논란에 정부 대응 주목'
+    url: https://wemakenews.co.kr/news/view.php?no=27236
